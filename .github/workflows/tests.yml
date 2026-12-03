@@ -12,13 +12,16 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # La versión mínima que promete el README (3.9) y la más reciente, en
-        # Linux y en Windows (donde lo usa la mayoría de la gente).
-        os: [ubuntu-latest, windows-latest]
-        python: ['3.9', '3.13']
+        # La más reciente en Linux y Windows, y la mínima que promete el README
+        # (3.9) en Windows, donde lo usa la mayoría de la gente. GitHub ya no
+        # ofrece 3.9 en su Ubuntu actual (sin soporte desde 2025).
+        include:
+          - { os: ubuntu-latest,  python: '3.13' }
+          - { os: windows-latest, python: '3.13' }
+          - { os: windows-latest, python: '3.9' }
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python }}
       # howlongtobeatpy es opcional y se importa de forma perezosa: los tests
@@ -33,9 +36,9 @@ jobs:
     name: Node (frontend)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '22'
       - name: Run frontend tests
         run: node tests/frontend/run.mjs
