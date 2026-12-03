@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#111114">
+<title>Dracoteca</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<link rel="stylesheet" href="assets/css/app.css">
+<!-- Fuentes, estilos y scripts: todo local (assets/). Sin CDN de terceros. -->
+</head>
+<body>
+
+<!-- ══════════════════════════ BARRA LATERAL ══════════════════════════ -->
+<div class="sidebar-backdrop" id="sidebarBackdrop" data-action="closeSidebar"></div>
+
+<nav class="sidebar" id="sidebar" aria-label="Navegación principal">
+  <div class="sidebar-header">
+    <img class="logo-img" id="logoImg" src="logo.png" alt="">
+    <span class="brand-name">Dracoteca</span>
+    <button class="sidebar-close" data-action="closeSidebar" aria-label="Cerrar menú" data-icon="x"></button>
+    <button class="sidebar-collapse" data-action="toggleSidebarCollapse" aria-label="Plegar el menú" title="Plegar el menú (b)" data-icon="chevron"></button>
+  </div>
+  <div class="sidebar-nav">
+    <button class="nav-tab active" id="stab-dashboard" data-action="switchTab:dashboard;closeSidebar" data-icon="dashboard">Dashboard</button>
+    <button class="nav-tab" id="stab-games"     data-action="switchTab:games;closeSidebar"     data-icon="library">Biblioteca</button>
+    <button class="nav-tab" id="stab-descubrir" data-action="switchTab:descubrir;closeSidebar" data-icon="star">Descubrir</button>
+    <button class="nav-tab" id="stab-trofeos" data-action="switchTab:trofeos;closeSidebar" data-icon="trophy">Trofeos</button>
+  </div>
+  <div class="sidebar-footer">
+    <button class="igdb-badge" id="igdbBadge" data-action="openModal:igdbModal;closeSidebar">
+      <span class="igdb-dot" id="igdbDot"></span><span id="igdbTxt">IGDB: inactivo</span>
+    </button>
+    <div style="display:flex;gap:5px;align-items:center;flex-wrap:wrap">
+      <button class="btn btn-ghost btn-sm" style="flex:1" data-action="openModal:dataModal;closeSidebar" data-icon="save">Datos</button>
+      <button class="btn btn-ghost btn-sm" style="flex:1" data-action="openCapture;closeSidebar" data-icon="image" title="Imágenes para compartir: trofeos, platinos, juegos del año">Capturas</button>
+      <button class="btn btn-ghost btn-sm btn-icon" id="themeBtn" data-action="toggleTheme" aria-label="Cambiar tema"></button>
+      <button class="btn btn-ghost btn-sm btn-icon text-size-btn" id="textSizeBtn" data-action="cycleTextSize" aria-label="Tamaño del texto" title="Tamaño del texto (teclas + y −)"><span aria-hidden="true">Aa</span></button>
+      <button class="btn btn-ghost btn-sm btn-icon" data-action="openModal:helpModal" aria-label="Atajos de teclado" data-icon="keyboard"></button>
+    </div>
+    <div style="font-size:0.75rem;color:var(--text3);text-align:center" id="appVersion"></div>
+  </div>
+</nav>
+
+<!-- ══════════════════════════ BARRA SUPERIOR ══════════════════════════ -->
+<header class="header">
+  <div class="header-left">
+    <button class="hamburger" data-action="openSidebarSmart" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+    <h1 class="page-title" id="pageTitle">Dashboard</h1>
+    <span class="demo-badge hidden" id="demoBadge" title="Biblioteca de ejemplo: lo que cambies aquí no toca tu biblioteca real">Demo</span>
+  </div>
+  <div class="header-right">
+    <button class="btn btn-ghost btn-sm review-btn hidden" id="reviewBtn" data-action="openReview" title="Cosas que puedes actualizar con un clic: platinos sin marcar, juegos parados…" data-icon="check">Revisar <span class="df-count-badge" id="reviewCount">0</span></button>
+    <button class="btn btn-ghost btn-sm btn-icon" data-action="openPalette" aria-label="Buscar (Ctrl+K)" title="Buscar juego o acción (Ctrl+K)" data-icon="search"></button>
+    <button class="btn btn-primary btn-sm" data-action="openAddGame" data-icon="plus">Juego</button>
+  </div>
+</header>
+
+<!-- Paleta de comandos (Ctrl/⌘ + K) -->
+<div class="cmdk" id="cmdPalette" role="dialog" aria-modal="true" aria-label="Paleta de comandos" aria-hidden="true">
+  <div class="cmdk-box">
+    <input type="text" id="cmdInput" class="cmdk-input" placeholder="Buscar un juego o una acción…" aria-label="Buscar" autocomplete="off">
+    <div class="cmdk-list" id="cmdList" role="listbox"></div>
+  </div>
+</div>
+
+<div id="serverWarn" role="alert">
+  <div style="display:flex;align-items:center;gap:10px">
+    <span style="color:var(--gold)" data-icon="alert"></span>
+    <div>
+      <div style="font-family:var(--font-display);font-size:0.85rem;letter-spacing:1.5px;color:var(--gold)">SERVIDOR LOCAL NO DETECTADO</div>
+      <div style="font-size:0.75rem;color:var(--text2)">Ejecuta <code style="background:rgba(0,0,0,0.25);padding:2px 7px;border-radius:4px">python servidor.py</code> y recarga esta página.</div>
+    </div>
+  </div>
+  <button class="btn btn-ghost btn-sm" data-action="reload" data-icon="refresh">Verificar</button>
+</div>
+
+<main class="main">
+
+<!-- ══════════════════════════ DASHBOARD ══════════════════════════ -->
+<section class="view active" id="view-dashboard" aria-label="Dashboard">
+
+  <!-- Bienvenida: sólo con la biblioteca vacía. Mientras se ve, el resto del
+       Dashboard (todo a cero) se oculta: ver .is-empty en app.css. -->
+  <div class="welcome" id="welcome" hidden>
+    <img class="welcome-logo" src="logo.png" alt="" width="72" height="72">
+    <h2 class="welcome-title">Te damos la bienvenida a Dracoteca</h2>
+    <p class="welcome-lead">Apunta los juegos que tienes, los que estás jugando y los que
+      terminaste, con tu nota y tus horas. Todo se guarda en tu equipo.</p>
+
+    <ol class="welcome-steps">
+      <li class="welcome-step">
+        <span class="ws-num" aria-hidden="true">1</span>
+        <div class="ws-body">
+          <h3 class="ws-title">Añade tu primer juego</h3>
+          <p class="ws-text">Escribe el nombre y elige en qué estado está: por empezar, jugando o terminado.
+            Lo demás es opcional.</p>
+          <button type="button" class="btn btn-primary btn-sm" data-action="openAddGame" data-icon="plus">Añadir juego</button>
+        </div>
+      </li>
+      <li class="welcome-step" id="welcomeIgdb">
+        <span class="ws-num" aria-hidden="true">2</span>
+        <div class="ws-body">
+          <h3 class="ws-title">Conecta IGDB <span class="ws-tag">opcional · gratis</span></h3>
+          <p class="ws-text">IGDB es una base de datos pública de videojuegos. Con ella cada juego trae
+            portada, sinopsis, géneros y fecha de salida sin que tengas que escribirlos.</p>
+          <p class="ws-done" id="welcomeIgdbDone" hidden>Ya está conectado.</p>
+          <button type="button" class="btn btn-ghost btn-sm" id="welcomeIgdbBtn" data-action="openModal:igdbModal" data-icon="key">Conectar IGDB</button>
+        </div>
+      </li>
+      <li class="welcome-step">
+        <span class="ws-num" aria-hidden="true">3</span>
+        <div class="ws-body">
+          <h3 class="ws-title">¿Ya tienes una lista?</h3>
+          <p class="ws-text">Importa una hoja de Excel con una columna llamada «Juego» o «Nombre», o restaura un respaldo
+            descargado desde esta app.</p>
+          <div class="ws-actions">
+            <button type="button" class="btn btn-ghost btn-sm" data-action="pickXlsx" data-icon="folder">Importar Excel</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-action="pickJson" data-icon="upload">Restaurar respaldo</button>
+          </div>
+        </div>
+      </li>
+    </ol>
+
+    <p class="welcome-foot">¿Juegas en Steam, PlayStation o Xbox? Más adelante puedes conectar tus cuentas
+      en <button type="button" class="link-btn" data-action="switchTab:trofeos;openAchModal">Trofeos → Conexiones</button>
+      para traer tus logros y horas jugadas.<br>
+      ¿Solo quieres ver cómo queda con juegos? Abre <code>ABRIR_DEMO.bat</code>: carga una biblioteca de ejemplo
+      sin tocar la tuya.</p>
+  </div>
+
+  <!-- Hueco donde vive la barra de filtros mientras estás en el Dashboard.
+       Es LA MISMA barra que usa la Biblioteca: switchTab la mueve de un hueco
+       al otro, así que hay una sola selección activa y un solo juego de ids. -->
+  <div id="dfMount">
+
+  <div class="dash-filter" id="gtFilterBar">
+    <div class="dash-filter-top">
+      <input type="text" class="filter-input" id="dfSearch" placeholder="Buscar por nombre…" aria-label="Buscar juegos">
+      <button class="df-toggle" id="dfToggleBtn" data-action="DF.toggleBody" aria-expanded="false" aria-controls="dfBody">
+        <span data-icon="filter">Filtros</span>
+        <span class="df-count-badge" id="dfActiveCount" style="display:none">0</span>
+        <span class="chev" data-icon="chevron"></span>
+      </button>
+      <button class="df-clear" data-action="DF.clearAll" data-icon="refresh">Limpiar</button>
+    </div>
+    <div class="df-presets" id="dfPresets"></div>
+    <div class="df-chips" id="dfChips"></div>
+    <div class="df-body collapsed" id="dfBody">
+      <div class="df-facet">
+        <div class="df-facet-hdr"><span class="df-facet-title" data-icon="play">Estado</span></div>
+        <div class="df-opts" id="dfStatus"></div>
+      </div>
+      <div class="df-facet">
+        <div class="df-facet-hdr"><span class="df-facet-title" data-icon="monitor">Plataforma</span></div>
+        <div class="df-opts" id="dfPlatform"></div>
+      </div>
+      <div class="df-facet">
+        <div class="df-facet-hdr">
+          <span class="df-facet-title" data-icon="download">Tienda (PC)</span>
+          <button class="df-facet-mode" data-action="openStoreDetect" title="Busca tus juegos de PC en lo sincronizado de Steam y Xbox">DETECTAR</button>
+        </div>
+        <div class="df-opts" id="dfStore"></div>
+      </div>
+      <div class="df-facet">
+        <div class="df-facet-hdr"><span class="df-facet-title" data-icon="ticket">Adquisición · Game Pass</span></div>
+        <div class="df-opts" id="dfAcq"></div>
+      </div>
+      <div class="df-facet">
+        <div class="df-facet-hdr"><span class="df-facet-title" data-icon="calendar">Año terminado</span></div>
+        <div class="df-opts scroll" id="dfYear"></div>
+      </div>
+      <button class="df-more-btn" id="dfMoreBtn" data-action="DF.toggleMore" aria-expanded="false" aria-controls="dfMore">
+        <span id="dfMoreLbl">Más filtros: puntuación, logros, géneros, sagas</span><span class="chev" data-icon="chevron"></span>
+      </button>
+      <div class="df-more" id="dfMore">
+      <div class="df-facet">
+        <div class="df-facet-hdr"><span class="df-facet-title" data-icon="target">Puntuación</span></div>
+        <div class="df-range">
+          <input type="number" id="dfScoreMin" min="0" max="10" placeholder="min" aria-label="Nota mínima">
+          <span class="dash">–</span>
+          <input type="number" id="dfScoreMax" min="0" max="10" placeholder="max" aria-label="Nota máxima">
+        </div>
+        <div class="df-opts" id="dfScoreQuick"></div>
+      </div>
+      <div class="df-facet">
+        <div class="df-facet-hdr"><span class="df-facet-title" data-icon="trophy">Logros</span></div>
+        <div class="df-opts" id="dfAch"></div>
+      </div>
+      <div class="df-facet" style="grid-column:span 2">
+        <div class="df-facet-hdr">
+          <span class="df-facet-title" data-icon="tag">Géneros</span>
+          <button class="df-facet-mode" id="dfGenreMode" data-action="DF.toggleMode:genre" title="CUALQUIERA = al menos uno · TODOS = debe tenerlos todos">CUALQUIERA</button>
+        </div>
+        <div class="df-opts scroll" id="dfGenre"></div>
+      </div>
+      <div class="df-facet" style="grid-column:span 2">
+        <div class="df-facet-hdr"><span class="df-facet-title" data-icon="castle">Sagas / Series</span></div>
+        <div class="df-opts scroll" id="dfSaga"></div>
+      </div>
+      </div><!-- /#dfMore -->
+    </div>
+  </div>
+
+  </div><!-- /#dfMount -->
+
+  <div class="match-line" id="dfMatchLine" style="margin-bottom:14px"></div>
+
+  <div class="metric-strip">
+    <button type="button" class="metric accent clickable" data-action="DF.openInLibrary" title="Ver esta selección en la Biblioteca">
+      <span class="metric-ic" data-icon="gamepad"></span>
+      <span class="metric-body"><span class="metric-val" id="sTotal">0</span><span class="metric-lbl">Selección</span></span>
+    </button>
+    <div class="metric" title="Juegos terminados en la selección">
+      <span class="metric-ic" data-icon="trophy"></span>
+      <div class="metric-body"><span class="metric-val" id="sDone">0</span><span class="metric-lbl">Terminados</span></div>
+    </div>
+    <div class="metric" title="Nota media de los juegos puntuados">
+      <span class="metric-ic" data-icon="star"></span>
+      <div class="metric-body"><span class="metric-val" id="sAvgScore">0</span><span class="metric-lbl">Nota media</span></div>
+    </div>
+    <button type="button" class="metric clickable" data-action="scrollToHours" title="Tiempo jugado según tus cuentas de Steam, PlayStation (PS4/PS5) y Xbox. Clic: ver tus juegos más jugados.">
+      <span class="metric-ic" data-icon="clock"></span>
+      <span class="metric-body"><span class="metric-val" id="sHours">…</span><span class="metric-lbl" id="sHoursSub">Horas jugadas</span></span>
+    </button>
+    <button type="button" class="metric clickable" data-action="DF.quickFilter:status:playing" title="Filtrar: jugando ahora">
+      <span class="metric-ic" data-icon="play"></span>
+      <span class="metric-body"><span class="metric-val" id="sPlaying">0</span><span class="metric-lbl">Jugando</span></span>
+    </button>
+    <div class="metric" title="Meses seguidos terminando al menos un juego">
+      <span class="metric-ic" data-icon="flame"></span>
+      <div class="metric-body"><span class="metric-val" id="sStreak">0</span><span class="metric-lbl">Racha (meses)</span></div>
+    </div>
+  </div>
+  <!-- Cifras retiradas de la vista (se siguen calculando: las usan los atajos) -->
+  <div class="hidden"><span id="sTopTag">–</span><span id="sTopTagSub"></span><span id="sTopSaga">–</span><span id="sTopSagaSub"></span></div>
+
+  <!-- Meta anual (B8) -->
+  <div class="goal-card" id="goalCard">
+    <div class="goal-top">
+      <span class="goal-title" data-icon="target">Meta <span id="goalYear"></span></span>
+      <span class="goal-count" id="goalCount">—</span>
+      <button class="goal-edit" data-action="openWrapped" aria-label="Ver el resumen del año">Resumen del año</button>
+      <button class="goal-edit" data-action="openTasteProfile" aria-label="Ver tu perfil de gustos">Perfil de gustos</button>
+      <button class="goal-edit" data-action="editGoal" aria-label="Cambiar la meta">Cambiar</button>
+    </div>
+    <div class="goal-bar"><div class="goal-fill" id="goalFill" style="width:0%"></div></div>
+    <div class="goal-sub" id="goalSub"></div>
+  </div>
+
+  <!-- Lanzamientos: los de tu biblioteca y los más esperados por la comunidad -->
+  <div class="up-card" id="dashUpcoming"></div>
+
+  <div class="dash-charts" id="dashCharts">
+    <div class="cc">
+      <div class="cc-hdr"><h2 class="cc-title" data-icon="trophy">Terminados por año</h2><span class="cc-total" id="cYearTotal"></span></div>
+      <div id="cYear"></div>
+    </div>
+    <div class="cc">
+      <div class="cc-hdr"><h2 class="cc-title" data-icon="calendar">Por mes</h2><span class="cc-total" id="cMonthTotal"></span></div>
+      <div id="cMonth"></div>
+    </div>
+    <div class="cc">
+      <div class="cc-hdr"><h2 class="cc-title" data-icon="clock">Horas jugadas</h2><span class="cc-total" id="cHoursTotal"></span></div>
+      <div id="cHours"></div>
+    </div>
+    <div class="cc">
+      <div class="cc-hdr"><h2 class="cc-title" data-icon="target">Puntuaciones</h2><span class="cc-total" id="cScoreTotal"></span></div>
+      <div id="cScore"></div>
+    </div>
+    <div class="cc">
+      <div class="cc-hdr">
+        <h2 class="cc-title" data-icon="monitor">Plataforma</h2>
+        <div class="cc-tools chart-type-btns">
+          <button class="ctype-btn active" data-action="setChartType:cPlat:donut:$el" aria-label="Ver como donut" aria-pressed="true">◎</button>
+          <button class="ctype-btn" data-action="setChartType:cPlat:bar:$el" aria-label="Ver como barras" aria-pressed="false">▬</button>
+        </div>
+      </div>
+      <div id="cPlat"></div>
+    </div>
+    <div class="cc">
+      <div class="cc-hdr"><h2 class="cc-title" data-icon="tag">Géneros</h2><span class="cc-total" id="cGenresTotal"></span></div>
+      <div id="cGenres"></div>
+    </div>
+  </div>
+
+  <div class="section-hdr">
+    <div class="section-title" data-icon="layers">Tu backlog</div>
+  </div>
+  <div class="bk-card" id="backlogInsights"></div>
+
+  <!-- Lo que se mira menos: plegado. Se pinta al abrirlo. -->
+  <details class="dash-more" id="dashMore">
+    <summary><span data-icon="chevron"></span> Más gráficos <span class="dash-more-hint">estado, obtención, sagas, estudios, tu nota frente a la crítica, día de la semana y tu año día a día</span></summary>
+    <div class="dash-charts">
+      <div class="cc">
+        <div class="cc-hdr">
+          <h2 class="cc-title" data-icon="play">Estado</h2>
+          <div class="cc-tools chart-type-btns">
+            <button class="ctype-btn active" data-action="setChartType:cStatus:donut:$el" aria-label="Ver como donut" aria-pressed="true">◎</button>
+            <button class="ctype-btn" data-action="setChartType:cStatus:bar:$el" aria-label="Ver como barras" aria-pressed="false">▬</button>
+          </div>
+        </div>
+        <div id="cStatus"></div>
+      </div>
+      <div class="cc">
+        <div class="cc-hdr">
+          <h2 class="cc-title" data-icon="cart">Obtención</h2>
+          <div class="cc-tools chart-type-btns">
+            <button class="ctype-btn active" data-action="setChartType:cAcq:donut:$el" aria-label="Ver como donut" aria-pressed="true">◎</button>
+            <button class="ctype-btn" data-action="setChartType:cAcq:bar:$el" aria-label="Ver como barras" aria-pressed="false">▬</button>
+          </div>
+        </div>
+        <div id="cAcq"></div>
+      </div>
+      <div class="cc">
+        <div class="cc-hdr"><h2 class="cc-title" data-icon="castle">Sagas / Series</h2><span class="cc-total" id="cSeriesTotal"></span></div>
+        <div id="cSeries"></div>
+      </div>
+      <div class="cc">
+        <div class="cc-hdr"><h2 class="cc-title" data-icon="gamepad">Desarrolladores</h2><span class="cc-total" id="cDevsTotal"></span></div>
+        <div id="cDevs"></div>
+      </div>
+      <div class="cc">
+        <div class="cc-hdr"><h2 class="cc-title" data-icon="target">¿Duro o generoso?</h2><span class="cc-total" id="cBiasTotal"></span></div>
+        <div id="cBias"></div>
+      </div>
+      <div class="cc">
+        <div class="cc-hdr"><h2 class="cc-title" data-icon="dashboard">Día de semana</h2><span class="cc-total" id="cWeekTotal"></span></div>
+        <div id="cWeek"></div>
+      </div>
+    </div>
+    <div class="section-hdr">
+      <div class="section-title" data-icon="calendar">Tu año de terminados</div>
+    </div>
+    <div class="hm-card" id="dashHeatmap"></div>
+  </details>
+
+  <div class="section-hdr">
+    <div class="section-title">Últimos de la selección <span class="section-count" id="recentCnt">0</span></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <button class="btn btn-ghost btn-sm" data-action="exportSelectionXLSX" data-icon="download">Excel</button>
+      <button class="btn btn-ghost btn-sm" data-action="exportSelectionJSON" data-icon="download">JSON</button>
+      <button class="btn btn-ghost btn-sm" data-action="DF.openInLibrary">Abrir en Biblioteca →</button>
+    </div>
+  </div>
+  <div class="game-grid" id="recentGrid"></div>
+</section>
+
+<!-- ══════════════════════════ BIBLIOTECA ══════════════════════════ -->
+<section class="view" id="view-games" aria-label="Biblioteca">
+  <!-- Hueco de la barra de filtros compartida (la misma que el Dashboard) -->
+  <div id="libMount"></div>
+
+  <!-- Lo único propio de la Biblioteca: cómo se ordena y cómo se muestra -->
+  <div class="lib-bar">
+    <select class="filter-select" id="gViewMode" aria-label="Vista">
+      <option value="normal">Biblioteca</option>
+      <option value="incomplete">Incompletos</option>
+      <option value="timeline">Línea de tiempo</option>
+      <option value="sagas">Por sagas</option>
+      <option value="wish">Deseados por prioridad</option>
+    </select>
+
+    <select class="filter-select" id="gSort" aria-label="Ordenar">
+      <option value="added-d">Añadidos recientemente</option>
+      <option value="name">Nombre A-Z</option>
+      <option value="name-a">Nombre Z-A</option>
+      <option value="score-d">Mejor puntuados</option>
+      <option value="score-a">Peor puntuados</option>
+      <option value="date-d">Terminados recientemente</option>
+      <option value="date-a">Terminados hace más tiempo</option>
+      <option value="played-d">Más jugados (tus cuentas)</option>
+      <option value="played-a">Menos jugados (tus cuentas)</option>
+    </select>
+
+    <div class="view-toggle" role="group" aria-label="Modo de vista">
+      <button class="vt-btn active" id="vGrid" data-action="setView:grid" aria-label="Vista de cuadrícula" aria-pressed="true" data-icon="grid"></button>
+      <button class="vt-btn" id="vList" data-action="setView:list" aria-label="Vista de lista" aria-pressed="false" data-icon="list"></button>
+    </div>
+
+    <button class="lib-filters-btn" id="bulkToggleBtn" data-action="toggleBulkMode" title="Seleccionar varios juegos">
+      <span data-icon="layers">Seleccionar</span>
+    </button>
+  </div>
+
+  <!-- Barra de edición en lote (aparece en modo selección) -->
+  <div class="bulk-bar" id="bulkBar" role="region" aria-label="Edición en lote">
+    <span class="bulk-count" id="bulkCount">0 seleccionados</span>
+    <select class="filter-select" id="bulkStatus" data-change="bulkSetStatus:$el" aria-label="Cambiar estado a la selección"><option value="">Cambiar estado…</option></select>
+    <select class="filter-select" id="bulkPlatform" data-change="bulkSetPlatform:$el" aria-label="Cambiar plataforma a la selección"><option value="">Cambiar plataforma…</option></select>
+    <select class="filter-select" id="bulkStore" data-change="bulkSetStore:$el" aria-label="Cambiar tienda a la selección"><option value="">Tienda (PC)…</option></select>
+    <select class="filter-select" id="bulkAcq" data-change="bulkSetAcq:$el" aria-label="Cambiar adquisición a la selección"><option value="">Adquisición…</option></select>
+    <button class="btn btn-ghost btn-sm" data-action="openCoverDownload:sel" data-icon="download">Portadas</button>
+    <button class="btn btn-ghost btn-sm" data-action="bulkDelete" data-icon="trash">Eliminar</button>
+    <button class="btn btn-ghost btn-sm" data-action="toggleBulkMode">Salir</button>
+  </div>
+
+  <div class="section-hdr">
+    <div class="section-title">Biblioteca <span class="section-count" id="libCnt">0</span></div>
+    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
+      <div id="fetchProgress" class="hidden">
+        <div class="progress-wrap">
+          <div class="progress-text" id="fetchTxt">Cargando portadas…</div>
+          <div class="progress-bar"><div class="progress-fill" id="fetchBar" style="width:0%"></div></div>
+        </div>
+      </div>
+      <button class="btn btn-ghost btn-sm" data-action="openPickModal" data-icon="target">Elige por mí</button>
+      <details class="tools-menu" id="toolsMenu">
+        <summary class="btn btn-ghost btn-sm" data-icon="sliders">Herramientas</summary>
+        <div class="tools-list" role="menu">
+          <button role="menuitem" data-action="openReview:data" data-icon="pencil">Completar datos que faltan…</button>
+          <button role="menuitem" id="coverBtn" data-action="smartLoadCovers" data-icon="image" title="Busca en IGDB las portadas que falten">Portadas</button>
+          <button role="menuitem" id="enrichBtn" data-action="smartEnrich" data-icon="sliders" title="Estudio, notas de la crítica y géneros desde IGDB">Completar datos</button>
+          <button role="menuitem" data-action="openCoverDownload" data-icon="download">Descargar portadas…</button>
+          <button role="menuitem" data-action="openMergeModal" data-icon="layers">Fusionar duplicados…</button>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <div id="sagasLibWrap" class="hidden"><div id="sagasLibContent"></div></div>
+  <div id="timelineWrap" class="hidden"><div id="timelineContent"></div></div>
+  <div id="incompleteWrap" class="hidden">
+    <div class="inc-filters" id="incFilters"></div>
+    <div id="incompleteContent"></div>
+  </div>
+
+  <div id="playingLibWrap" class="hidden">
+    <div class="playing-grid" id="playingLibGrid"></div>
+    <div id="playingLibEmpty" class="hidden empty-state">
+      <div class="es-ic" data-icon="gamepad"></div>
+      <div>No tienes juegos marcados como «Jugando».</div>
+    </div>
+  </div>
+
+  <div id="wishLibWrap" class="hidden">
+    <div class="wish-hint" id="wishHint" data-icon="target">Arrastra las portadas para ordenar por prioridad. El nº 1 es lo próximo que quieres jugar.</div>
+    <div class="game-grid" id="wishLibGrid"></div>
+    <div id="wishLibEmpty" class="hidden empty-state">
+      <div class="es-ic" data-icon="heart"></div>
+      <div>No tienes juegos en la lista de deseos.</div>
+    </div>
+  </div>
+
+  <div id="gridWrap"><div class="game-grid" id="gGrid"></div></div>
+
+  <div id="listWrap" class="hidden table-wrap">
+    <table class="game-table">
+      <thead><tr>
+        <th style="width:42px"><span class="sr-only">Portada</span></th>
+        <th data-action="toggleSort:name">Juego ↕</th>
+        <th data-action="toggleSort:date">Terminado ↕</th>
+        <th>Estado</th>
+        <th>Plataforma</th>
+        <th>Adq.</th>
+        <th data-action="toggleSort:score">Punt. ↕</th>
+        <th data-action="toggleSort:played" title="Horas jugadas según tus cuentas de Steam, PlayStation y Xbox. Entre paréntesis, lo que dura la historia (HowLongToBeat)">Jugadas ↕</th>
+        <th>Acciones</th>
+      </tr></thead>
+      <tbody id="gTableBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ══════════════════════════ DESCUBRIR ══════════════════════════
+     Recomendados + Próximos en una sola pestaña. Buscar un juego concreto
+     está ahora en "+ Juego"; descargar portadas, en la Biblioteca. -->
+<section class="view" id="view-descubrir" aria-label="Descubrir">
+  <div class="tr-tabs" role="tablist" aria-label="Qué descubrir">
+    <button class="tr-tab on" id="dscTab-rec" role="tab" aria-selected="true" data-action="discoverTab:rec" data-icon="star">Recomendados para ti</button>
+    <button class="tr-tab" id="dscTab-up" role="tab" aria-selected="false" data-action="discoverTab:up" data-icon="calendar">Próximos lanzamientos</button>
+  </div>
+
+  <div id="dscRec">
+    <p class="dsc-intro">Juegos bien valorados por la crítica de los géneros que tú puntúas más alto, y que todavía no tienes.</p>
+    <div class="filters-bar" style="align-items:center">
+      <div class="filter-group" style="min-width:210px">
+        <label class="filter-label" for="recGenre">Género</label>
+        <select class="form-input" id="recGenre" data-change="renderRecBasis;autoRecommend">
+          <option value="">Automático (mis favoritos)</option>
+        </select>
+      </div>
+      <div class="filter-group" style="flex:1;min-width:200px">
+        <span class="filter-label" id="recBasisLabel">Basado en tus géneros favoritos</span>
+        <div class="rec-basis" id="recBasis"></div>
+      </div>
+      <button class="btn btn-primary" id="recBtn" data-action="loadRecommendations" data-icon="refresh" title="Vuelve a pedir recomendaciones a IGDB (si no, se reutilizan las de las últimas 12 horas)">Actualizar</button>
+    </div>
+    <div id="recStatus" style="font-size:0.8rem;color:var(--text3);margin-bottom:14px;min-height:20px" role="status"></div>
+    <div id="recGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px"></div>
+  </div>
+
+  <div id="dscUp" class="hidden">
+    <p class="dsc-intro">Juegos de tu biblioteca que aún no han salido (o acaban de salir), los lanzamientos destacados por fecha y lo que viene en tus géneros.</p>
+    <div class="section-hdr">
+      <div class="section-title" data-icon="calendar">En tu biblioteca</div>
+    </div>
+    <div id="upcomingOwned"></div>
+    <div class="section-hdr" style="margin-top:26px">
+      <div class="section-title" data-icon="flame">Lanzamientos destacados</div>
+      <button class="btn btn-ghost btn-sm" data-action="refreshCalendar" data-icon="refresh" title="Vuelve a pedirlos a IGDB (si no, se reutilizan los de las últimas 12 horas)">Actualizar</button>
+    </div>
+    <p class="dsc-intro" style="margin-top:-6px">Los más esperados por la comunidad, recién salidos y por salir, ordenados por fecha.</p>
+    <div id="upcomingHyped"></div>
+    <div class="section-hdr" style="margin-top:26px">
+      <div class="section-title" data-icon="star">Por tus géneros</div>
+      <button class="btn btn-ghost btn-sm" data-action="discoverUpcoming" data-icon="refresh">Buscar por tus géneros</button>
+    </div>
+    <div id="upcomingDiscover"><div class="up-empty">Pulsa «Buscar por tus géneros» para ver lanzamientos anticipados que encajan contigo.</div></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ TROFEOS (aparte de la biblioteca) ══════════════════════════ -->
+<section class="view" id="view-trofeos" aria-label="Trofeos">
+  <div class="section-hdr">
+    <div>
+      <h2 style="font-family:var(--font-display);font-size:1.3rem;letter-spacing:3px;color:var(--accent3);margin-bottom:4px">TROFEOS</h2>
+      <p style="font-size:0.8rem;color:var(--text2)">Platinos y juegos al 100 % de PlayStation, Xbox y Steam, más los que marcas a mano. No se mezcla con tu biblioteca.</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn btn-primary btn-sm" data-action="trCapture" data-icon="image" title="Crear una imagen para compartir">Capturar</button>
+      <button class="btn btn-ghost btn-sm" id="trSyncAll" data-action="syncAllAch" data-icon="refresh">Sincronizar</button>
+      <button class="btn btn-ghost btn-sm" data-action="openAchModal" data-icon="key">Conexiones</button>
+    </div>
+  </div>
+  <div class="tr-tabs" role="tablist">
+    <button class="tr-tab on" id="trTabGames" role="tab" aria-selected="true" data-action="trView:games">Juegos</button>
+    <button class="tr-tab" id="trTabTime" role="tab" aria-selected="false" data-action="trView:time">Línea de tiempo</button>
+    <button class="tr-tab" id="trTabAll" role="tab" aria-selected="false" data-action="trView:all">Todos los trofeos</button>
+  </div>
+
+  <!-- Juegos -->
+  <div id="trGamesView">
+    <div class="tr-stats" id="trStats"></div>
+    <div id="trNear"></div>
+    <div id="trNext"></div>
+    <div class="tr-filters">
+      <div id="trFilters"></div>
+      <div class="tr-fside">
+        <input type="search" class="form-input" id="trSearch" placeholder="Buscar juego…" aria-label="Buscar juegos">
+        <select class="form-input" id="trSort" aria-label="Ordenar">
+          <option value="recent">Más recientes</option>
+          <option value="name">Por nombre</option>
+          <option value="pct">Por progreso</option>
+        </select>
+        <button class="df-opt" id="trGroupBtn" data-action="trToggleGroup" aria-pressed="false">Agrupar por plataforma</button>
+      </div>
+    </div>
+    <div class="tr-synced" id="trSynced"></div>
+    <div id="trGrid"></div>
+  </div>
+
+  <!-- Línea de tiempo de platinos -->
+  <div id="trTimeView" class="hidden">
+    <div class="tr-stats" id="tlStats"></div>
+    <div class="tr-filters"><div id="tlFilters"></div></div>
+    <div id="tlList"></div>
+  </div>
+
+  <!-- Todos los trofeos (estilo PSNProfiles) -->
+  <div id="trAllView" class="hidden">
+    <div class="tr-stats" id="taStats"></div>
+    <div class="tr-filters">
+      <div id="taFilters"></div>
+      <div class="tr-fside">
+        <input type="search" class="form-input" id="taSearch" placeholder="Trofeo o juego…" aria-label="Buscar trofeos">
+        <select class="form-input" id="taSort" aria-label="Ordenar">
+          <option value="recent">Más recientes</option>
+          <option value="rare">Más raros</option>
+          <option value="game">Por juego</option>
+        </select>
+        <div class="view-toggle" role="group" aria-label="Vista de los trofeos">
+          <button class="vt-btn active" id="taGamesBtn" data-action="taLayout:games" aria-label="Por juego" title="Por juego: carátulas; pulsa una para ver conseguidos y pendientes" aria-pressed="true" data-icon="image"></button>
+          <button class="vt-btn" id="taGridBtn" data-action="taLayout:grid" aria-label="Mosaico" title="Mosaico: caben más en pantalla" aria-pressed="false" data-icon="grid"></button>
+          <button class="vt-btn" id="taListBtn" data-action="taLayout:list" aria-label="Lista" title="Lista: descripciones completas" aria-pressed="false" data-icon="list"></button>
+        </div>
+      </div>
+    </div>
+    <div class="ta-list ta-grid" id="taList"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════ MODALES ══════════════════════════ -->
+
+<!-- Configuración de IGDB -->
+<div class="modal-overlay" id="igdbModal" role="dialog" aria-modal="true" aria-labelledby="igdbModalTitle" aria-hidden="true">
+  <div class="modal">
+    <h2 class="modal-title" id="igdbModalTitle" data-icon="key">Configurar IGDB</h2>
+    <p style="font-size:0.78rem;color:var(--text2);margin-bottom:12px;line-height:1.6">
+      Usa credenciales de <a href="https://dev.twitch.tv" target="_blank" rel="noopener" style="color:var(--accent3)">Twitch Developers</a>: regístrate, crea una aplicación y copia el Client ID y el Client Secret.
+    </p>
+    <div class="form-field">
+      <label class="form-label" for="igdbCID">Client ID</label>
+      <input type="text" class="form-input" id="igdbCID" autocomplete="off">
+    </div>
+    <div class="form-field">
+      <label class="form-label" for="igdbCSec">Client Secret</label>
+      <input type="password" class="form-input" id="igdbCSec" autocomplete="off">
+    </div>
+    <div style="font-size:0.75rem;color:var(--text3);padding:8px;background:rgba(48,217,136,0.08);border:1px solid rgba(48,217,136,0.2);border-radius:6px;margin-bottom:10px">
+      Las credenciales se guardan en <b>config.json</b>, en tu equipo y del lado del servidor — ya no quedan expuestas en el navegador.
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-primary" data-action="saveIGDB" data-icon="save">Guardar y conectar</button>
+      <button class="btn btn-ghost" data-action="closeModal:igdbModal">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Datos: respaldo, import/export -->
+<div class="modal-overlay" id="dataModal" role="dialog" aria-modal="true" aria-labelledby="dataModalTitle" aria-hidden="true">
+  <div class="modal">
+    <h2 class="modal-title" id="dataModalTitle" data-icon="save">Datos y respaldos</h2>
+
+    <div class="form-label" style="margin-bottom:8px">Excel (.xlsx)</div>
+    <div style="display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap">
+      <button class="btn btn-ghost btn-sm" data-action="pickXlsx" data-icon="folder">Importar Excel</button>
+      <button class="btn btn-ghost btn-sm" data-action="exportXLSX" data-icon="download">Exportar Excel</button>
+    </div>
+
+    <div class="form-label" style="margin-bottom:8px">Respaldo completo (JSON)</div>
+    <p style="font-size:0.75rem;color:var(--text2);margin-bottom:8px;line-height:1.5">
+      Incluye juegos, portadas, sinopsis, tiempos de HLTB y todos los overrides. Es el respaldo que conviene guardar.
+    </p>
+    <div style="display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap">
+      <button class="btn btn-ghost btn-sm" data-action="pickJson" data-icon="upload">Restaurar JSON</button>
+      <button class="btn btn-primary btn-sm" data-action="exportJSON" data-icon="download">Descargar respaldo</button>
+      <button class="btn btn-ghost btn-sm" data-action="exportShowcase" data-icon="star">Página para compartir</button>
+    </div>
+
+    <div class="form-label" style="margin-bottom:8px">Salud de datos</div>
+    <p style="font-size:0.75rem;color:var(--text2);margin-bottom:8px;line-height:1.5">
+      Qué le falta a tu biblioteca y cómo arreglarlo de un tirón.
+    </p>
+    <div id="dataHealth" style="margin-bottom:18px"></div>
+
+    <div class="form-label" style="margin-bottom:8px">Descripciones</div>
+    <p style="font-size:0.75rem;color:var(--text2);margin-bottom:8px;line-height:1.5">
+      Las sinopsis se traducen solas al abrir la app. Si el traductor estaba
+      saturado y quedó alguna en inglés, aquí puedes reintentarlo.
+    </p>
+    <div style="display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap;align-items:center">
+      <button class="btn btn-ghost btn-sm" data-action="autoTranslatePending" data-icon="text">Traducir pendientes</button>
+      <span style="font-size:0.75rem;color:var(--text3)" id="pendingTransCount"></span>
+    </div>
+
+    <div class="form-label" style="margin-bottom:8px">Copias automáticas</div>
+    <p style="font-size:0.75rem;color:var(--text2);margin-bottom:8px;line-height:1.5">
+      El servidor guarda una copia al arrancar, cada 10 minutos de uso y siempre antes de un borrado masivo o una restauración. Se conservan las 10 últimas (comprimidas) en <code>data/backups/</code>.
+    </p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
+      <button class="btn btn-ghost btn-sm" data-action="backupNow" data-icon="save">Crear copia ahora</button>
+      <button class="btn btn-ghost btn-sm" data-action="renderBackups" data-icon="folder">Ver copias</button>
+    </div>
+    <div id="backupsList" class="backups-list"></div>
+
+    <div class="form-label" style="margin:18px 0 8px">Mantenimiento</div>
+    <p style="font-size:0.75rem;color:var(--text2);margin-bottom:8px;line-height:1.5">
+      Las portadas de juegos que borraste siguen ocupando espacio en <code>covers/</code>. Puedes eliminar las que ya no usa ningún juego.
+    </p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn btn-ghost btn-sm" data-action="cleanupOrphanCovers" data-icon="trash">Limpiar portadas huérfanas</button>
+      <button class="btn btn-ghost btn-sm" data-action="openMergeModal;closeModal:dataModal" data-icon="layers">Fusionar duplicados</button>
+    </div>
+
+    <div class="modal-footer" style="margin-top:16px">
+      <button class="btn btn-ghost" data-action="closeModal:dataModal" style="margin-left:auto">Cerrar</button>
+    </div>
+  </div>
+</div>
+<input type="file" id="xlsxIn" accept=".xlsx,.xls" class="hidden" data-change="importXLSX:$el">
+<input type="file" id="jsonIn" accept=".json" class="hidden" data-change="importJSON:$el">
+
+<!-- Captura / collage en PNG (Trofeos y Resumen del año) -->
+<div class="modal-overlay" id="capModal" role="dialog" aria-modal="true" aria-labelledby="capModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:820px">
+    <h2 class="modal-title" id="capModalTitle">Captura</h2>
+    <div class="cap-opts">
+      <div class="tr-frow"><span class="tr-flbl">Qué</span><div class="df-opts" id="capSrcs"></div></div>
+      <div class="cap-hint" id="capHint"></div>
+      <div class="tr-frow"><span class="tr-flbl">Formato</span><div class="df-opts" id="capFmts"></div></div>
+      <div class="tr-frow" id="capChoiceRow"><span class="tr-flbl">&nbsp;</span><div class="df-opts" id="capChoice"></div></div>
+      <div class="tr-frow"><span class="tr-flbl">Mostrar</span><div class="df-opts" id="capToggles"></div></div>
+    </div>
+    <div class="cap-preview">
+      <img id="capImg" alt="Vista previa de la captura">
+      <div class="ach-msg cap-busy hidden" id="capBusy" aria-live="polite"></div>
+    </div>
+    <div class="tr-synced" id="capInfo" style="margin-top:8px"></div>
+    <div class="modal-footer" id="capActions" style="margin-top:12px">
+      <button class="btn btn-primary" data-cap data-action="capDownload" data-icon="download">Descargar PNG</button>
+      <button class="btn btn-ghost" data-cap data-action="capCopy" data-icon="image">Copiar</button>
+      <button class="btn btn-ghost" data-action="closeModal:capModal" style="margin-left:auto">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Detalle de trofeos de un juego (pestaña Trofeos) -->
+<div class="modal-overlay" id="trModal" role="dialog" aria-modal="true" aria-labelledby="trModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:560px">
+    <h2 class="modal-title" id="trModalTitle"></h2>
+    <div id="trModalBody" aria-live="polite"></div>
+    <div class="modal-footer" style="margin-top:14px">
+      <button class="btn btn-ghost" data-action="closeModal:trModal" style="margin-left:auto">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Logros / trofeos: Steam, PlayStation, Xbox -->
+<div class="modal-overlay" id="achModal" role="dialog" aria-modal="true" aria-labelledby="achModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:620px">
+    <h2 class="modal-title" id="achModalTitle" data-icon="trophy">Logros y trofeos</h2>
+    <p style="font-size:0.75rem;color:var(--text2);margin-bottom:14px;line-height:1.55">
+      Trae tus <b>platinos</b> y juegos al <b>100&nbsp;%</b> a la pestaña <b>Trofeos</b>. Se guardan aparte: tu biblioteca no se toca.
+      Las claves se guardan en <b>config.json</b>, en tu equipo; el navegador no las ve.
+    </p>
+
+    <div class="ach-card">
+      <div class="ach-card-hdr"><b>Steam</b><span class="ach-st" id="achSt-steam">…</span></div>
+      <ol class="ach-steps">
+        <li>Crea una clave en <a href="https://steamcommunity.com/dev/apikey" target="_blank" rel="noopener">steamcommunity.com/dev/apikey</a> (en «dominio» pon <code>localhost</code>).</li>
+        <li>Tu SteamID: pega la URL de tu perfil o el número de 17 cifras.</li>
+        <li>En Steam: Perfil → Editar perfil → Privacidad → <b>Detalles del juego: Público</b>.</li>
+      </ol>
+      <div class="form-row">
+        <div class="form-field"><label class="form-label" for="achSteamKey">Clave API</label>
+          <input type="password" class="form-input" id="achSteamKey" autocomplete="off"></div>
+        <div class="form-field"><label class="form-label" for="achSteamId">SteamID o URL de perfil</label>
+          <input type="text" class="form-input" id="achSteamId" autocomplete="off" placeholder="https://steamcommunity.com/id/…"></div>
+      </div>
+      <div class="ach-btns">
+        <button class="btn btn-ghost btn-sm" data-action="saveAchConfig:steam" data-icon="save">Guardar</button>
+        <button class="btn btn-primary btn-sm" data-action="syncAch:steam" data-icon="refresh">Sincronizar</button>
+      </div>
+    </div>
+
+    <div class="ach-card">
+      <div class="ach-card-hdr"><b>PlayStation</b><span class="ach-st" id="achSt-psn">…</span></div>
+      <ol class="ach-steps">
+        <li>Inicia sesión en <a href="https://www.playstation.com" target="_blank" rel="noopener">playstation.com</a> en este navegador.</li>
+        <li>Abre <a href="https://ca.account.sony.com/api/v1/ssocookie" target="_blank" rel="noopener">ca.account.sony.com/api/v1/ssocookie</a> y copia el texto (puedes pegarlo entero).</li>
+        <li>Caduca a los ~2 meses: si la sincronización lo pide, repite estos pasos.</li>
+      </ol>
+      <p class="ach-warn" role="note"><b>Antes de pegarlo:</b> el NPSSO es la llave de tu sesión de PlayStation, no solo de tus trofeos. Se guarda únicamente en <code>config.json</code>, en este equipo, y no se envía a nadie más que a Sony. No lo compartas nunca. Sony no ofrece una API pública de trofeos: esta conexión usa la misma que su app móvil, de forma no oficial. Es lo habitual en otros proyectos, pero Sony podría cambiarla o bloquearla.</p>
+      <div class="form-field"><label class="form-label" for="achNpsso">NPSSO</label>
+        <input type="password" class="form-input" id="achNpsso" autocomplete="off"></div>
+      <div class="ach-btns">
+        <button class="btn btn-ghost btn-sm" data-action="saveAchConfig:psn" data-icon="save">Guardar</button>
+        <button class="btn btn-primary btn-sm" data-action="syncAch:psn" data-icon="refresh">Sincronizar</button>
+      </div>
+    </div>
+
+    <div class="ach-card">
+      <div class="ach-card-hdr"><b>Xbox</b> <span style="font-size:0.75rem;color:var(--text3)">vía OpenXBL</span><span class="ach-st" id="achSt-xbox">…</span></div>
+      <ol class="ach-steps">
+        <li>Entra en <a href="https://xbl.io" target="_blank" rel="noopener">xbl.io</a> con tu cuenta Microsoft.</li>
+        <li>En tu perfil, crea una <b>API Key</b> y cópiala. Incluye juegos de consola y de PC (Game Pass).</li>
+      </ol>
+      <div class="form-field"><label class="form-label" for="achXblKey">Clave de OpenXBL</label>
+        <input type="password" class="form-input" id="achXblKey" autocomplete="off"></div>
+      <div class="ach-btns">
+        <button class="btn btn-ghost btn-sm" data-action="saveAchConfig:xbox" data-icon="save">Guardar</button>
+        <button class="btn btn-primary btn-sm" data-action="syncAch:xbox" data-icon="refresh">Sincronizar</button>
+      </div>
+    </div>
+
+    <div id="achResult" aria-live="polite"></div>
+
+    <div class="modal-footer" style="margin-top:14px">
+      <button class="btn btn-ghost" data-action="closeModal:achModal" style="margin-left:auto">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Atajos de teclado -->
+<div class="modal-overlay" id="helpModal" role="dialog" aria-modal="true" aria-labelledby="helpModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:420px">
+    <h2 class="modal-title" id="helpModalTitle" data-icon="keyboard">Atajos de teclado</h2>
+    <div style="display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:0.82rem;color:var(--text2)">
+      <kbd>/</kbd><span>Buscar en la vista actual</span>
+      <kbd>n</kbd><span>Nuevo juego</span>
+      <kbd>g</kbd><span>Vista de cuadrícula</span>
+      <kbd>l</kbd><span>Vista de lista</span>
+      <kbd>b</kbd><span>Plegar / desplegar el menú</span>
+      <kbd>t</kbd><span>Cambiar tema</span>
+      <kbd>+ / −</kbd><span>Texto más grande / más pequeño</span>
+      <kbd>z</kbd><span>Deshacer el último cambio</span>
+      <kbd>1</kbd><span>Dashboard</span>
+      <kbd>2</kbd><span>Biblioteca</span>
+      <kbd>3</kbd><span>Descubrir</span>
+      <kbd>4</kbd><span>Trofeos</span>
+      <kbd>Esc</kbd><span>Cerrar ventana o menú</span>
+      <kbd>?</kbd><span>Esta ayuda</span>
+    </div>
+    <div class="modal-footer" style="margin-top:16px">
+      <button class="btn btn-ghost" data-action="closeModal:helpModal" style="margin-left:auto">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Agregar / editar juego.
+     Alta en un paso: escribes el nombre, eliges el juego de IGDB (portada,
+     géneros y saga se rellenan solos) y sólo se piden estado y plataforma.
+     La nota y la fecha aparecen al elegir "Terminado"; la tienda, con PC; el
+     resto queda en "Más detalles". -->
+<div class="modal-overlay" id="addModal" role="dialog" aria-modal="true" aria-labelledby="addModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:600px">
+    <h2 class="modal-title" id="addModalTitle">Agregar juego</h2>
+    <div class="form-field">
+      <label class="form-label" for="mName">Nombre del juego *</label>
+      <input type="text" class="form-input" id="mName" placeholder="Escribe y elige el juego de la lista… ej: God of War Ragnarök" autocomplete="off">
+    </div>
+    <div id="mIgdb" class="add-igdb">
+      <div class="add-igdb-status" id="mIgdbStatus" role="status"></div>
+      <div class="add-igdb-grid" id="mIgdbGrid"></div>
+    </div>
+    <div class="add-picked hidden" id="mPicked"></div>
+    <div class="form-row">
+      <div class="form-field">
+        <label class="form-label" for="mStatus">Estado</label>
+        <select class="form-input" id="mStatus"></select>
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="mPlatform">Plataforma</label>
+        <select class="form-input" id="mPlatform"></select>
+      </div>
+    </div>
+    <div class="form-field hidden" id="mStoreField">
+      <label class="form-label" for="mStore">Tienda (PC)</label>
+      <select class="form-input" id="mStore"></select>
+    </div>
+    <div class="form-row hidden" id="mDoneFields">
+      <div class="form-field">
+        <label class="form-label" for="mDate">Fecha de terminado</label>
+        <input type="date" class="form-input" id="mDate">
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="mScore">Puntuación (0-10)</label>
+        <input type="number" class="form-input" id="mScore" min="0" max="10" step="0.5" placeholder="8.5">
+        <div id="mScorePreview" class="add-score-hint"></div>
+      </div>
+    </div>
+    <details class="add-more" id="mMore">
+      <summary>Más detalles <span class="add-more-hint">adquisición, logros, saga</span></summary>
+      <div class="form-row">
+        <div class="form-field">
+          <label class="form-label" for="mAcq">Adquisición</label>
+          <select class="form-input" id="mAcq"></select>
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="mAch">Logros / trofeos</label>
+          <select class="form-input" id="mAch"></select>
+        </div>
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="mSaga">Saga / Serie</label>
+        <input type="text" class="form-input" id="mSaga" placeholder="Vacío = automático">
+      </div>
+    </details>
+    <div class="modal-footer">
+      <button class="btn btn-primary" data-action="saveGame" data-icon="save">Guardar</button>
+      <button class="btn btn-ghost" data-action="closeModal:addModal">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Descargar portadas (antes era una pestaña) -->
+<div class="modal-overlay" id="dlModal" role="dialog" aria-modal="true" aria-labelledby="dlModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:640px">
+    <h2 class="modal-title" id="dlModalTitle" data-icon="download">Descargar portadas</h2>
+    <p style="font-size:0.78rem;color:var(--text2);margin-bottom:12px;line-height:1.5">Guarda en tu equipo las portadas (WebP) de los juegos elegidos. Las que falten se buscan antes en IGDB.</p>
+    <div class="pill-row" id="dlPills" role="group" aria-label="Qué juegos" style="margin-bottom:10px">
+      <button class="pill hidden" id="dlPillSel" data-action="setDLRange:sel:$el" aria-pressed="false">Selección</button>
+      <button class="pill active" data-action="setDLRange:year:$el" aria-pressed="true">Terminados este año</button>
+      <button class="pill" data-action="setDLRange:view:$el" aria-pressed="false">Lo que muestra la Biblioteca</button>
+      <button class="pill" data-action="setDLRange:custom:$el" aria-pressed="false">Por fechas</button>
+    </div>
+    <div class="form-row" id="dlDates" style="display:none">
+      <div class="form-field">
+        <label class="form-label" for="dlFrom">Terminados desde</label>
+        <input type="date" class="form-input" id="dlFrom" data-change="renderDLGrid">
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="dlTo">Hasta</label>
+        <input type="date" class="form-input" id="dlTo" data-change="renderDLGrid">
+      </div>
+    </div>
+    <div style="font-size:0.8rem;color:var(--text2);margin-bottom:8px"><b id="dlCount">0</b> juegos</div>
+    <div id="dlProgress" class="hidden" style="margin-bottom:10px">
+      <div style="display:flex;justify-content:space-between;margin-bottom:5px">
+        <span id="dlProgressTxt" style="font-size:0.75rem;color:var(--text2);font-weight:600">Preparando…</span>
+        <span id="dlProgressPct" style="font-size:0.75rem;color:var(--accent3)">0%</span>
+      </div>
+      <div style="height:5px;background:var(--bg3);border-radius:3px;overflow:hidden">
+        <div id="dlProgressBar" style="height:100%;width:0%;background:linear-gradient(90deg,var(--accent),var(--cyan));border-radius:3px;transition:width 0.3s"></div>
+      </div>
+    </div>
+    <div class="dl-strip" id="dlGrid"></div>
+    <div class="modal-footer" style="margin-top:14px">
+      <button class="btn btn-primary" id="dlBtnOne" data-action="downloadCoversIndividual" data-icon="download">Descargar</button>
+      <button class="btn btn-ghost" data-action="closeModal:dlModal">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Detectar la tienda de los juegos de PC con lo sincronizado en Trofeos -->
+<div class="modal-overlay" id="storeModal" role="dialog" aria-modal="true" aria-labelledby="storeModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:600px">
+    <h2 class="modal-title" id="storeModalTitle" data-icon="download">Detectar tiendas de PC</h2>
+    <p style="font-size:0.78rem;color:var(--text2);margin-bottom:12px;line-height:1.5">Juegos de PC sin tienda que aparecen en tu cuenta de Steam o de Xbox (lo sincronizado en Trofeos). Desmarca lo que no sea correcto y aplica.</p>
+    <div id="storeBody"></div>
+    <div class="modal-footer" style="margin-top:14px">
+      <button class="btn btn-primary" id="storeApplyBtn" data-action="applyStoreSuggestions" data-icon="check">Aplicar</button>
+      <button class="btn btn-ghost" data-action="closeModal:storeModal">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Revisar: lo que la app puede actualizar por ti, siempre con tu confirmación -->
+<div class="modal-overlay" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:640px">
+    <h2 class="modal-title" id="reviewModalTitle" data-icon="check">Revisar</h2>
+    <div class="tr-tabs" role="tablist" id="revTabs"></div>
+    <div id="revBody"></div>
+  </div>
+</div>
+
+<!-- Resumen del año (D9) -->
+<div class="modal-overlay" id="wrapModal" role="dialog" aria-modal="true" aria-labelledby="wrapModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:560px">
+    <h2 class="modal-title" id="wrapModalTitle" data-icon="trophy">Resumen del año</h2>
+    <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap">
+      <label class="form-label" for="wrapYear" style="margin:0">Año</label>
+      <select class="form-input" id="wrapYear" style="width:auto"></select>
+    </div>
+    <div id="wrapPreview"></div>
+    <div class="modal-footer" style="margin-top:14px">
+      <button class="btn btn-ghost" data-action="downloadWrapped" data-icon="download">Descargar resumen</button>
+      <button class="btn btn-primary" data-action="closeModal:wrapModal;yearCollage" data-icon="image" title="Las portadas de los juegos que terminaste ese año">Collage de portadas</button>
+      <button class="btn btn-ghost" data-action="closeModal:wrapModal">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Perfil de gustos -->
+<div class="modal-overlay" id="tasteModal" role="dialog" aria-modal="true" aria-labelledby="tasteModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:520px">
+    <h2 class="modal-title" id="tasteModalTitle" data-icon="target">Perfil de gustos</h2>
+    <div id="tasteBody"></div>
+    <div class="modal-footer" style="margin-top:14px">
+      <button class="btn btn-ghost" data-action="closeModal:tasteModal" style="margin-left:auto">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Fusionar duplicados -->
+<div class="modal-overlay" id="mergeModal" role="dialog" aria-modal="true" aria-labelledby="mergeModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:560px">
+    <h2 class="modal-title" id="mergeModalTitle" data-icon="layers">Fusionar duplicados</h2>
+    <p style="font-size:0.75rem;color:var(--text2);margin-bottom:12px;line-height:1.5">
+      Fichas con el mismo nombre. Al fusionar se conserva la más completa y se rellenan sus huecos con las demás; el resto se elimina. Se guarda un backup antes.
+    </p>
+    <div id="mergeBody"></div>
+    <div class="modal-footer" style="margin-top:14px">
+      <button class="btn btn-ghost" data-action="closeModal:mergeModal" style="margin-left:auto">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Elige un juego al azar (B6) -->
+<div class="modal-overlay" id="pickModal" role="dialog" aria-modal="true" aria-labelledby="pickModalTitle" aria-hidden="true">
+  <div class="modal" style="max-width:460px">
+    <h2 class="modal-title" id="pickModalTitle" data-icon="target">¿A qué juego juego?</h2>
+    <p style="font-size:0.78rem;color:var(--text2);margin-bottom:14px;line-height:1.5">Elijo uno al azar de tu backlog para quitarte la decisión de encima.</p>
+    <div class="form-row">
+      <div class="form-field">
+        <label class="form-label" for="pickSource">De dónde</label>
+        <select class="form-input" id="pickSource" data-change="fillPickGenres">
+          <option value="all">Pendientes + deseados + jugando</option>
+          <option value="backlog">Solo pendientes</option>
+          <option value="wish">Solo deseados</option>
+          <option value="playing">Solo jugando</option>
+          <option value="both">Pendientes + deseados</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="pickHours">Máx. horas (HLTB)</label>
+        <select class="form-input" id="pickHours">
+          <option value="0">Cualquiera</option>
+          <option value="5">Muy corto (≤5 h)</option>
+          <option value="10">Corto (≤10 h)</option>
+          <option value="20">Medio (≤20 h)</option>
+          <option value="40">Largo (≤40 h)</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-field">
+      <label class="form-label" for="pickGenre">
+        <span>Género</span><span class="def-hint" id="pickGenreHint"></span>
+      </label>
+      <select class="form-input" id="pickGenre"><option value="">Cualquiera</option></select>
+    </div>
+    <div id="pickResult" style="margin:6px 0 12px"></div>
+    <div class="modal-footer">
+      <button class="btn btn-primary" data-action="pickRandomGame" data-icon="target">Sortear</button>
+      <button class="btn btn-ghost" data-action="closeModal:pickModal">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Detalle del juego -->
+<div class="modal-overlay" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="dName" aria-hidden="true">
+  <div class="modal detail-modal">
+    <div class="detail-body-scroll">
+
+      <div class="detail-hero">
+        <div class="detail-hero-bg" id="dHeroBg"></div>
+        <div class="detail-hero-in">
+          <div style="flex-shrink:0">
+            <img class="detail-cover hidden" id="dCover" src="" alt="">
+            <div class="detail-cover-ph" id="dCoverPH" data-icon="gamepad"></div>
+          </div>
+          <div class="detail-info">
+            <h2 class="detail-name" id="dName"></h2>
+            <div class="detail-meta" id="dMeta"></div>
+            <div class="detail-date" id="dDate"></div>
+            <div class="detail-synopsis" id="dSynopsis"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sin pestañas: la ficha se lee de arriba abajo. Tus datos primero (es
+           lo único que se edita), luego imágenes e información, y al final los
+           enlaces externos. En modo descubrimiento el bloque de datos no se
+           enseña, porque el juego todavía no es tuyo. -->
+
+      <!-- ═══ TUS DATOS ═══ -->
+      <div class="detail-panel" data-panel="datos">
+      <h3 class="detail-heading" data-icon="pencil">Tus datos</h3>
+      <div class="detail-extra" id="dExtraPanel">
+        <div class="detail-extra-field">
+          <label class="def-label" for="dStatus">Estado</label>
+          <select class="def-select" id="dStatus"></select>
+        </div>
+        <div class="detail-extra-field">
+          <label class="def-label" for="dPlatform">Plataforma</label>
+          <select class="def-select" id="dPlatform"></select>
+        </div>
+        <div class="detail-extra-field hidden" id="dStoreField">
+          <label class="def-label" for="dStore">Tienda (PC)</label>
+          <select class="def-select" id="dStore"></select>
+        </div>
+        <div class="detail-extra-field">
+          <label class="def-label" for="dAcq">Adquisición</label>
+          <select class="def-select" id="dAcq"></select>
+        </div>
+        <div class="detail-extra-field">
+          <label class="def-label" for="dAch">Logros / trofeos</label>
+          <select class="def-select" id="dAch"></select>
+        </div>
+        <div class="detail-extra-field">
+          <label class="def-label" for="dHours">
+            <span>Horas jugadas</span><span class="def-hint" id="dHoursHint"></span></label>
+          <input type="number" class="def-input" id="dHours" min="0" max="20000" step="0.5" placeholder="Para Epic, PS3, móvil…">
+        </div>
+        <div class="detail-extra-field">
+          <label class="def-label" for="dDateInput">Terminado</label>
+          <input type="date" class="def-input" id="dDateInput">
+        </div>
+        <div class="detail-extra-field">
+          <label class="def-label" for="dScore">Puntuación</label>
+          <div class="score-row">
+            <input type="number" class="def-input" id="dScore" min="0" max="10" step="0.5" placeholder="0-10">
+            <span id="dScoreBadge"></span>
+          </div>
+        </div>
+        <div class="detail-extra-field" style="grid-column:1/-1">
+          <label class="def-label" for="dSagaInput">
+            <span>Saga / Serie</span><span class="def-hint" id="dSagaAutoHint"></span>
+          </label>
+          <div style="display:flex;align-items:center;gap:6px">
+            <input type="text" class="def-input" id="dSagaInput">
+            <button class="btn btn-ghost btn-sm btn-icon" data-action="clearSagaOverride" aria-label="Volver a la saga automática" data-icon="refresh"></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tu nota vs. la crítica (A3) -->
+      <div class="rating-compare" id="dRatingCompare"></div>
+      </div><!-- fin panel Datos -->
+
+      <!-- ═══ IMÁGENES E INFORMACIÓN ═══ -->
+      <div class="detail-panel" data-panel="info">
+        <h3 class="detail-heading" data-icon="book">Imágenes e información</h3>
+        <!-- Capturas y ficha en paralelo: se ven a la vez, sin scroll de ida y
+             vuelta. Si no hay capturas, la ficha ocupa todo el ancho (clase
+             solo-ficha, que pone el JS). -->
+        <div class="info-layout solo-ficha" id="dInfoLayout">
+          <div class="info-media hidden" id="dScreenshotsBar">
+            <div id="dScreenshots" class="ss-grid"></div>
+          </div>
+          <div class="info-side">
+            <div class="info-block" id="dCompanies"></div>
+            <div class="info-block" id="dRatingsDetail"></div>
+            <div class="info-block" id="dExtraInfo"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══ ENLACES EXTERNOS ═══ -->
+      <div class="detail-panel" data-panel="enlaces">
+
+      <div class="sources-section">
+        <div class="sources-heading" data-icon="link">Explorar en otras webs</div>
+        <div class="sources-grid">
+
+          <div class="source-card" id="srcCardIgdb" style="--src-accent:var(--accent3)">
+            <div class="source-card-main">
+              <div class="source-card-icon" data-icon="globe"></div>
+              <a id="srcIgdbLink" href="#" target="_blank" rel="noopener" class="source-card-body">
+                <div class="source-card-title">Ver en IGDB</div>
+                <div class="source-card-desc">Ficha oficial: géneros, descripción, desarrollador y fecha.</div>
+              </a>
+              <button class="source-card-pencil" data-action="toggleSourceEditor:srcCardIgdb" aria-label="Editar el ID de IGDB" aria-expanded="false" data-icon="pencil"></button>
+            </div>
+            <div class="source-card-editor">
+              <div class="source-mini-label">Buscar en IGDB</div>
+              <div style="display:flex;gap:6px;margin-bottom:8px">
+                <input type="text" id="dSearchQuery" aria-label="Buscar el juego en IGDB" class="def-input" placeholder="Buscar en IGDB…">
+                <button class="btn btn-primary btn-sm" data-action="searchIGDBFromDetail">Buscar</button>
+              </div>
+              <div id="dResultsPicker" class="hidden" style="margin-bottom:8px">
+                <div class="source-mini-label">Elige la opción correcta</div>
+                <div id="dResultsList" class="hltb-picker"></div>
+              </div>
+              <div class="source-mini-label">ID de IGDB manual</div>
+              <div class="source-id-row">
+                <input type="number" id="igdbOverrideId" aria-label="ID de IGDB" placeholder="ej: 119133">
+                <button class="btn btn-ghost btn-sm" data-action="applyIGDBOverride">Aplicar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="source-card" id="srcCardHltb" style="--src-accent:var(--cyan)">
+            <div class="source-card-main">
+              <div class="source-card-icon" data-icon="clock"></div>
+              <a id="hltbPageLink" href="#" target="_blank" rel="noopener" class="source-card-body">
+                <div class="source-card-title">HowLongToBeat <span id="hltbTimesBadge"></span></div>
+                <div class="source-card-desc">Cuántas horas lleva completar la historia y el 100%.</div>
+              </a>
+              <button class="source-card-pencil" data-action="toggleSourceEditor:srcCardHltb" aria-label="Editar el ID de HowLongToBeat" aria-expanded="false" data-icon="pencil"></button>
+            </div>
+            <div class="source-card-editor">
+              <div id="hltbContent"><div class="src-loading">Buscando…</div></div>
+              <div class="source-mini-label" style="margin-top:10px">ID de HLTB manual</div>
+              <div class="source-id-row">
+                <input type="number" id="hltbOverrideId" aria-label="ID de HowLongToBeat" placeholder="ej: 77729">
+                <button class="btn btn-ghost btn-sm" data-action="applyHltbOverride">Aplicar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="source-card" id="srcCardPcgw" style="--src-accent:#ffa500">
+            <div class="source-card-main">
+              <div class="source-card-icon" data-icon="sliders"></div>
+              <a id="srcPcgwLink" href="#" target="_blank" rel="noopener" class="source-card-body">
+                <div class="source-card-title">PCGamingWiki</div>
+                <div class="source-card-desc">Requisitos de sistema, fixes y guías de configuración.</div>
+              </a>
+              <button class="source-card-pencil" data-action="toggleSourceEditor:srcCardPcgw" aria-label="Editar el enlace de PCGamingWiki" aria-expanded="false" data-icon="pencil"></button>
+            </div>
+            <div class="source-card-editor">
+              <div class="source-mini-label">Término de búsqueda</div>
+              <div class="source-id-row">
+                <input type="text" id="pcgwOverride" aria-label="Término de PCGamingWiki" placeholder="ej: Watch Dogs Legion">
+                <button class="btn btn-ghost btn-sm" data-src-apply="pcgw">Aplicar</button>
+              </div>
+              <div class="source-hint">Déjalo vacío y aplica para volver al automático.</div>
+            </div>
+          </div>
+
+          <div class="source-card" id="srcCardGg" style="--src-accent:#4ade80">
+            <div class="source-card-main">
+              <div class="source-card-icon" data-icon="money"></div>
+              <a id="srcGgLink" href="#" target="_blank" rel="noopener" class="source-card-body">
+                <div class="source-card-title">GG.deals</div>
+                <div class="source-card-desc">Compara precios entre tiendas oficiales y key-shops.</div>
+              </a>
+              <button class="source-card-pencil" data-action="toggleSourceEditor:srcCardGg" aria-label="Editar el enlace de GG.deals" aria-expanded="false" data-icon="pencil"></button>
+            </div>
+            <div class="source-card-editor">
+              <div class="source-mini-label">Término de búsqueda</div>
+              <div class="source-id-row">
+                <input type="text" id="ggOverride" aria-label="Término de gg.deals" placeholder="ej: Watch Dogs Legion">
+                <button class="btn btn-ghost btn-sm" data-src-apply="gg">Aplicar</button>
+              </div>
+              <div class="source-hint">Déjalo vacío y aplica para volver al automático.</div>
+            </div>
+          </div>
+
+          <div class="source-card" id="srcCardSteam" style="--src-accent:#66c0f4">
+            <div class="source-card-main">
+              <div class="source-card-icon" data-icon="gamepad"></div>
+              <a id="srcSteamLink" href="#" target="_blank" rel="noopener" class="source-card-body">
+                <div class="source-card-title">Steam</div>
+                <div class="source-card-desc">Comprar el juego, reseñas y lista de deseos.</div>
+              </a>
+              <button class="source-card-pencil" data-action="toggleSourceEditor:srcCardSteam" aria-label="Editar el enlace de Steam" aria-expanded="false" data-icon="pencil"></button>
+            </div>
+            <div class="source-card-editor">
+              <div class="source-mini-label">AppID o término de búsqueda</div>
+              <div class="source-id-row">
+                <input type="text" id="steamOverride" aria-label="AppID o nombre en Steam" placeholder="AppID (1289310) o nombre">
+                <button class="btn btn-ghost btn-sm" data-src-apply="steam">Aplicar</button>
+              </div>
+              <div class="source-hint">Un número abre la ficha directa; texto abre la búsqueda.</div>
+            </div>
+          </div>
+
+          <div class="source-card" id="srcCardMeta" style="--src-accent:var(--gold)">
+            <div class="source-card-main">
+              <div class="source-card-icon" data-icon="star"></div>
+              <a id="srcMetaLink" href="#" target="_blank" rel="noopener" class="source-card-body">
+                <div class="source-card-title">Metacritic</div>
+                <div class="source-card-desc">Puntuación de crítica y de usuarios.</div>
+              </a>
+              <button class="source-card-pencil" data-action="toggleSourceEditor:srcCardMeta" aria-label="Editar el enlace de Metacritic" aria-expanded="false" data-icon="pencil"></button>
+            </div>
+            <div class="source-card-editor">
+              <div class="source-mini-label">Slug o término de búsqueda</div>
+              <div class="source-id-row">
+                <input type="text" id="metaOverride" aria-label="Slug o búsqueda en Metacritic" placeholder="watch-dogs-legion o nombre">
+                <button class="btn btn-ghost btn-sm" data-src-apply="metacritic">Aplicar</button>
+              </div>
+              <div class="source-hint">Un slug abre la ficha directa; texto abre la búsqueda.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Hueco para extensiones locales (extensions/, ver 24-extensions.js) -->
+      <div class="sources-section ext-slot" id="detailExtSlot" style="padding-top:0"></div>
+      </div><!-- fin panel Enlaces -->
+
+      <!-- ═══ JUEGOS SIMILARES (al final de la ficha) ═══ -->
+      <div class="detail-panel hidden" data-panel="similares" id="dSimilarPanel">
+        <h3 class="detail-heading" data-icon="star">Juegos similares</h3>
+        <div id="dSimilar" class="similar-grid"></div>
+      </div>
+
+    </div>
+
+    <div class="modal-footer" style="border-top:1px solid var(--border);padding:14px 18px;margin:0">
+      <button class="btn btn-ghost btn-sm" id="dEditBtn" data-action="editFromDetail" data-icon="pencil">Editar</button>
+      <button class="btn btn-ghost btn-sm" id="dDelBtn" data-action="deleteFromDetail" style="color:var(--red)" data-icon="trash">Eliminar</button>
+      <button class="btn btn-primary btn-sm hidden" id="dAddBtn" data-action="addPendingToLibrary" data-icon="plus">Agregar a biblioteca</button>
+      <button class="btn btn-ghost btn-sm" data-action="closeModal:detailModal" style="margin-left:auto" data-icon="x">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

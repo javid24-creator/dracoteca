@@ -1,0 +1,22 @@
+{
+  "igdb": {
+    "client_id": "",
+    "client_secret": ""
+  },
+  "translate": true,
+  "translate_email": "",
+  "legacy_maps": false,
+  "port": 8765,
+  "achievements": {
+    "steam": {
+      "api_key": "",
+      "steam_id": ""
+    },
+    "psn": {
+      "npsso": ""
+    },
+    "xbox": {
+      "openxbl_key": ""
+    }
+  }
+}

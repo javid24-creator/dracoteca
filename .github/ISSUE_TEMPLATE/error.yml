@@ -1,0 +1,42 @@
+name: Algo no funciona
+description: Informa de un error.
+labels: [error]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. **No pegues** tu `config.json`, tu NPSSO ni tus claves de API.
+        Si puedes, reprodúcelo en el modo demo (`python servidor.py --demo` o `ABRIR_DEMO.bat`).
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Qué hiciste?
+      description: Los pasos para que ocurra, uno por línea.
+      placeholder: |
+        1. Abrí la ficha de un juego
+        2. Pulsé "Editar"
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: ¿Qué esperabas y qué pasó?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión
+      description: Sale abajo en el menú lateral (por ejemplo v1.0.0).
+  - type: input
+    id: entorno
+    attributes:
+      label: Sistema y navegador
+      placeholder: Windows 11 · Chrome 131
+  - type: textarea
+    id: log
+    attributes:
+      label: Mensajes de error (opcional)
+      description: De la ventana del servidor, de data/dracoteca.log o de la consola del navegador (F12).
+      render: text

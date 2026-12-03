@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Dracoteca",
+  "short_name": "Dracoteca",
+  "description": "Tu biblioteca de videojuegos: notas, sagas, tiempos y estadísticas.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "categories": ["games", "productivity", "utilities"],
+  "background_color": "#111114",
+  "theme_color": "#111114",
+  "lang": "es",
+  "dir": "ltr",
+  "icons": [
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

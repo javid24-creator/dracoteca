@@ -1,0 +1,13 @@
+# Dracoteca — dependencias   ·   requiere Python 3.9+
+# Instalar con:  pip install -r requirements.txt
+#
+# OPCIONAL: la app arranca sin ella, pero pierdes los tiempos de HowLongToBeat.
+# Las integraciones de logros (Steam, PSN, Xbox) usan sólo la librería estándar.
+#
+# Pillow ya NO es necesario (las portadas se guardan en WebP tal cual llegan de
+# IGDB). Si lo instalas a mano, sólo se usa para recortar el ZIP de portadas.
+#
+# Rangos cerrados para instalaciones reproducibles: se permite subir de versión
+# menor pero no saltar a una mayor que pudiera romper la API.
+
+howlongtobeatpy>=1.0.5,<2.0.0

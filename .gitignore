@@ -1,0 +1,32 @@
+# Credenciales — NUNCA subir (config.example.json sí se sube)
+config.json
+
+# Tus datos: biblioteca, trofeos, cachés, copias y registro. Se crean al arrancar.
+data/
+
+# Portadas descargadas (se regeneran desde IGDB)
+covers/
+
+# Extensiones locales: son tuyas y no forman parte del proyecto público
+extensions/*
+!extensions/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Copias locales de versiones anteriores
+_backup_v3_original/
+_backup_pre_github/
+
+# Biblioteca del modo demo (se regenera desde demo/userdata.json)
+demo-data/

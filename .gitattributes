@@ -1,0 +1,10 @@
+# Finales de línea estables en cualquier sistema.
+* text=auto eol=lf
+# Los .bat de Windows necesitan CRLF (con LF, cmd puede saltarse etiquetas).
+*.bat text eol=crlf
+# Binarios
+*.png binary
+*.jpg binary
+*.ico binary
+*.webp binary
+*.woff2 binary

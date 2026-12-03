@@ -1,0 +1,15 @@
+name: Idea o mejora
+description: Propón algo nuevo o una mejora.
+labels: [idea]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué te gustaría poder hacer?
+      description: Cuéntalo desde tu uso, por ejemplo "quiero ver de un vistazo qué juegos me quedan de una saga".
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: ¿Cómo te lo imaginas? (opcional)

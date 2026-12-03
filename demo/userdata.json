@@ -1,0 +1,3551 @@
+{
+ "version": 4,
+ "games": [
+  {
+   "id": "e36ae79dd9e6",
+   "name": "Celeste",
+   "status": "done",
+   "platform": "pc",
+   "date": "2023-02-11",
+   "acq": "comprado",
+   "score": 9,
+   "ach": "complete",
+   "tags": [],
+   "hours": 22,
+   "store": "epic"
+  },
+  {
+   "id": "ad98c2abaff9",
+   "name": "God of War",
+   "status": "done",
+   "platform": "ps4",
+   "date": "2023-04-02",
+   "acq": "comprado",
+   "score": 10,
+   "ach": "platinum",
+   "tags": [],
+   "hours": 41
+  },
+  {
+   "id": "41a33b3520a5",
+   "name": "Red Dead Redemption 2",
+   "status": "done",
+   "platform": "ps4",
+   "date": "2023-07-19",
+   "acq": "regalado",
+   "score": 10,
+   "tags": [],
+   "hours": 78
+  },
+  {
+   "id": "f826f53c09a5",
+   "name": "The Last of Us Part I",
+   "status": "done",
+   "platform": "ps5",
+   "date": "2023-09-03",
+   "acq": "comprado",
+   "score": 9,
+   "ach": "platinum",
+   "tags": [],
+   "hours": 24
+  },
+  {
+   "id": "0edbe23f7ce3",
+   "name": "Horizon Zero Dawn: Complete Edition",
+   "status": "done",
+   "platform": "ps4",
+   "date": "2023-11-25",
+   "acq": "regalado",
+   "score": 8,
+   "ach": "platinum",
+   "tags": [],
+   "hours": 55
+  },
+  {
+   "id": "ed6d4ae7b3c9",
+   "name": "INSIDE",
+   "status": "done",
+   "platform": "pc",
+   "date": "2024-01-07",
+   "acq": "regalado",
+   "score": 9,
+   "tags": [],
+   "hours": 4,
+   "store": "steam"
+  },
+  {
+   "id": "323b9cc1f4a1",
+   "name": "Limbo",
+   "status": "done",
+   "platform": "pc",
+   "date": "2024-01-14",
+   "acq": "regalado",
+   "score": 7,
+   "tags": [],
+   "hours": 3.5,
+   "store": "gog"
+  },
+  {
+   "id": "8e6af748ff0f",
+   "name": "Marvel's Spider-Man Remastered",
+   "status": "done",
+   "platform": "ps5",
+   "date": "2024-03-10",
+   "acq": "comprado",
+   "score": 8,
+   "ach": "platinum",
+   "tags": [],
+   "hours": 33
+  },
+  {
+   "id": "b6e1e6021f76",
+   "name": "Hi-Fi Rush",
+   "status": "done",
+   "platform": "pc",
+   "date": "2024-04-21",
+   "acq": "gamepass",
+   "score": 9,
+   "tags": [],
+   "hours": 12
+  },
+  {
+   "id": "e918c623339e",
+   "name": "Crash Bandicoot N. Sane Trilogy",
+   "status": "done",
+   "platform": "ps4",
+   "date": "2024-06-02",
+   "acq": "comprado",
+   "score": 7,
+   "tags": [],
+   "hours": 15
+  },
+  {
+   "id": "6e32ae8a3f48",
+   "name": "Forza Horizon 5",
+   "status": "done",
+   "platform": "pc",
+   "date": "2024-07-28",
+   "acq": "gamepass",
+   "score": 8,
+   "tags": [],
+   "hours": 40
+  },
+  {
+   "id": "df5cae06dd4f",
+   "name": "Ghost of Tsushima DIRECTOR'S CUT",
+   "status": "done",
+   "platform": "ps5",
+   "date": "2024-09-15",
+   "acq": "comprado",
+   "score": 10,
+   "ach": "platinum",
+   "tags": [],
+   "hours": 62
+  },
+  {
+   "id": "0338ad056a86",
+   "name": "Control",
+   "status": "done",
+   "platform": "pc",
+   "date": "2024-11-03",
+   "acq": "regalado",
+   "score": 8,
+   "tags": [],
+   "hours": 16,
+   "store": "steam"
+  },
+  {
+   "id": "92ad7feef279",
+   "name": "Stray",
+   "status": "done",
+   "platform": "ps5",
+   "date": "2025-01-19",
+   "acq": "comprado",
+   "score": 7,
+   "ach": "platinum",
+   "tags": [],
+   "hours": 7
+  },
+  {
+   "id": "352d16ba5c9b",
+   "name": "Super Mario Bros. Wonder",
+   "status": "done",
+   "platform": "nsw",
+   "date": "2025-03-30",
+   "acq": "comprado",
+   "score": 9,
+   "tags": [],
+   "hours": 18
+  },
+  {
+   "id": "3a2d50a41484",
+   "name": "Balatro",
+   "status": "done",
+   "platform": "pc",
+   "date": "2025-05-11",
+   "acq": "comprado",
+   "score": 9,
+   "tags": [],
+   "hours": 45,
+   "store": "steam"
+  },
+  {
+   "id": "6e3de71dfba3",
+   "name": "Batman: Arkham City -  Game of the Year Edition",
+   "status": "done",
+   "platform": "pc",
+   "date": "2025-08-24",
+   "acq": "regalado",
+   "score": 9,
+   "tags": [],
+   "hours": 28,
+   "store": "steam"
+  },
+  {
+   "id": "c9e16908e90f",
+   "name": "Resident Evil 4",
+   "status": "done",
+   "platform": "pc",
+   "date": "2025-10-12",
+   "acq": "comprado",
+   "score": 9,
+   "tags": [],
+   "hours": 20,
+   "store": "epic"
+  },
+  {
+   "id": "3c7f879140a0",
+   "name": "Halo: Reach",
+   "status": "done",
+   "platform": "pc",
+   "date": "2026-02-08",
+   "acq": "gamepass",
+   "score": 8,
+   "tags": [],
+   "hours": 11
+  },
+  {
+   "id": "88a13deec36b",
+   "name": "God of War Ragnarök",
+   "status": "playing",
+   "platform": "ps5",
+   "acq": "comprado",
+   "tags": [],
+   "hours": 14
+  },
+  {
+   "id": "63f0df9fc5fe",
+   "name": "Assassin's Creed II",
+   "status": "playing",
+   "platform": "pc",
+   "acq": "regalado",
+   "tags": [],
+   "hours": 6,
+   "store": "steam"
+  },
+  {
+   "id": "067d7fe2da0e",
+   "name": "Spyro Reignited Trilogy",
+   "status": "playing",
+   "platform": "nsw",
+   "acq": "comprado",
+   "tags": [],
+   "hours": 3
+  },
+  {
+   "id": "859600a7de5b",
+   "name": "Alan Wake II: Deluxe Edition",
+   "status": "backlog",
+   "platform": "pc",
+   "acq": "comprado",
+   "tags": [],
+   "store": "steam"
+  },
+  {
+   "id": "6aaa16818122",
+   "name": "Silent Hill 2 Remake",
+   "status": "backlog",
+   "platform": "ps5",
+   "acq": "regalado",
+   "tags": []
+  },
+  {
+   "id": "5dcfd6c7e537",
+   "name": "Kena: Bridge of Spirits",
+   "status": "backlog",
+   "platform": "ps5",
+   "acq": "regalado",
+   "tags": []
+  },
+  {
+   "id": "cc2ff77cefa3",
+   "name": "A Plague Tale: Innocence",
+   "status": "backlog",
+   "platform": "pc",
+   "acq": "gamepass",
+   "tags": []
+  },
+  {
+   "id": "ba0ffeec7b2b",
+   "name": "Kingdom Hearts III: ReMind",
+   "status": "backlog",
+   "platform": "ps4",
+   "acq": "comprado",
+   "tags": []
+  },
+  {
+   "id": "94095f492ad0",
+   "name": "Cyberpunk 2077: Phantom Liberty",
+   "status": "backlog",
+   "platform": "pc",
+   "acq": "comprado",
+   "tags": [],
+   "store": "steam"
+  },
+  {
+   "id": "92d22d541c50",
+   "name": "Grand Theft Auto VI",
+   "status": "wish",
+   "platform": "ps5",
+   "tags": []
+  },
+  {
+   "id": "c2e991d5c43f",
+   "name": "Forza Horizon 6",
+   "status": "wish",
+   "platform": "pc",
+   "tags": [],
+   "store": "steam"
+  },
+  {
+   "id": "b6dd30993146",
+   "name": "Rocket League",
+   "status": "endless",
+   "platform": "pc",
+   "acq": "regalado",
+   "score": 8,
+   "tags": [],
+   "hours": 120,
+   "store": "gog"
+  },
+  {
+   "id": "110c58012b58",
+   "name": "Fortnite",
+   "status": "endless",
+   "platform": "ps5",
+   "acq": "regalado",
+   "score": 7,
+   "tags": [],
+   "hours": 60
+  }
+ ],
+ "meta": {
+  "e36ae79dd9e6": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9dh.webp",
+   "genres": [
+    "Plataformas",
+    "Aventura",
+    "Indie"
+   ],
+   "genresEn": [
+    "Platform",
+    "Adventure",
+    "Indie"
+   ],
+   "releaseYear": 2018,
+   "releaseDate": 1516838400,
+   "igdbId": 26226,
+   "igdbName": "Celeste",
+   "igdbUrl": "https://www.igdb.com/games/celeste",
+   "igdbSaga": "Celeste",
+   "summary": "Ayuda a Madeline a vencer a sus demonios interiores en su viaje a la cima de la montaña Celeste, en este juego de plataformas de gran precisión de los creadores de TowerFall. Enfréntate a cientos de desafíos diseñados a mano, descubre secretos tortuosos y desvela el misterio de la montaña.",
+   "summaryEn": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall. Brave hundreds of hand-crafted challenges, uncover devious secrets, and piece together the mystery of the mountain.",
+   "developer": "Extremely OK Games",
+   "developers": [
+    "Extremely OK Games"
+   ],
+   "publisher": "Maddy Makes Games",
+   "publishers": [
+    "Maddy Makes Games"
+   ],
+   "criticRating": 91,
+   "criticCount": 10,
+   "userRating": 87,
+   "userCount": 1490,
+   "hltb": {
+    "id": 42818,
+    "name": "Celeste",
+    "imageUrl": "https://howlongtobeat.com/games/42818_Celeste.jpg",
+    "mainStory": 8.3,
+    "mainExtra": 14.7,
+    "completionist": 39.2,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 42818,
+      "name": "Celeste",
+      "imageUrl": "https://howlongtobeat.com/games/42818_Celeste.jpg",
+      "mainStory": 8.3,
+      "mainExtra": 14.7,
+      "completionist": 39.2
+     },
+     {
+      "id": 144955,
+      "name": "Celeste 64: Fragments of the Mountain",
+      "imageUrl": "https://howlongtobeat.com/games/144955_Celeste_64_Fragments_of_the_Mountain.jpg",
+      "mainStory": 1.2,
+      "mainExtra": 1.2,
+      "completionist": 2
+     },
+     {
+      "id": 57798,
+      "name": "Celeste Classic",
+      "imageUrl": "https://howlongtobeat.com/games/57798_Celeste_Classic.png",
+      "mainStory": 0.4,
+      "mainExtra": 0.5,
+      "completionist": 0.7
+     },
+     {
+      "id": 145602,
+      "name": "Celeste 64: the bee-sides",
+      "imageUrl": "https://howlongtobeat.com/games/145602_Celeste_64_the_bee-sides.jpg",
+      "mainStory": 1.5,
+      "mainExtra": 1.7,
+      "completionist": 1.8
+     },
+     {
+      "id": 87613,
+      "name": "Celeste Classic 2: Lani's Trek",
+      "imageUrl": "https://howlongtobeat.com/games/87613_Celeste_Classic_2.jpg",
+      "mainStory": 0.6,
+      "mainExtra": 0.7,
+      "completionist": 0.7
+     }
+    ]
+   },
+   "hltbId": 42818,
+   "screenshots": [
+    "loakfrjghok9fxnh59lt",
+    "kzx2bmkvwre0ndfgvvho",
+    "hisxvydbpgrg9thupnlg",
+    "pr8fjt1cpd5wcwbkgd2r",
+    "scjsr7",
+    "scjsra"
+   ],
+   "similar": [
+    {
+     "igdbId": 18182,
+     "name": "Momodora: Reverie Under the Moonlight",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2xu6.webp"
+    },
+    {
+     "igdbId": 117023,
+     "name": "Jump King",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6gf6.webp"
+    },
+    {
+     "igdbId": 18927,
+     "name": "Hue",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2i4q.webp"
+    },
+    {
+     "igdbId": 191435,
+     "name": "Animal Well",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4hdh.webp"
+    },
+    {
+     "igdbId": 141490,
+     "name": "Drova: Forsaken Kin",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6ztq.webp"
+    },
+    {
+     "igdbId": 3222,
+     "name": "Chasm",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r6k.webp"
+    },
+    {
+     "igdbId": 115289,
+     "name": "Hollow Knight: Silksong",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobebu.webp"
+    },
+    {
+     "igdbId": 90055,
+     "name": "Carrion",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2eau.webp"
+    },
+    {
+     "igdbId": 22917,
+     "name": "Gris",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qv5.webp"
+    },
+    {
+     "igdbId": 80885,
+     "name": "Astalon: Tears of the Earth",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2m6k.webp"
+    }
+   ]
+  },
+  "ad98c2abaff9": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ddb.webp",
+   "genres": [
+    "Hack and Slash",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Hack and slash/Beat 'em up",
+    "Adventure"
+   ],
+   "releaseYear": 2009,
+   "releaseDate": 1258416000,
+   "igdbId": 117883,
+   "igdbName": "God of War",
+   "igdbUrl": "https://www.igdb.com/games/god-of-war--2",
+   "igdbSaga": "God of War",
+   "summary": "Una remasterización de God of War, un videojuego de acción y aventura del género «hack and slash» desarrollado por Santa Monica Studio y publicado por Sony Computer Entertainment (SCE). Inspirado vagamente en la mitología griega, se desarrolla en la antigua Grecia y tiene como tema central la venganza. El jugador asume el papel de Kratos, el protagonista, un guerrero espartano devoto de los dioses del Olimpo. Por orden de la diosa Atenea, Kratos tiene la misión de eliminar a Ares, el dios de la guerra y antiguo mentor de Kratos. Ares había engañado......",
+   "summaryEn": "A remaster of God of War, an action-adventure hack-and-slash video game developed by Santa Monica Studio and published by Sony Computer Entertainment (SCE). Loosely inspired by Greek mythology, it unfolds in ancient Greece with vengeance as its central theme. The player takes on the role of Kratos, the protagonist, a Spartan warrior devoted to the Olympian gods. Tasked by the goddess Athena, Kratos is assigned to eliminate Ares, the God of War and Kratos' former mentor. Ares had deceitfully manipulated Kratos into killing his wife and daughter. As Ares attacks Athens fueled by hatred for Athena, Kratos embarks on a quest to locate Pandora's Box, the sole object capable of permanently stopping the vengeful god.\n\nThe remaster features full HD resolution complete with 2X anti-aliased graphics running at 60 frames per second.",
+   "developer": "SCE Santa Monica Studio",
+   "developers": [
+    "SCE Santa Monica Studio"
+   ],
+   "publisher": "Sony Computer Entertainment",
+   "publishers": [
+    "Sony Computer Entertainment"
+   ],
+   "criticRating": null,
+   "criticCount": 0,
+   "userRating": 75,
+   "userCount": 100,
+   "hltb": {
+    "id": 3974,
+    "name": "God of War",
+    "imageUrl": "https://howlongtobeat.com/games/3974_God_of_War.jpg",
+    "mainStory": 9.1,
+    "mainExtra": 10.1,
+    "completionist": 13.3,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 38050,
+      "name": "God of War",
+      "imageUrl": "https://howlongtobeat.com/games/38050_God_of_War.jpg",
+      "mainStory": 20.6,
+      "mainExtra": 32.9,
+      "completionist": 51.1
+     },
+     {
+      "id": 3974,
+      "name": "God of War",
+      "imageUrl": "https://howlongtobeat.com/games/3974_God_of_War.jpg",
+      "mainStory": 9.1,
+      "mainExtra": 10.1,
+      "completionist": 13.3
+     },
+     {
+      "id": 3983,
+      "name": "God of War: Origins Collection",
+      "imageUrl": "https://howlongtobeat.com/games/200px-God_of_War_Origins_Collection_box_art.jpg",
+      "mainStory": 12.1,
+      "mainExtra": 17.6,
+      "completionist": 22.5
+     },
+     {
+      "id": 83146,
+      "name": "God of War: Ragnarök",
+      "imageUrl": "https://howlongtobeat.com/games/83146_God_of_War_Ragnark.jpg",
+      "mainStory": 26.5,
+      "mainExtra": 40.6,
+      "completionist": 55.5
+     },
+     {
+      "id": 3978,
+      "name": "God of War III",
+      "imageUrl": "https://howlongtobeat.com/games/256px-God_of_War_III_not_final_art.jpg",
+      "mainStory": 10,
+      "mainExtra": 11.1,
+      "completionist": 18.6
+     },
+     {
+      "id": 3977,
+      "name": "God of War II",
+      "imageUrl": "https://howlongtobeat.com/games/3977_God_of_War_II.jpg",
+      "mainStory": 11.9,
+      "mainExtra": 13.1,
+      "completionist": 14.9
+     },
+     {
+      "id": 3981,
+      "name": "God of War: Chains of Olympus",
+      "imageUrl": "https://howlongtobeat.com/games/3981_God_of_War_Chains_of_Olympus.png",
+      "mainStory": 5.4,
+      "mainExtra": 6.1,
+      "completionist": 9.1
+     },
+     {
+      "id": 3982,
+      "name": "God of War: Ghost of Sparta",
+      "imageUrl": "https://howlongtobeat.com/games/3982_God_of_War_Ghost_of_Sparta.png",
+      "mainStory": 6.2,
+      "mainExtra": 7,
+      "completionist": 9.3
+     }
+    ]
+   },
+   "hltbId": 3974,
+   "screenshots": [
+    "sc8gdk",
+    "sc8gdm",
+    "sc8gdn",
+    "sc8gdl"
+   ],
+   "similar": [
+    {
+     "igdbId": 14407,
+     "name": "Genji: Dawn of the Samurai",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ovh.webp"
+    },
+    {
+     "igdbId": 169994,
+     "name": "Asterigos: Curse of the Stars",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6gs.webp"
+    },
+    {
+     "igdbId": 11758,
+     "name": "Onimusha 3: Demon Siege",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4qts.webp"
+    },
+    {
+     "igdbId": 196761,
+     "name": "Kingdom Hearts IV",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocp35.webp"
+    },
+    {
+     "igdbId": 133302,
+     "name": "Scarlet Nexus",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3b6l.webp"
+    },
+    {
+     "igdbId": 60930,
+     "name": "Ukiyo no Shishi",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocruu.webp"
+    },
+    {
+     "igdbId": 21233,
+     "name": "God of War: Betrayal",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2edk.webp"
+    },
+    {
+     "igdbId": 171860,
+     "name": "Dusk Diver 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7gv3.webp"
+    },
+    {
+     "igdbId": 152415,
+     "name": "Rogue Spirit",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3a3d.webp"
+    },
+    {
+     "igdbId": 146917,
+     "name": "Dungeons of Hinterberg",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8oq4.webp"
+    }
+   ]
+  },
+  "41a33b3520a5": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.webp",
+   "genres": [
+    "Disparos",
+    "RPG",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Shooter",
+    "Role-playing (RPG)",
+    "Adventure"
+   ],
+   "releaseYear": 2018,
+   "releaseDate": 1540512000,
+   "igdbId": 25076,
+   "igdbName": "Red Dead Redemption 2",
+   "igdbUrl": "https://www.igdb.com/games/red-dead-redemption-2",
+   "igdbSaga": "Red Dead Redemption",
+   "summary": "Red Dead Redemption 2 es la historia épica del forajido Arthur Morgan y la infame pandilla Van der Linde, que huyen por Estados Unidos en los albores de la era moderna.",
+   "summaryEn": "Red Dead Redemption 2 is the epic tale of outlaw Arthur Morgan and the infamous Van der Linde gang, on the run across America at the dawn of the modern age.",
+   "developer": "Rockstar Games",
+   "developers": [
+    "Rockstar Games"
+   ],
+   "publisher": "Take-Two Interactive",
+   "publishers": [
+    "Take-Two Interactive",
+    "Rockstar Games"
+   ],
+   "criticRating": 94,
+   "criticCount": 17,
+   "userRating": 93,
+   "userCount": 3960,
+   "hltb": {
+    "id": 27100,
+    "name": "Red Dead Redemption 2",
+    "imageUrl": "https://howlongtobeat.com/games/27100_Red_Dead_Redemption_2.jpg",
+    "mainStory": 50.7,
+    "mainExtra": 84.6,
+    "completionist": 193.8,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 27100,
+      "name": "Red Dead Redemption 2",
+      "imageUrl": "https://howlongtobeat.com/games/27100_Red_Dead_Redemption_2.jpg",
+      "mainStory": 50.7,
+      "mainExtra": 84.6,
+      "completionist": 193.8
+     }
+    ]
+   },
+   "hltbId": 27100,
+   "screenshots": [
+    "xegpfnsvlyeld0zkjnrc",
+    "kcfpf8wa8esalk0qkpo5",
+    "dorsz0jbcecmkxvzi3t8",
+    "mptosgjarjlyqxy7lqsm",
+    "sctkgq",
+    "tdxv4zzkqyjnm9pmwxw0"
+   ],
+   "similar": [
+    {
+     "igdbId": 11156,
+     "name": "Horizon Zero Dawn",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2una.webp"
+    },
+    {
+     "igdbId": 19564,
+     "name": "Death Stranding",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsvh.webp"
+    },
+    {
+     "igdbId": 26192,
+     "name": "The Last of Us Part II",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.webp"
+    },
+    {
+     "igdbId": 19565,
+     "name": "Marvel's Spider-Man",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.webp"
+    },
+    {
+     "igdbId": 119273,
+     "name": "Shadows of Doubt",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5bat.webp"
+    },
+    {
+     "igdbId": 36926,
+     "name": "Monster Hunter: World",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rst.webp"
+    },
+    {
+     "igdbId": 75235,
+     "name": "Ghost of Tsushima",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2crj.webp"
+    },
+    {
+     "igdbId": 119388,
+     "name": "The Legend of Zelda: Tears of the Kingdom",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vmg.webp"
+    },
+    {
+     "igdbId": 19164,
+     "name": "Borderlands 3",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20r3.webp"
+    },
+    {
+     "igdbId": 11492,
+     "name": "Mafia III",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mll.webp"
+    }
+   ]
+  },
+  "f826f53c09a5": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1gq.webp",
+   "genres": [
+    "Disparos",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Shooter",
+    "Adventure"
+   ],
+   "releaseYear": 2022,
+   "igdbId": 204350,
+   "igdbName": "The Last of Us Part I",
+   "igdbUrl": "https://www.igdb.com/games/the-last-of-us-part-i",
+   "igdbSaga": "The Last of Us",
+   "summary": "Experimenta la emotiva narración y los inolvidables personajes de Joel y Ellie en The Last of Us, ganador de más de 200 premios al Juego del Año y ahora reconstruido para PlayStation 5.\n\nDisfruta de una revisión total de la experiencia original, reproducida fielmente pero incorporando un juego modernizado, controles mejorados y opciones de accesibilidad ampliadas. Además, siéntete inmerso con efectos mejorados y exploración y combate mejorados.\n\nTambién incluye el DLC de historia Left Behind.",
+   "summaryEn": "Experience the emotional storytelling and unforgettable characters of Joel and Ellie in The Last of Us, winner of over 200 Game of the Year awards and now rebuilt for PlayStation 5.\n\nEnjoy a total overhaul of the original experience, faithfully reproduced but incorporating modernized gameplay, improved controls and expanded accessibility options. Plus, feel immersed with improved effects and enhanced exploration and combat.\n\nIt also includes the Left Behind story DLC.",
+   "developer": "Naughty Dog",
+   "developers": [
+    "Naughty Dog"
+   ],
+   "publisher": "Sony Interactive Entertainment",
+   "publishers": [
+    "Sony Interactive Entertainment"
+   ],
+   "criticRating": 77,
+   "criticCount": 12,
+   "userRating": 93,
+   "userCount": 784,
+   "hltb": {
+    "id": 109104,
+    "name": "The Last of Us Part I",
+    "imageUrl": "https://howlongtobeat.com/games/109104_The_Last_of_Us_Part_I.jpg",
+    "mainStory": 14.3,
+    "mainExtra": 17.9,
+    "completionist": 24.5,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 109104,
+      "name": "The Last of Us Part I",
+      "imageUrl": "https://howlongtobeat.com/games/109104_The_Last_of_Us_Part_I.jpg",
+      "mainStory": 14.3,
+      "mainExtra": 17.9,
+      "completionist": 24.5
+     },
+     {
+      "id": 41753,
+      "name": "The Last of Us Part II",
+      "imageUrl": "https://howlongtobeat.com/games/41753_The_Last_of_Us_Part_II.jpg",
+      "mainStory": 24.1,
+      "mainExtra": 29.5,
+      "completionist": 43.4
+     },
+     {
+      "id": 141122,
+      "name": "The Last of Us Part II Remastered",
+      "imageUrl": "https://howlongtobeat.com/games/141122_The_Last_of_Us_Part_II_Remastered.jpg",
+      "mainStory": 23,
+      "mainExtra": 28.5,
+      "completionist": 45.1
+     }
+    ]
+   },
+   "hltbId": 109104,
+   "screenshots": [
+    "schcg6",
+    "schcg7",
+    "scq0k5"
+   ]
+  },
+  "0edbe23f7ce3": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2tem.webp",
+   "genres": [
+    "Disparos",
+    "RPG",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Shooter",
+    "Role-playing (RPG)",
+    "Adventure"
+   ],
+   "releaseYear": 2017,
+   "releaseDate": 1512518400,
+   "igdbId": 72870,
+   "igdbName": "Horizon Zero Dawn: Complete Edition",
+   "igdbUrl": "https://www.igdb.com/games/horizon-zero-dawn-complete-edition",
+   "igdbSaga": "Horizon",
+   "summary": "En una época en la que las máquinas vagan por la tierra y la humanidad ha dejado de ser la especie dominante, una joven cazadora llamada Aloy emprende un viaje para descubrir su destino. Explora un mundo vibrante y exuberante habitado por misteriosas criaturas mecanizadas. Embárcate en un viaje apasionante y emotivo y desvela los misterios de las sociedades tribales, los artefactos antiguos y las tecnologías avanzadas que determinarán el destino de este planeta y de la propia vida.\n\nHorizon: Zero Dawn Complete Edition incluye Horizon Zero Dawn y...",
+   "summaryEn": "In an era where machines roam the land and mankind is no longer the dominant species, a young hunter named Aloy embarks on a journey to discover her destiny. Explore a vibrant and lush world inhabited by mysterious mechanized creatures. Embark on a compelling, emotional journey and unravel mysteries of tribal societies, ancient artefacts and enhanced technologies that will determine the fate of this planet and of life itself.\n\nHorizon: Zero Dawn Complete Edition includes Horizon Zero Dawn and the frozen wilds expansion.",
+   "developer": "Guerrilla Games",
+   "developers": [
+    "Guerrilla Games"
+   ],
+   "publisher": "Sony Interactive Entertainment",
+   "publishers": [
+    "Sony Interactive Entertainment"
+   ],
+   "criticRating": 92,
+   "criticCount": 2,
+   "userRating": 87,
+   "userCount": 219,
+   "hltb": {
+    "id": 53247,
+    "name": "Horizon Zero Dawn - Complete Edition",
+    "imageUrl": "https://howlongtobeat.com/games/53247_Horizon_Zero_Dawn_-_Complete_Edition.jpg",
+    "mainStory": 29,
+    "mainExtra": 52.2,
+    "completionist": 75.7,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 26784,
+      "name": "Horizon Zero Dawn",
+      "imageUrl": "https://howlongtobeat.com/games/Horizon-Zero-Dawn-feat.jpg",
+      "mainStory": 22.5,
+      "mainExtra": 44,
+      "completionist": 61.1
+     },
+     {
+      "id": 53247,
+      "name": "Horizon Zero Dawn - Complete Edition",
+      "imageUrl": "https://howlongtobeat.com/games/53247_Horizon_Zero_Dawn_-_Complete_Edition.jpg",
+      "mainStory": 29,
+      "mainExtra": 52.2,
+      "completionist": 75.7
+     }
+    ]
+   },
+   "hltbId": 53247,
+   "screenshots": [
+    "sc8ed2",
+    "sc8kwh",
+    "sc8kwi",
+    "sc8ed0",
+    "sc8ed3",
+    "sc8ecz"
+   ],
+   "similar": [
+    {
+     "igdbId": 846,
+     "name": "Red Faction: Guerrilla",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2h9b.webp"
+    },
+    {
+     "igdbId": 259874,
+     "name": "The God Slayer",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu3k.webp"
+    },
+    {
+     "igdbId": 208476,
+     "name": "The First Descendant",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codebl.webp"
+    },
+    {
+     "igdbId": 225525,
+     "name": "Project: The Perceiver",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgqs.webp"
+    },
+    {
+     "igdbId": 19561,
+     "name": "Days Gone",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co94bn.webp"
+    },
+    {
+     "igdbId": 214394,
+     "name": "Dune: Awakening",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobf3a.webp"
+    },
+    {
+     "igdbId": 115846,
+     "name": "AI Limit",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8yk3.webp"
+    },
+    {
+     "igdbId": 103261,
+     "name": "Just Cause 4",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27or.webp"
+    },
+    {
+     "igdbId": 92550,
+     "name": "Fable",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.webp"
+    },
+    {
+     "igdbId": 90099,
+     "name": "Tom Clancy's The Division 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xrm.webp"
+    }
+   ]
+  },
+  "ed6d4ae7b3c9": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fca.webp",
+   "genres": [
+    "Plataformas",
+    "Puzzles",
+    "Aventura",
+    "Indie"
+   ],
+   "genresEn": [
+    "Platform",
+    "Puzzle",
+    "Adventure",
+    "Indie"
+   ],
+   "releaseYear": 2016,
+   "releaseDate": 1467158400,
+   "igdbId": 7342,
+   "igdbName": "Inside",
+   "igdbUrl": "https://www.igdb.com/games/inside",
+   "summary": "Inside es un juego de plataformas y rompecabezas desarrollado por Playdead, presentado en un formato de desplazamiento lateral 2.5D con un estilo visual oscuro y predominantemente monocromático. El jugador controla a un niño anónimo que navega en un entorno distópico, resuelve acertijos ambientales, evita guardias y criaturas hostiles y usa un dispositivo de control mental para manipular cuerpos para poder progresar. El juego no presenta diálogos ni HUD, y se basa en señales visuales y de audio para guiar al jugador a través de situaciones cada vez más surrealistas y peligrosas....",
+   "summaryEn": "Inside is a puzzle-platformer developed by Playdead, presented in a 2.5D side-scrolling format with a dark, predominantly monochromatic visual style. The player controls an unnamed boy navigating a dystopian environment, solving environmental puzzles, avoiding hostile guards and creatures, and using a mind-control device to manipulate bodies in order to progress. The game features no dialogue or HUD, relying on visual and audio cues to guide the player through its increasingly surreal and dangerous settings.",
+   "developer": "Playdead",
+   "developers": [
+    "Playdead"
+   ],
+   "publisher": "Playdead",
+   "publishers": [
+    "Playdead"
+   ],
+   "criticRating": 92,
+   "criticCount": 39,
+   "userRating": 86,
+   "userCount": 1656,
+   "hltb": {
+    "id": 21694,
+    "name": "Inside",
+    "imageUrl": "https://howlongtobeat.com/games/21694_Inside.jpg",
+    "mainStory": 3.6,
+    "mainExtra": 4,
+    "completionist": 4.7,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 21694,
+      "name": "Inside",
+      "imageUrl": "https://howlongtobeat.com/games/21694_Inside.jpg",
+      "mainStory": 3.6,
+      "mainExtra": 4,
+      "completionist": 4.7
+     },
+     {
+      "id": 82645,
+      "name": "Milk inside a bag of milk inside a bag of milk",
+      "imageUrl": "https://howlongtobeat.com/games/82645_Milk_inside_a_bag_of_milk_inside_a_bag_of_milk.jpg",
+      "mainStory": 0.3,
+      "mainExtra": 0.3,
+      "completionist": 0.4
+     },
+     {
+      "id": 71370,
+      "name": "The Beast Inside",
+      "imageUrl": "https://howlongtobeat.com/games/71370_The_Beast_Inside.jpg",
+      "mainStory": 8.2,
+      "mainExtra": 10.4,
+      "completionist": 12.6
+     },
+     {
+      "id": 5619,
+      "name": "Mario & Luigi: Bowser's Inside Story",
+      "imageUrl": "https://howlongtobeat.com/games/5619_Mario_&_Luigi_Bowsers_Inside_Story.png",
+      "mainStory": 22.1,
+      "mainExtra": 25.9,
+      "completionist": 38.2
+     },
+     {
+      "id": 111263,
+      "name": "Inside the Backrooms",
+      "imageUrl": "https://howlongtobeat.com/games/111263_Inside_the_Backrooms.jpg",
+      "mainStory": 4.8,
+      "mainExtra": 11.1,
+      "completionist": 15.7
+     },
+     {
+      "id": 54122,
+      "name": "Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey",
+      "imageUrl": "https://howlongtobeat.com/games/54122_Mario_&_Luigi_Bowsers_Inside_Story__Bowser_Jrs_Journey.png",
+      "mainStory": 24.6,
+      "mainExtra": 32.8,
+      "completionist": 59.8
+     },
+     {
+      "id": 177721,
+      "name": "Organized Inside",
+      "imageUrl": "https://howlongtobeat.com/games/177721_organized_inside.jpg",
+      "mainStory": 4,
+      "mainExtra": 4.7,
+      "completionist": 5.4
+     },
+     {
+      "id": 26952,
+      "name": "Inside My Radio",
+      "imageUrl": "https://howlongtobeat.com/games/Inside_My_Radio_header.jpg",
+      "mainStory": 2,
+      "mainExtra": 2.5,
+      "completionist": 4.9
+     }
+    ]
+   },
+   "hltbId": 21694,
+   "screenshots": [
+    "guhljbryvlqg2kn25z7r",
+    "z4fkserflyby1nv5ispe",
+    "ldbfqsvfeptbvguzaqdy",
+    "kvxijejg9ueks3fowhv3",
+    "d5989qwb1b9l3ag8n448",
+    "sz0lscqqkhsi7ceao6og"
+   ],
+   "similar": [
+    {
+     "igdbId": 1331,
+     "name": "Limbo",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrs.webp"
+    },
+    {
+     "igdbId": 1910,
+     "name": "Outlast",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yat.webp"
+    },
+    {
+     "igdbId": 9547,
+     "name": "The Fall",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1hl.webp"
+    },
+    {
+     "igdbId": 2291,
+     "name": "Thomas Was Alone",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8ak5.webp"
+    },
+    {
+     "igdbId": 27433,
+     "name": "SteamWorld Dig 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co24u8.webp"
+    },
+    {
+     "igdbId": 110248,
+     "name": "Stray",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4tt2.webp"
+    },
+    {
+     "igdbId": 1334,
+     "name": "Brothers: A Tale of Two Sons",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rro.webp"
+    },
+    {
+     "igdbId": 32969,
+     "name": "Ghost 1.0",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocwpg.webp"
+    },
+    {
+     "igdbId": 3242,
+     "name": "Gunpoint",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qra.webp"
+    },
+    {
+     "igdbId": 2939,
+     "name": "The Vanishing of Ethan Carter",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7q.webp"
+    }
+   ]
+  },
+  "323b9cc1f4a1": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrs.webp",
+   "genres": [
+    "Plataformas",
+    "Puzzles",
+    "Aventura",
+    "Indie"
+   ],
+   "genresEn": [
+    "Platform",
+    "Puzzle",
+    "Adventure",
+    "Indie"
+   ],
+   "releaseYear": 2010,
+   "releaseDate": 1279670400,
+   "igdbId": 1331,
+   "igdbName": "Limbo",
+   "igdbUrl": "https://www.igdb.com/games/limbo",
+   "summary": "Limbo es una aventura de plataformas y puzles en blanco y negro. Los jugadores se ponen en la piel de un niño que viaja por un mundo misterioso y peligroso para intentar descubrir qué le ha pasado a su hermana.",
+   "summaryEn": "Limbo is a black and white puzzle-platforming adventure. Players take the role of a young boy traveling through an eerie and treacherous world in an attempt to discover the fate of his sister.",
+   "developer": "Playdead",
+   "developers": [
+    "Playdead"
+   ],
+   "publisher": "Microsoft Game Studios",
+   "publishers": [
+    "Microsoft Game Studios",
+    "Playdead"
+   ],
+   "criticRating": 84,
+   "criticCount": 10,
+   "userRating": 81,
+   "userCount": 1633,
+   "hltb": {
+    "id": 5304,
+    "name": "Limbo",
+    "imageUrl": "https://howlongtobeat.com/games/Cboxlimbo.jpg",
+    "mainStory": 3.6,
+    "mainExtra": 4.2,
+    "completionist": 6.7,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 5304,
+      "name": "Limbo",
+      "imageUrl": "https://howlongtobeat.com/games/Cboxlimbo.jpg",
+      "mainStory": 3.6,
+      "mainExtra": 4.2,
+      "completionist": 6.7
+     },
+     {
+      "id": 111887,
+      "name": "Kulebra and the Souls of Limbo",
+      "imageUrl": "https://howlongtobeat.com/games/111887_Kulebra_and_the_Souls_of_Limbo.jpg",
+      "mainStory": 10.7,
+      "mainExtra": 11.8,
+      "completionist": 11.9
+     },
+     {
+      "id": 91160,
+      "name": "Exit Limbo: Opening",
+      "imageUrl": "https://howlongtobeat.com/games/91160_Exit_Limbo_Opening.jpg",
+      "mainStory": 2.1,
+      "mainExtra": 2.7,
+      "completionist": null
+     },
+     {
+      "id": 38349,
+      "name": "Limbo of the Lost",
+      "imageUrl": "https://howlongtobeat.com/games/38349_Limbo_of_the_Lost.png",
+      "mainStory": 6.1,
+      "mainExtra": null,
+      "completionist": 10.4
+     },
+     {
+      "id": 75510,
+      "name": "The Bookshelf Limbo",
+      "imageUrl": "https://howlongtobeat.com/games/75510_The_Bookshelf_Limbo.png",
+      "mainStory": 0.2,
+      "mainExtra": null,
+      "completionist": null
+     },
+     {
+      "id": 75636,
+      "name": "Flimbo's Quest",
+      "imageUrl": "https://howlongtobeat.com/games/75636_Flimbos_Quest.jpg",
+      "mainStory": 1.3,
+      "mainExtra": null,
+      "completionist": 3
+     },
+     {
+      "id": 79780,
+      "name": "Touhou Shinpiroku ~ Urban Legend in Limbo",
+      "imageUrl": "https://howlongtobeat.com/games/79780_Touhou_Shinpiroku__Urban_Legend_in_Limbo.jpg",
+      "mainStory": 2.7,
+      "mainExtra": null,
+      "completionist": 5.3
+     },
+     {
+      "id": 85404,
+      "name": "Isles of Limbo",
+      "imageUrl": "https://howlongtobeat.com/games/85404_Isles_of_Limbo.jpg",
+      "mainStory": 0.2,
+      "mainExtra": null,
+      "completionist": 0.2
+     }
+    ]
+   },
+   "hltbId": 5304,
+   "screenshots": [
+    "sc99xz",
+    "sc99y0",
+    "sc99y1",
+    "sc99y2",
+    "sc99y3",
+    "sc99y4"
+   ],
+   "similar": [
+    {
+     "igdbId": 7342,
+     "name": "Inside",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fca.webp"
+    },
+    {
+     "igdbId": 2291,
+     "name": "Thomas Was Alone",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8ak5.webp"
+    },
+    {
+     "igdbId": 2990,
+     "name": "Machinarium",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27lo.webp"
+    },
+    {
+     "igdbId": 6247,
+     "name": "Trine",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25z6.webp"
+    },
+    {
+     "igdbId": 1990,
+     "name": "VVVVVV",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ieg.webp"
+    },
+    {
+     "igdbId": 2853,
+     "name": "Braid",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co25ni.webp"
+    },
+    {
+     "igdbId": 1910,
+     "name": "Outlast",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yat.webp"
+    },
+    {
+     "igdbId": 5892,
+     "name": "The Swapper",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coatev.webp"
+    },
+    {
+     "igdbId": 8392,
+     "name": "Edge",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2q16.webp"
+    },
+    {
+     "igdbId": 1991,
+     "name": "Fez",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rd9.webp"
+    }
+   ]
+  },
+  "8e6af748ff0f": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1l.webp",
+   "genres": [
+    "Hack and Slash",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Hack and slash/Beat 'em up",
+    "Adventure"
+   ],
+   "releaseYear": 2020,
+   "releaseDate": 1605139200,
+   "igdbId": 138949,
+   "igdbName": "Marvel's Spider-Man Remastered",
+   "igdbUrl": "https://www.igdb.com/games/marvels-spider-man-remastered",
+   "igdbSaga": "Marvel's Spider-Man",
+   "summary": "Marvel's Spider-Man Remastered es una versión para PlayStation 5 y PC del juego de acción y aventura de mundo abierto lanzado originalmente para PlayStation 4 en 2018. Los jugadores controlan a un experimentado Peter Parker mientras se balancea a través de una recreación detallada de Manhattan, lucha contra el crimen usando combate acrobático, sigilo y habilidades basadas en la web, y navega por una historia que entrelaza su vida personal con sus responsabilidades como Spider-Man. El remaster incluye el juego base y los tres capítulos de \"The City That N...",
+   "summaryEn": "Marvel's Spider-Man Remastered is a PlayStation 5 and PC version of the open-world action-adventure game originally released for PlayStation 4 in 2018. Players control an experienced Peter Parker as he swings through a detailed recreation of Manhattan, fights crime using acrobatic combat, stealth, and web-based abilities, and navigates a story that intertwines his personal life with his responsibilities as Spider-Man. The remaster includes the base game and all three chapters of \"The City That Never Sleeps\" DLC, with updated character models, ray-traced reflections, improved lighting, performance mode options, and three additional suits.",
+   "developer": "Insomniac Games",
+   "developers": [
+    "Insomniac Games"
+   ],
+   "publisher": "Sony Interactive Entertainment",
+   "publishers": [
+    "Sony Interactive Entertainment"
+   ],
+   "criticRating": 78,
+   "criticCount": 9,
+   "userRating": 85,
+   "userCount": 298,
+   "hltb": {
+    "id": 70093,
+    "name": "Marvel's Spider-Man Remastered",
+    "imageUrl": "https://howlongtobeat.com/games/70093_Marvels_Spider-Man_Remastered.jpg",
+    "mainStory": 17.9,
+    "mainExtra": 29.2,
+    "completionist": 44.8,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 70093,
+      "name": "Marvel's Spider-Man Remastered",
+      "imageUrl": "https://howlongtobeat.com/games/70093_Marvels_Spider-Man_Remastered.jpg",
+      "mainStory": 17.9,
+      "mainExtra": 29.2,
+      "completionist": 44.8
+     }
+    ]
+   },
+   "hltbId": 70093,
+   "screenshots": [
+    "sc8mg9",
+    "sc8mga",
+    "sc8mg7",
+    "sc8kwg",
+    "sc8mg8"
+   ],
+   "similar": [
+    {
+     "igdbId": 515,
+     "name": "Infamous 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co525u.webp"
+    },
+    {
+     "igdbId": 19565,
+     "name": "Marvel's Spider-Man",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.webp"
+    },
+    {
+     "igdbId": 14407,
+     "name": "Genji: Dawn of the Samurai",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ovh.webp"
+    },
+    {
+     "igdbId": 27316,
+     "name": "A Plague Tale: Innocence",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lat.webp"
+    },
+    {
+     "igdbId": 103266,
+     "name": "Twin Mirror",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5w0s.webp"
+    },
+    {
+     "igdbId": 259874,
+     "name": "The God Slayer",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu3k.webp"
+    },
+    {
+     "igdbId": 250618,
+     "name": "Phantom Blade Zero",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cococe.webp"
+    },
+    {
+     "igdbId": 279661,
+     "name": "Monster Hunter Wilds",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co904o.webp"
+    },
+    {
+     "igdbId": 233585,
+     "name": "Hi-Fi Rush",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6219.webp"
+    },
+    {
+     "igdbId": 196761,
+     "name": "Kingdom Hearts IV",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocp35.webp"
+    }
+   ]
+  },
+  "b6e1e6021f76": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6219.webp",
+   "genres": [
+    "Música",
+    "Plataformas",
+    "Hack and Slash",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Music",
+    "Platform",
+    "Hack and slash/Beat 'em up",
+    "Adventure"
+   ],
+   "releaseYear": 2023,
+   "igdbId": 233585,
+   "igdbName": "Hi-Fi Rush",
+   "igdbUrl": "https://www.igdb.com/games/hi-fi-rush",
+   "summary": "Como aspirante a estrella de rock Chai, lucharás contra un siniestro conglomerado de mejoras robóticas utilizando combates con ritmo amplificado donde todo, desde el movimiento en el entorno hasta los golpes del combate, está sincronizado con la música.",
+   "summaryEn": "As wannabe rockstar Chai, you’ll fight back against a sinister robotics enhancement conglomerate using rhythm-amplified combat where everything – from the motion in the environment to the blows of combat – is synced to the music.",
+   "developer": "Tango Gameworks",
+   "developers": [
+    "Tango Gameworks"
+   ],
+   "publisher": "Bethesda Softworks",
+   "publishers": [
+    "Bethesda Softworks",
+    "Krafton"
+   ],
+   "criticRating": 86,
+   "criticCount": 6,
+   "userRating": 85,
+   "userCount": 186,
+   "hltb": {
+    "id": 122891,
+    "name": "Hi-Fi Rush",
+    "imageUrl": "https://howlongtobeat.com/games/122891_Hi-Fi_Rush.jpg",
+    "mainStory": 11.2,
+    "mainExtra": 14.1,
+    "completionist": 59.3,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 122891,
+      "name": "Hi-Fi Rush",
+      "imageUrl": "https://howlongtobeat.com/games/122891_Hi-Fi_Rush.jpg",
+      "mainStory": 11.2,
+      "mainExtra": 14.1,
+      "completionist": 59.3
+     },
+     {
+      "id": 31304,
+      "name": "Kurushi Final: Mental Blocks",
+      "imageUrl": "https://howlongtobeat.com/games/Kurushi_Final_Mental_Blocks_front.jpg",
+      "mainStory": 1.2,
+      "mainExtra": null,
+      "completionist": 24.7
+     }
+    ]
+   },
+   "hltbId": 122891,
+   "screenshots": [
+    "sckrmg",
+    "sckrmh",
+    "sckrmi",
+    "sckrmj",
+    "sckrmk"
+   ]
+  },
+  "e918c623339e": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1v62.webp",
+   "genres": [
+    "Plataformas",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Platform",
+    "Adventure"
+   ],
+   "releaseYear": 2017,
+   "igdbId": 26196,
+   "igdbName": "Crash Bandicoot N. Sane Trilogy",
+   "igdbUrl": "https://www.igdb.com/games/crash-bandicoot-n-sane-trilogy",
+   "igdbSaga": "Crash Bandicoot",
+   "summary": "Crash Bandicoot N. Sane Trilogy es una versión remasterizada de los 3 juegos originales (Crash Bandicoot, Crash Bandicoot 2: Cortex Strikes Back y Crash Bandicoot 3: Warped) con características mejoradas aplicadas a cada juego.",
+   "summaryEn": "Crash Bandicoot N. Sane Trilogy is a platform game compilation that remasters the first three entries in the Crash Bandicoot series: Crash Bandicoot (1996), Cortex Strikes Back (1997), and Warped (1998). Players control Crash or his sister Coco through linear 3D levels, spinning to defeat enemies, jumping across platforms, and breaking crates to collect Wumpa Fruit. The compilation features completely rebuilt visuals with enhanced lighting and textures, a re-orchestrated soundtrack, time trials with online leaderboards, and a unified save system across all three games. Originally developed without access to the original source code, the games were reconstructed nearly from scratch using polygon meshes and cross-referencing video footage of the originals.",
+   "developer": "Vicarious Visions",
+   "developers": [
+    "Vicarious Visions"
+   ],
+   "publisher": "Activision",
+   "publishers": [
+    "Activision"
+   ],
+   "criticRating": 78,
+   "criticCount": 18,
+   "userRating": 82,
+   "userCount": 366,
+   "hltb": {
+    "id": 46381,
+    "name": "Crash Bandicoot N. Sane Trilogy",
+    "imageUrl": "https://howlongtobeat.com/games/46381_Crash_Bandicoot_N_Sane_Trilogy.jpg",
+    "mainStory": 15,
+    "mainExtra": 24.1,
+    "completionist": 47,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 46381,
+      "name": "Crash Bandicoot N. Sane Trilogy",
+      "imageUrl": "https://howlongtobeat.com/games/46381_Crash_Bandicoot_N_Sane_Trilogy.jpg",
+      "mainStory": 15,
+      "mainExtra": 24.1,
+      "completionist": 47
+     }
+    ]
+   },
+   "hltbId": 46381,
+   "screenshots": [
+    "scrkou",
+    "scrkov",
+    "scrkow",
+    "scrno9",
+    "scrnoa"
+   ]
+  },
+  "6e32ae8a3f48": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ofx.webp",
+   "genres": [
+    "Carreras"
+   ],
+   "genresEn": [
+    "Racing"
+   ],
+   "releaseYear": 2021,
+   "releaseDate": 1636416000,
+   "igdbId": 141503,
+   "igdbName": "Forza Horizon 5",
+   "igdbUrl": "https://www.igdb.com/games/forza-horizon-5",
+   "igdbSaga": "Forza Horizon",
+   "summary": "¡Tu Ultimate Horizon Adventure te espera! Explora los vibrantes y en constante evolución paisajes de mundo abierto de México con una acción de conducción ilimitada y divertida en cientos de los mejores coches del mundo.",
+   "summaryEn": "Your Ultimate Horizon Adventure awaits! Explore the vibrant and ever-evolving open-world landscapes of Mexico with limitless, fun driving action in hundreds of the world’s greatest cars.",
+   "developer": "Playground Games",
+   "developers": [
+    "Playground Games"
+   ],
+   "publisher": "Xbox Game Studios",
+   "publishers": [
+    "Xbox Game Studios",
+    "Microsoft Corporation"
+   ],
+   "criticRating": 94,
+   "criticCount": 11,
+   "userRating": 85,
+   "userCount": 364,
+   "hltb": {
+    "id": 93948,
+    "name": "Forza Horizon 5",
+    "imageUrl": "https://howlongtobeat.com/games/93948_Forza_Horizon_5.jpg",
+    "mainStory": 21.1,
+    "mainExtra": 46.2,
+    "completionist": 137.4,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 93948,
+      "name": "Forza Horizon 5",
+      "imageUrl": "https://howlongtobeat.com/games/93948_Forza_Horizon_5.jpg",
+      "mainStory": 21.1,
+      "mainExtra": 46.2,
+      "completionist": 137.4
+     }
+    ]
+   },
+   "hltbId": 93948,
+   "screenshots": [
+    "scahho",
+    "scahhr",
+    "scahhk",
+    "sctdze",
+    "scu1yx",
+    "scahhq"
+   ],
+   "similar": [
+    {
+     "igdbId": 119161,
+     "name": "Need for Speed: Heat",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar0x.webp"
+    },
+    {
+     "igdbId": 101006,
+     "name": "Gran Turismo 7",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2g84.webp"
+    },
+    {
+     "igdbId": 125624,
+     "name": "Grounded",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5d1l.webp"
+    },
+    {
+     "igdbId": 152297,
+     "name": "Police Simulator: Patrol Officers",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co39t1.webp"
+    },
+    {
+     "igdbId": 110411,
+     "name": "Dirt Rally 2.0",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1sro.webp"
+    },
+    {
+     "igdbId": 78511,
+     "name": "Forza Motorsport",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lzd.webp"
+    },
+    {
+     "igdbId": 159116,
+     "name": "Grid Legends",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3gvq.webp"
+    },
+    {
+     "igdbId": 264412,
+     "name": "EA Sports WRC",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7aqn.webp"
+    },
+    {
+     "igdbId": 279661,
+     "name": "Monster Hunter Wilds",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co904o.webp"
+    },
+    {
+     "igdbId": 250616,
+     "name": "Helldivers 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabbf.webp"
+    }
+   ]
+  },
+  "df5cae06dd4f": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3p5f.webp",
+   "genres": [
+    "RPG",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Role-playing (RPG)",
+    "Adventure"
+   ],
+   "releaseYear": 2021,
+   "igdbId": 153700,
+   "igdbName": "Ghost of Tsushima: Director's Cut",
+   "igdbUrl": "https://www.igdb.com/games/ghost-of-tsushima-directors-cut",
+   "igdbSaga": "Ghost",
+   "summary": "Ghost of Tsushima: Director's Cut incluye:\n- Juego completo.\n- Expansión de la isla de Iki: nueva historia, minijuegos, tipos de enemigos y más.\n- Modo cooperativo en línea de Legends.\n- Mini libro de arte digital de Dark Horse.\n- Comentario del director: El equipo creativo se sienta con un renombrado historiador japonés para ver el mundo de Ghost of Tsushima y cómo se compara con los eventos de la vida real que lo inspiraron.\n- Un Punto de Técnica.\n- Encanto del favor de Hachiman.\n- Set de piel de héroe de Tsushima: máscara dorada, kit de espada, caballo, S...",
+   "summaryEn": "Ghost of Tsushima: Director's Cut Includes:\n- Full game.\n- Iki Island expansion: New story, mini-games, enemy types and more.\n- Legends online co-op mode.\n- Digital mini art book by Dark Horse.\n- Director’s commentary: The creative team sits down with a renowned Japanese historian to look at the world of Ghost of Tsushima and how it compares to the real-life events that inspired it.\n- One Technique Point.\n- Charm of Hachiman’s Favour.\n- Hero of Tsushima Skin Set: Golden Mask, Sword Kit, Horse, Saddle.",
+   "developer": "Sucker Punch Productions",
+   "developers": [
+    "Sucker Punch Productions"
+   ],
+   "publisher": "Sony Interactive Entertainment",
+   "publishers": [
+    "Sony Interactive Entertainment"
+   ],
+   "criticRating": 92,
+   "criticCount": 10,
+   "userRating": 87,
+   "userCount": 265,
+   "hltbId": 51225,
+   "screenshots": [
+    "scawfp",
+    "scawfq",
+    "scawfr",
+    "scawfs",
+    "scqxuo",
+    "scqxun"
+   ]
+  },
+  "0338ad056a86": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2evj.webp",
+   "genres": [
+    "Disparos",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Shooter",
+    "Adventure"
+   ],
+   "releaseYear": 2019,
+   "releaseDate": 1566864000,
+   "igdbId": 103329,
+   "igdbName": "Control",
+   "igdbUrl": "https://www.igdb.com/games/control",
+   "igdbSaga": "Control",
+   "summary": "Control es un juego de acción y aventura en tercera persona ambientado en la Agencia Federal de Control, una agencia secreta del gobierno de los Estados Unidos que estudia los fenómenos paranormales. Los jugadores controlan a Jesse Faden, que llega a la sede de la Agencia, la Casa Más Antigua, y se la encuentra invadida por una fuerza hostil llamada el Hiss. La mecánica de juego combina habilidades sobrenaturales con un arma de fuego que cambia de forma, y el entorno es reactivo y destructible.",
+   "summaryEn": "Control is a third-person action-adventure game set in the Federal Bureau of Control, a secretive U.S. government agency that studies paranormal phenomena. Players control Jesse Faden, who arrives at the Bureau's headquarters, the Oldest House, to find it invaded by a hostile force called the Hiss. Gameplay combines supernatural abilities with a shape-shifting firearm, and the environment is reactive and destructible.",
+   "developer": "Remedy Entertainment",
+   "developers": [
+    "Remedy Entertainment"
+   ],
+   "publisher": "505 Games",
+   "publishers": [
+    "505 Games"
+   ],
+   "criticRating": 83,
+   "criticCount": 15,
+   "userRating": 83,
+   "userCount": 978,
+   "hltb": {
+    "id": 57507,
+    "name": "Control",
+    "imageUrl": "https://howlongtobeat.com/games/57507_Control.jpg",
+    "mainStory": 11.7,
+    "mainExtra": 19.2,
+    "completionist": 28.9,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 57507,
+      "name": "Control",
+      "imageUrl": "https://howlongtobeat.com/games/57507_Control.jpg",
+      "mainStory": 11.7,
+      "mainExtra": 19.2,
+      "completionist": 28.9
+     },
+     {
+      "id": 51504,
+      "name": "SUPERHOT: MIND CONTROL DELETE",
+      "imageUrl": "https://howlongtobeat.com/games/51504_SUPERHOT_MIND_CONTROL_DELETE.jpg",
+      "mainStory": 7.2,
+      "mainExtra": 11.9,
+      "completionist": 14.5
+     },
+     {
+      "id": 28177,
+      "name": "Ground Control Anthology",
+      "imageUrl": "https://howlongtobeat.com/games/28177_Ground_Control_Anthology.jpg",
+      "mainStory": 22.2,
+      "mainExtra": 30,
+      "completionist": 32
+     },
+     {
+      "id": 3593,
+      "name": "Flight Control HD",
+      "imageUrl": "https://howlongtobeat.com/games/150px-Flight_Control_game_iOS_logo.png",
+      "mainStory": 1.7,
+      "mainExtra": 3.9,
+      "completionist": 10
+     },
+     {
+      "id": 89007,
+      "name": "Poison Control",
+      "imageUrl": "https://howlongtobeat.com/games/89007_Poison_Control.jpg",
+      "mainStory": 11.1,
+      "mainExtra": 13.4,
+      "completionist": 15.4
+     },
+     {
+      "id": 9032,
+      "name": "Star Control 3",
+      "imageUrl": "https://howlongtobeat.com/games/256px-Star_Control_3_cover.gif",
+      "mainStory": 16.9,
+      "mainExtra": null,
+      "completionist": 17.1
+     },
+     {
+      "id": 37714,
+      "name": "Control Craft 2",
+      "imageUrl": "https://howlongtobeat.com/games/37714_Control_Craft_2.jpg",
+      "mainStory": 2.4,
+      "mainExtra": null,
+      "completionist": 2.5
+     },
+     {
+      "id": 4132,
+      "name": "Ground Control II: Operation Exodus",
+      "imageUrl": "https://howlongtobeat.com/games/256px-Ground_control_2_box.jpg",
+      "mainStory": 9.8,
+      "mainExtra": 11.7,
+      "completionist": 12.9
+     }
+    ]
+   },
+   "hltbId": 57507,
+   "screenshots": [
+    "vbbxokluzwqft27e0dak",
+    "sc6dao",
+    "xbmyupl5qae3c3txekoa",
+    "dbncichrmtqoxbejg4sm",
+    "mn6mrrh5l102zxymspcr",
+    "sq0fojs2sff78e1bhl0v"
+   ],
+   "similar": [
+    {
+     "igdbId": 134584,
+     "name": "Returnal",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wc1.webp"
+    },
+    {
+     "igdbId": 185246,
+     "name": "Alan Wake II",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6jar.webp"
+    },
+    {
+     "igdbId": 144765,
+     "name": "Life Is Strange: True Colors",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2vpp.webp"
+    },
+    {
+     "igdbId": 9174,
+     "name": "Little Nightmares",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rdi.webp"
+    },
+    {
+     "igdbId": 110248,
+     "name": "Stray",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4tt2.webp"
+    },
+    {
+     "igdbId": 135994,
+     "name": "Avowed",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7nbb.webp"
+    },
+    {
+     "igdbId": 119298,
+     "name": "Blair Witch",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtgz.webp"
+    },
+    {
+     "igdbId": 127044,
+     "name": "Marvel's Spider-Man 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1k.webp"
+    },
+    {
+     "igdbId": 115289,
+     "name": "Hollow Knight: Silksong",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobebu.webp"
+    },
+    {
+     "igdbId": 152124,
+     "name": "Bramble: The Mountain King",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6f01.webp"
+    }
+   ]
+  },
+  "92ad7feef279": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4tt2.webp",
+   "genres": [
+    "Plataformas",
+    "Aventura",
+    "Indie"
+   ],
+   "genresEn": [
+    "Platform",
+    "Adventure",
+    "Indie"
+   ],
+   "releaseYear": 2022,
+   "igdbId": 110248,
+   "igdbName": "Stray",
+   "igdbUrl": "https://www.igdb.com/games/stray",
+   "summary": "Stray es un juego de aventuras de gatos en tercera persona ambientado en medio de los detallados callejones iluminados con neón de una ciberciudad en decadencia y los entornos turbios de su sórdido vientre. Deambula por los alrededores, defiéndete contra amenazas imprevistas y resuelve los misterios de este lugar poco acogedor habitado por nada más que droides modestos y criaturas peligrosas.\n\nVea el mundo a través de los ojos de un callejero e interactúe con el entorno de manera lúdica. Ser sigiloso, ágil, tonto y, a veces, tan molesto como sea posible...",
+   "summaryEn": "Stray is a third-person cat adventure game set amidst the detailed neon-lit alleys of a decaying cybercity and the murky environments of its seedy underbelly. Roam surroundings high and low, defend against unforeseen threats and solve the mysteries of this unwelcoming place inhabited by nothing but unassuming droids and dangerous creatures.\n\nSee the world through the eyes of a stray and interact with the environment in playful ways. Be stealthy, nimble, silly, and sometimes as annoying as possible with the strange inhabitants of this foreign world.",
+   "developer": "BlueTwelve Studio",
+   "developers": [
+    "BlueTwelve Studio"
+   ],
+   "publisher": "Annapurna Interactive",
+   "publishers": [
+    "Annapurna Interactive"
+   ],
+   "criticRating": 85,
+   "criticCount": 8,
+   "userRating": 82,
+   "userCount": 710,
+   "hltb": {
+    "id": 79790,
+    "name": "Stray",
+    "imageUrl": "https://howlongtobeat.com/games/79790_Stray_(2021).jpg",
+    "mainStory": 5.2,
+    "mainExtra": 6.7,
+    "completionist": 10.3,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 79790,
+      "name": "Stray",
+      "imageUrl": "https://howlongtobeat.com/games/79790_Stray_(2021).jpg",
+      "mainStory": 5.2,
+      "mainExtra": 6.7,
+      "completionist": 10.3
+     },
+     {
+      "id": 105790,
+      "name": "Stray Gods: The Roleplaying Musical",
+      "imageUrl": "https://howlongtobeat.com/games/105790_Stray_Gods_The_Roleplaying_Musical.jpg",
+      "mainStory": 6.4,
+      "mainExtra": 7.8,
+      "completionist": 18.8
+     },
+     {
+      "id": 71483,
+      "name": "MO: Astray",
+      "imageUrl": "https://howlongtobeat.com/games/71483_MO_Astray.jpg",
+      "mainStory": 8,
+      "mainExtra": 9.6,
+      "completionist": 13
+     },
+     {
+      "id": 123243,
+      "name": "Strayed Lights",
+      "imageUrl": "https://howlongtobeat.com/games/123243_Strayed_Lights.jpg",
+      "mainStory": 4.2,
+      "mainExtra": 4.5,
+      "completionist": 7
+     },
+     {
+      "id": 97245,
+      "name": "Stray Blade",
+      "imageUrl": "https://howlongtobeat.com/games/97245_Stray_blade.jpg",
+      "mainStory": 12.6,
+      "mainExtra": 19.7,
+      "completionist": 24.9
+     },
+     {
+      "id": 161770,
+      "name": "Stray Path",
+      "imageUrl": "https://howlongtobeat.com/games/161770_Stray_Path.jpg",
+      "mainStory": 3.4,
+      "mainExtra": 10.2,
+      "completionist": 15.4
+     },
+     {
+      "id": 30357,
+      "name": "Stray Cat Crossing",
+      "imageUrl": "https://howlongtobeat.com/games/Stray_Cat_Crossing_header.jpg",
+      "mainStory": 2.2,
+      "mainExtra": 2.1,
+      "completionist": 2.4
+     },
+     {
+      "id": 6375,
+      "name": "Nanostray 2",
+      "imageUrl": "https://howlongtobeat.com/games/Nanostray_2.jpg",
+      "mainStory": 3.2,
+      "mainExtra": null,
+      "completionist": null
+     }
+    ]
+   },
+   "hltbId": 79790,
+   "screenshots": [
+    "sc8bil",
+    "sc8bij",
+    "sc8bik",
+    "sc8bii",
+    "sc8bim"
+   ]
+  },
+  "352d16ba5c9b": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6nnl.webp",
+   "genres": [
+    "Plataformas"
+   ],
+   "genresEn": [
+    "Platform"
+   ],
+   "releaseYear": 2023,
+   "igdbId": 254339,
+   "igdbName": "Super Mario Bros. Wonder",
+   "igdbUrl": "https://www.igdb.com/games/super-mario-bros-wonder",
+   "igdbSaga": "Super Mario Bros.",
+   "summary": "Super Mario Bros. Wonder es un juego de plataformas de desplazamiento lateral y la primera entrada 2D de Super Mario desde New Super Mario Bros. U (2012). Los jugadores eligen entre doce personajes y atraviesan niveles a través del Reino de las Flores, un nuevo escenario para la serie. La mecánica central del juego es la Flor Maravilla, que altera drásticamente los niveles de manera impredecible cuando se toca. Los nuevos potenciadores incluyen una transformación de elefante, una flor de burbuja y un sombrero de perforación, mientras que un sistema de insignias equipable permite a los jugadores...",
+   "summaryEn": "Super Mario Bros. Wonder is a side-scrolling platform game and the first 2D Super Mario entry since New Super Mario Bros. U (2012). Players choose from twelve characters and traverse levels across the Flower Kingdom, a new setting for the series. The game's central mechanic is the Wonder Flower, which dramatically alters levels in unpredictable ways when touched. New power-ups include an elephant transformation, a bubble flower, and a drill hat, while an equippable badge system allows players to customize their abilities. The game supports local multiplayer for up to four active players and includes an asynchronous online mode.",
+   "developer": "Nintendo EPD Production Group No. 10",
+   "developers": [
+    "Nintendo EPD Production Group No. 10"
+   ],
+   "publisher": "Nintendo",
+   "publishers": [
+    "Nintendo"
+   ],
+   "criticRating": 95,
+   "criticCount": 7,
+   "userRating": 87,
+   "userCount": 210,
+   "hltb": {
+    "id": 130444,
+    "name": "Super Mario Bros. Wonder",
+    "imageUrl": "https://howlongtobeat.com/games/130444_Super_Mario_Bros_Wonder.jpg",
+    "mainStory": 10,
+    "mainExtra": 13.6,
+    "completionist": 20.2,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 130444,
+      "name": "Super Mario Bros. Wonder",
+      "imageUrl": "https://howlongtobeat.com/games/130444_Super_Mario_Bros_Wonder.jpg",
+      "mainStory": 10,
+      "mainExtra": 13.6,
+      "completionist": 20.2
+     }
+    ]
+   },
+   "hltbId": 130444,
+   "screenshots": [
+    "scn3er",
+    "scn3es",
+    "scn3et",
+    "scn3eu",
+    "scn3ev",
+    "scn3ew"
+   ]
+  },
+  "3a2d50a41484": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9f4g.webp",
+   "genres": [
+    "Estrategia",
+    "Estrategia por turnos",
+    "Indie",
+    "Cartas/Tablero"
+   ],
+   "genresEn": [
+    "Strategy",
+    "Turn-based strategy (TBS)",
+    "Indie",
+    "Card & Board Game"
+   ],
+   "releaseYear": 2024,
+   "igdbId": 251833,
+   "igdbName": "Balatro",
+   "igdbUrl": "https://www.igdb.com/games/balatro",
+   "summary": "Balatro es un roguelite de construcción de mazos en el que los jugadores construyen manos de póquer para ganar fichas y superar las ciegas enemigas. El juego presenta mecánicas para mejorar una baraja de cartas, comprar comodines que modifican los efectos de mano y descubrir sinergias para progresar a través de encuentros cada vez más desafiantes.",
+   "summaryEn": "Balatro is a deck-building roguelite in which players construct poker hands to earn chips and overcome enemy blinds. The game features mechanics for enhancing a deck of playing cards, purchasing Jokers that modify hand effects, and discovering synergies to progress through increasingly challenging encounters.",
+   "developer": "LocalThunk",
+   "developers": [
+    "LocalThunk"
+   ],
+   "publisher": "Playstack",
+   "publishers": [
+    "Playstack"
+   ],
+   "criticRating": 91,
+   "criticCount": 5,
+   "userRating": 86,
+   "userCount": 372,
+   "hltb": {
+    "id": 132112,
+    "name": "Balatro",
+    "imageUrl": "https://howlongtobeat.com/games/132112_Balatro.jpg",
+    "mainStory": 7.5,
+    "mainExtra": 46.1,
+    "completionist": 251.6,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 132112,
+      "name": "Balatro",
+      "imageUrl": "https://howlongtobeat.com/games/132112_Balatro.jpg",
+      "mainStory": 7.5,
+      "mainExtra": 46.1,
+      "completionist": 251.6
+     }
+    ]
+   },
+   "hltbId": 132112,
+   "screenshots": [
+    "scmsev",
+    "scmsew",
+    "scmsex",
+    "scmsey",
+    "scmsez",
+    "scmsf0"
+   ]
+  },
+  "6e3de71dfba3": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2kia.webp",
+   "genres": [
+    "Hack and Slash",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Hack and slash/Beat 'em up",
+    "Adventure"
+   ],
+   "releaseYear": 2012,
+   "releaseDate": 1338249600,
+   "igdbId": 21704,
+   "igdbName": "Batman: Arkham City - Game of the Year Edition",
+   "igdbUrl": "https://www.igdb.com/games/batman-arkham-city-game-of-the-year-edition",
+   "igdbSaga": "Batman",
+   "summary": "Batman: Arkham City - Edición Juego del Año incluye el siguiente DLC:\n\nPaquete Catwoman\nPaquete de paquete Nightwing\nPaquete de paquete Robin\nLa venganza de Harley Quinn\nPaquete de mapas de desafío\nPaquete de aspectos de Arkham City\n\nBatman: Arkham City - Edición Juego del Año incluye nuevo contenido de juego, siete mapas, tres personajes jugables y 12 aspectos más allá del lanzamiento original:\n\nMapas: Mansión Wayne, Salón principal, Tren de carga, Máscara Negra, Carnaval del Joker, Iceberg Long y Baticueva\nPersonajes jugables: Catwoman, R...",
+   "summaryEn": "Batman: Arkham City - Game of the Year Edition includes the following DLC:\n\nCatwoman Pack\nNightwing Bundle Pack\nRobin Bundle Pack\nHarley Quinn’s Revenge\nChallenge Map Pack\nArkham City Skins Pack\n\nBatman: Arkham City - Game of the Year Edition packages new gameplay content, seven maps, three playable characters, and 12 skins beyond the original retail release:\n\nMaps: Wayne Manor, Main Hall, Freight Train, Black Mask, The Joker's Carnival, Iceberg Long, and Batcave\nPlayable Characters: Catwoman, Robin and Nightwing\nSkins: 1970s Batsuit, Year One Batman, The Dark Knight Returns, Earth One Batman, Batman Beyond Batman, Animated Batman, Sinestro Corps Batman, Long Halloween Catwoman, Animated Catwoman, Animated Robin, Red Robin and Animated Nightwing",
+   "developer": "Rocksteady Studios",
+   "developers": [
+    "Rocksteady Studios"
+   ],
+   "publisher": "Warner Bros. Entertainment Inc.",
+   "publishers": [
+    "Warner Bros. Entertainment Inc.",
+    "DC Entertainment"
+   ],
+   "criticRating": 94,
+   "criticCount": 1,
+   "userRating": 92,
+   "userCount": 154,
+   "hltb": {
+    "id": 11963,
+    "name": "Batman: Arkham City GOTY",
+    "imageUrl": "https://howlongtobeat.com/games/11963_Batman_Arkham_City_GOTY.jpg",
+    "mainStory": 13.5,
+    "mainExtra": 22.6,
+    "completionist": 58.9,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 11963,
+      "name": "Batman: Arkham City GOTY",
+      "imageUrl": "https://howlongtobeat.com/games/11963_Batman_Arkham_City_GOTY.jpg",
+      "mainStory": 13.5,
+      "mainExtra": 22.6,
+      "completionist": 58.9
+     },
+     {
+      "id": 14390,
+      "name": "Batman: Arkham City - Armoured Edition",
+      "imageUrl": "https://howlongtobeat.com/games/Batman_Arkham_City_Armoured_Edition.jpg",
+      "mainStory": 12.5,
+      "mainExtra": 20.8,
+      "completionist": 48
+     },
+     {
+      "id": 882,
+      "name": "Batman: Arkham City",
+      "imageUrl": "https://howlongtobeat.com/games/882_Batman_Arkham_City.jpg",
+      "mainStory": 12.4,
+      "mainExtra": 21.6,
+      "completionist": 45.9
+     },
+     {
+      "id": 13635,
+      "name": "Batman: Arkham City Lockdown",
+      "imageUrl": "https://howlongtobeat.com/games/Batman_Arkham_City_Lockdown_iTunes_icon.png",
+      "mainStory": 4.4,
+      "mainExtra": null,
+      "completionist": 5.3
+     }
+    ]
+   },
+   "hltbId": 11963,
+   "screenshots": [
+    "afnqpxjnryjfx9artxkl",
+    "g0kebahuo9z8lfqctnex",
+    "lrhs1v7m3vbbj3cohhuf",
+    "scprdy",
+    "scpre3",
+    "scpre4"
+   ],
+   "similar": [
+    {
+     "igdbId": 233585,
+     "name": "Hi-Fi Rush",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6219.webp"
+    },
+    {
+     "igdbId": 196761,
+     "name": "Kingdom Hearts IV",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocp35.webp"
+    },
+    {
+     "igdbId": 103261,
+     "name": "Just Cause 4",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27or.webp"
+    },
+    {
+     "igdbId": 92550,
+     "name": "Fable",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.webp"
+    },
+    {
+     "igdbId": 846,
+     "name": "Red Faction: Guerrilla",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2h9b.webp"
+    },
+    {
+     "igdbId": 279661,
+     "name": "Monster Hunter Wilds",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co904o.webp"
+    },
+    {
+     "igdbId": 215060,
+     "name": "Assassin's Creed Mirage",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co57sj.webp"
+    },
+    {
+     "igdbId": 3939,
+     "name": "Gun",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co28op.webp"
+    },
+    {
+     "igdbId": 515,
+     "name": "Infamous 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co525u.webp"
+    },
+    {
+     "igdbId": 102321,
+     "name": "LEGO DC Super-Villains",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26qa.webp"
+    }
+   ]
+  },
+  "c9e16908e90f": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6bo0.webp",
+   "genres": [
+    "Disparos",
+    "Puzzles",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Shooter",
+    "Puzzle",
+    "Adventure"
+   ],
+   "releaseYear": 2023,
+   "igdbId": 132181,
+   "igdbName": "Resident Evil 4",
+   "igdbUrl": "https://www.igdb.com/games/resident-evil-4--1",
+   "igdbSaga": "Resident Evil",
+   "summary": "Resident Evil 4 es una nueva versión del Resident Evil 4 original de 2005 reinventado para 2023 para ofrecer horror de supervivencia de última generación. Resident Evil 4 conserva la esencia del juego original, al tiempo que presenta una jugabilidad modernizada, una historia reinventada,\ny gráficos vívidamente detallados para hacer de este el último juego de terror y supervivencia donde se cruzan la vida y la muerte, el terror y la catarsis.",
+   "summaryEn": "Resident Evil 4 is a remake of the 2005 original Resident Evil 4 reimagined for 2023 to bring state-of-the-art survival horror. Resident Evil 4 preserves the essence of the original game, while introducing modernized gameplay, a reimagined storyline,\nand vividly detailed graphics to make this the latest survival horror game where life and death, terror and catharsis intersect.",
+   "developer": "Capcom Development Division 1",
+   "developers": [
+    "Capcom Development Division 1"
+   ],
+   "publisher": "Capcom",
+   "publishers": [
+    "Capcom"
+   ],
+   "criticRating": 94,
+   "criticCount": 6,
+   "userRating": 90,
+   "userCount": 658,
+   "hltb": {
+    "id": 108881,
+    "name": "Resident Evil 4",
+    "imageUrl": "https://howlongtobeat.com/games/108881_Resident_Evil_4.jpg",
+    "mainStory": 16.2,
+    "mainExtra": 21.6,
+    "completionist": 65.3,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 108881,
+      "name": "Resident Evil 4",
+      "imageUrl": "https://howlongtobeat.com/games/108881_Resident_Evil_4.jpg",
+      "mainStory": 16.2,
+      "mainExtra": 21.6,
+      "completionist": 65.3
+     },
+     {
+      "id": 7720,
+      "name": "Resident Evil 4",
+      "imageUrl": "https://howlongtobeat.com/games/7720_Resident_Evil_4.jpg",
+      "mainStory": 15.6,
+      "mainExtra": 19.7,
+      "completionist": 31.9
+     },
+     {
+      "id": 115141,
+      "name": "Resident Evil 4: Mobile Edition",
+      "imageUrl": "https://howlongtobeat.com/games/115141_Resident_Evil_4_Mobile_Edition.jpg",
+      "mainStory": 1,
+      "mainExtra": 3,
+      "completionist": 9.5
+     },
+     {
+      "id": 91167,
+      "name": "Resident Evil 4 VR",
+      "imageUrl": "https://howlongtobeat.com/games/91167_Resident_Evil_4_VR.jpg",
+      "mainStory": 12.5,
+      "mainExtra": 14.4,
+      "completionist": 16.4
+     },
+     {
+      "id": 125200,
+      "name": "Resident Evil 4 Chainsaw Demo",
+      "imageUrl": "https://howlongtobeat.com/games/125200_Resident_Evil_4_Chainsaw_Demo.jpg",
+      "mainStory": 0.4,
+      "mainExtra": 0.6,
+      "completionist": 1.3
+     },
+     {
+      "id": 71758,
+      "name": "Resident Evil - Confidential Report File #4",
+      "imageUrl": "https://howlongtobeat.com/games/71758_Resident_Evil_Confidential_Report_File_4.jpg",
+      "mainStory": 1.4,
+      "mainExtra": null,
+      "completionist": null
+     }
+    ]
+   },
+   "hltbId": 108881,
+   "screenshots": [
+    "sch7rk",
+    "sch7rl",
+    "sch7rm",
+    "sch7rn",
+    "scixzc",
+    "scixzd"
+   ]
+  },
+  "3c7f879140a0": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xha.webp",
+   "genres": [
+    "Disparos"
+   ],
+   "genresEn": [
+    "Shooter"
+   ],
+   "releaseYear": 2010,
+   "igdbId": 990,
+   "igdbName": "Halo: Reach",
+   "igdbUrl": "https://www.igdb.com/games/halo-reach",
+   "igdbSaga": "Halo",
+   "summary": "Halo: Reach es un juego de disparos en primera persona ambientado en 2552, que sirve como precuela de Halo: Combat Evolved. Los jugadores controlan a Noble Six, un miembro del Noble Team, un escuadrón de élite de supersoldados espartanos que defienden el mundo colonial humano de Reach de una invasión Covenant. El juego presenta una jugabilidad de campaña que se puede jugar en solitario o en modo cooperativo, con habilidades de armadura que reemplazan al equipo de un solo uso de entradas anteriores. El modo multijugador incluye modos competitivos, un modo de supervivencia Firefight y Forge World, un nivel a gran escala....",
+   "summaryEn": "Halo: Reach is a first-person shooter set in 2552, serving as a prequel to Halo: Combat Evolved. Players control Noble Six, a member of Noble Team, an elite squad of Spartan supersoldiers defending the human colony world of Reach from a Covenant invasion. The game features campaign gameplay playable solo or cooperatively, with armor abilities replacing single-use equipment from previous entries. Multiplayer includes competitive modes, a Firefight survival mode, and Forge World, a large-scale level editor. The game also introduces space combat dogfight sequences to the series.",
+   "developer": "Bungie",
+   "developers": [
+    "Bungie"
+   ],
+   "publisher": "Microsoft Game Studios",
+   "publishers": [
+    "Microsoft Game Studios"
+   ],
+   "criticRating": 89,
+   "criticCount": 9,
+   "userRating": 84,
+   "userCount": 662,
+   "hltb": {
+    "id": 4271,
+    "name": "Halo: Reach",
+    "imageUrl": "https://howlongtobeat.com/games/4271_Halo_Reach.png",
+    "mainStory": 7.7,
+    "mainExtra": 12.5,
+    "completionist": 49.5,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 4271,
+      "name": "Halo: Reach",
+      "imageUrl": "https://howlongtobeat.com/games/4271_Halo_Reach.png",
+      "mainStory": 7.7,
+      "mainExtra": 12.5,
+      "completionist": 49.5
+     }
+    ]
+   },
+   "hltbId": 4271,
+   "screenshots": [
+    "htydjpggdnqiwjxpj4ul",
+    "v4rholuf3auyh5gwkr9u",
+    "oo0qmrx5unwv2klud3ww",
+    "preecffkv0xcmj7gx569",
+    "d0uionjuun4dw3euapeg"
+   ]
+  },
+  "88a13deec36b": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba3d.webp",
+   "genres": [
+    "RPG",
+    "Hack and Slash",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Role-playing (RPG)",
+    "Hack and slash/Beat 'em up",
+    "Adventure"
+   ],
+   "releaseYear": 2022,
+   "releaseDate": 1667952000,
+   "igdbId": 112875,
+   "igdbName": "God of War Ragnarök",
+   "igdbUrl": "https://www.igdb.com/games/god-of-war-ragnarok",
+   "igdbSaga": "God of War",
+   "summary": "God of War: Ragnarök es la novena entrega de la serie God of War y la secuela de God of War de 2018. Siguiendo con el tema de la mitología nórdica, el juego está ambientado en la antigua Noruega y presenta a los protagonistas de la serie Kratos, el antiguo dios griego de la guerra, y su pequeño hijo Atreus. El juego inició los eventos de Ragnarök, donde Kratos y Atreus deben viajar a cada uno de los Nueve Reinos en busca de respuestas mientras se preparan para la batalla profetizada que acabará con el mundo.",
+   "summaryEn": "God of War: Ragnarök is the ninth installment in the God of War series and the sequel to 2018's God of War. Continuing with the Norse mythology theme, the game is set in ancient Norway and features series protagonists Kratos, the former Greek God of War, and his young son Atreus. The game kicked off the events of Ragnarök, where Kratos and Atreus must journey to each of the Nine Realms in search of answers as they prepare for the prophesied battle that will end the world.",
+   "developer": "Santa Monica Studio",
+   "developers": [
+    "Santa Monica Studio"
+   ],
+   "publisher": "Sony Interactive Entertainment",
+   "publishers": [
+    "Sony Interactive Entertainment"
+   ],
+   "criticRating": 95,
+   "criticCount": 13,
+   "userRating": 91,
+   "userCount": 1209,
+   "hltb": {
+    "id": 83146,
+    "name": "God of War: Ragnarök",
+    "imageUrl": "https://howlongtobeat.com/games/83146_God_of_War_Ragnark.jpg",
+    "mainStory": 26.5,
+    "mainExtra": 40.6,
+    "completionist": 55.5,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 83146,
+      "name": "God of War: Ragnarök",
+      "imageUrl": "https://howlongtobeat.com/games/83146_God_of_War_Ragnark.jpg",
+      "mainStory": 26.5,
+      "mainExtra": 40.6,
+      "completionist": 55.5
+     }
+    ]
+   },
+   "hltbId": 83146,
+   "screenshots": [
+    "scd71x",
+    "scd71v",
+    "scd71z",
+    "scd720",
+    "scd71w",
+    "scd71y"
+   ],
+   "similar": [
+    {
+     "igdbId": 19560,
+     "name": "God of War",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobkt6.webp"
+    },
+    {
+     "igdbId": 112874,
+     "name": "Horizon Forbidden West",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gvu.webp"
+    },
+    {
+     "igdbId": 127044,
+     "name": "Marvel's Spider-Man 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobg1k.webp"
+    },
+    {
+     "igdbId": 191411,
+     "name": "Xenoblade Chronicles 3",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ocq.webp"
+    },
+    {
+     "igdbId": 228525,
+     "name": "Hades II",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknx.webp"
+    },
+    {
+     "igdbId": 19564,
+     "name": "Death Stranding",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsvh.webp"
+    },
+    {
+     "igdbId": 171225,
+     "name": "Wuchang: Fallen Feathers",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xif.webp"
+    },
+    {
+     "igdbId": 26192,
+     "name": "The Last of Us Part II",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.webp"
+    },
+    {
+     "igdbId": 19565,
+     "name": "Marvel's Spider-Man",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r77.webp"
+    },
+    {
+     "igdbId": 119388,
+     "name": "The Legend of Zelda: Tears of the Kingdom",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vmg.webp"
+    }
+   ]
+  },
+  "63f0df9fc5fe": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rcf.webp",
+   "genres": [
+    "Plataformas",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Platform",
+    "Adventure"
+   ],
+   "releaseYear": 2009,
+   "igdbId": 127,
+   "igdbName": "Assassin's Creed II",
+   "igdbUrl": "https://www.igdb.com/games/assassin-s-creed-ii",
+   "igdbSaga": "Assassin's Creed",
+   "summary": "Descubre una historia intrigante y épica de poder, venganza y conspiración ambientada en un momento crucial de la historia: el Renacimiento italiano.\nExperimenta la libertad y la inmersión de un nuevo mundo abierto y una estructura de misión con escenarios como los tejados y los canales de la hermosa Venecia. Tus opciones en combate, asesinato y escape son vastas, con muchas armas, escenarios y elementos de juego nuevos.",
+   "summaryEn": "Discover an intriguing and epic story of power, revenge and conspiracy set during a pivotal moment in history: the Italian Renaissance.\nExperience the freedom and immersion of an all new open world and mission structure with settings such as the rooftops and canals of beautiful Venice. Your options in combat, assassination and escape are vast, with many new weapons, settings and gameplay elements.",
+   "developer": "Ubisoft Montreal",
+   "developers": [
+    "Ubisoft Montreal"
+   ],
+   "publisher": "Ubisoft Entertainment",
+   "publishers": [
+    "Ubisoft Entertainment"
+   ],
+   "criticRating": 90,
+   "criticCount": 8,
+   "userRating": 87,
+   "userCount": 3163,
+   "hltb": {
+    "id": 651,
+    "name": "Assassin's Creed II",
+    "imageUrl": "https://howlongtobeat.com/games/Assassins_Creed_2_Box_Art.JPG",
+    "mainStory": 19.2,
+    "mainExtra": 26.1,
+    "completionist": 35.4,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 651,
+      "name": "Assassin's Creed II",
+      "imageUrl": "https://howlongtobeat.com/games/Assassins_Creed_2_Box_Art.JPG",
+      "mainStory": 19.2,
+      "mainExtra": 26.1,
+      "completionist": 35.4
+     },
+     {
+      "id": 654,
+      "name": "Assassin's Creed II: Discovery",
+      "imageUrl": "https://howlongtobeat.com/games/654_Assassins_Creed_II_Discovery.png",
+      "mainStory": 4.6,
+      "mainExtra": 5.7,
+      "completionist": 6.5
+     },
+     {
+      "id": 57812,
+      "name": "Assassin's Creed II: Multiplayer",
+      "imageUrl": "https://howlongtobeat.com/games/57812_Assassins_Creed_II_Multiplayer.jpg",
+      "mainStory": null,
+      "mainExtra": null,
+      "completionist": null
+     },
+     {
+      "id": 655,
+      "name": "Assassin's Creed III",
+      "imageUrl": "https://howlongtobeat.com/games/Assassins_Creed_III_Game_Cover.jpg",
+      "mainStory": 16.4,
+      "mainExtra": 31.2,
+      "completionist": 55.5
+     },
+     {
+      "id": 657,
+      "name": "Assassin's Creed III: Liberation",
+      "imageUrl": "https://howlongtobeat.com/games/657_Assassins_Creed_III_Liberation.jpg",
+      "mainStory": 7.9,
+      "mainExtra": 11.2,
+      "completionist": 16.3
+     },
+     {
+      "id": 65940,
+      "name": "Assassin's Creed III: Remastered",
+      "imageUrl": "https://howlongtobeat.com/games/65940_Assassins_Creed_III_Remastered.jpg",
+      "mainStory": 14.7,
+      "mainExtra": 30.2,
+      "completionist": 56.7
+     }
+    ]
+   },
+   "hltbId": 651,
+   "screenshots": [
+    "jbeteinfgsoxkoxv08i0",
+    "wkagtolikjqalonaaixb",
+    "apxgvdkwwsb1v0fgbn8w",
+    "dxb4yiwyhvwehvsisy7a",
+    "zvhehvzfakxb7aob8j7m"
+   ]
+  },
+  "067d7fe2da0e": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobaat.webp",
+   "genres": [
+    "Plataformas",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Platform",
+    "Adventure"
+   ],
+   "releaseYear": 2018,
+   "igdbId": 87683,
+   "igdbName": "Spyro Reignited Trilogy",
+   "igdbUrl": "https://www.igdb.com/games/spyro-reignited-trilogy",
+   "igdbSaga": "Spyro the Dragon",
+   "summary": "Spyro Reignited Trilogy es una colección de remasterizaciones de los tres primeros juegos de la serie Spyro: Spyro the Dragon (1998), Ripto's Rage! (1999) y Year of the Dragon (2000).",
+   "summaryEn": "Spyro Reignited Trilogy is a collection of remakes of the first three Spyro the Dragon platformers, originally developed by Insomniac Games for the PlayStation. Rebuilt from scratch in Unreal Engine 4 by Toys for Bob, the trilogy features fully updated visuals, rerecorded voice acting, and a rearranged soundtrack by original composer Stewart Copeland. Players control Spyro, a young dragon, across three games of 3D platforming, collecting gems, rescuing characters, and defeating enemies using fire breath and charging attacks. The collection includes unified gameplay features across all three titles and offers both original and rearranged soundtracks.",
+   "developer": "Toys for Bob",
+   "developers": [
+    "Toys for Bob"
+   ],
+   "publisher": "Activision",
+   "publishers": [
+    "Activision"
+   ],
+   "criticRating": 84,
+   "criticCount": 13,
+   "userRating": 83,
+   "userCount": 235,
+   "hltb": {
+    "id": 55358,
+    "name": "Spyro Reignited Trilogy",
+    "imageUrl": "https://howlongtobeat.com/games/55358_Spyro_Reignited_Trilogy.jpg",
+    "mainStory": 17.2,
+    "mainExtra": 26.3,
+    "completionist": 34,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 55358,
+      "name": "Spyro Reignited Trilogy",
+      "imageUrl": "https://howlongtobeat.com/games/55358_Spyro_Reignited_Trilogy.jpg",
+      "mainStory": 17.2,
+      "mainExtra": 26.3,
+      "completionist": 34
+     }
+    ]
+   },
+   "hltbId": 55358,
+   "screenshots": [
+    "rnpkoishtowjxtb6oovz",
+    "mfrv8h6go7aagg7ulzgi",
+    "rolri7075mejx5sfw4qh",
+    "nmykj2a6vrj0wo038pgb",
+    "pg8nr1woss0timdwtee8",
+    "kl7fbw7uaaqvu8kg1aqb"
+   ]
+  },
+  "859600a7de5b": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6jht.webp",
+   "genres": [
+    "Disparos",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Shooter",
+    "Adventure"
+   ],
+   "releaseYear": 2023,
+   "igdbId": 250806,
+   "igdbName": "Alan Wake II: Deluxe Edition",
+   "igdbUrl": "https://www.igdb.com/games/alan-wake-ii-deluxe-edition",
+   "summary": "Alan Wake II: Deluxe Edition es una edición especial de Alan Wake II.\n\nIncluye:\n- Juego base digital\n- Pase de expansión\n- Expansión Night Springs (contenido adicional de la historia)\n- Expansión de Lake House (contenido adicional de la historia)\n- Cortavientos Carmesí para Saga\n- Traje de celebridad para Alan\n- Conjunto clásico Alan Wake para Alan\n- Piel de escopeta del Parlamento para Alan\n- Encanto de linterna para saga",
+   "summaryEn": "Alan Wake II: Deluxe Edition is a special edition of Alan Wake II.\n\nIt includes:\n- Digital base game\n- Expansion Pass\n- Night Springs Expansion (additional story content)\n- Lake House Expansion (additional story content)\n- Crimson Windbreaker for Saga\n- Celebrity Suit for Alan\n- Classic Alan Wake Outfit for Alan\n- Parliament Shotgun Skin for Alan\n- Lantern Charm for Saga",
+   "developer": "Remedy Entertainment",
+   "developers": [
+    "Remedy Entertainment"
+   ],
+   "publisher": "Epic Games Publishing",
+   "publishers": [
+    "Epic Games Publishing"
+   ],
+   "criticRating": null,
+   "criticCount": 0,
+   "userRating": 90,
+   "userCount": 13,
+   "hltb": {
+    "id": 101237,
+    "name": "Alan Wake 2",
+    "imageUrl": "https://howlongtobeat.com/games/101237_Alan_Wake_2.jpg",
+    "mainStory": 19.1,
+    "mainExtra": 26.1,
+    "completionist": 32.2,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 101237,
+      "name": "Alan Wake 2",
+      "imageUrl": "https://howlongtobeat.com/games/101237_Alan_Wake_2.jpg",
+      "mainStory": 19.1,
+      "mainExtra": 26.1,
+      "completionist": 32.2
+     }
+    ]
+   },
+   "hltbId": 101237,
+   "screenshots": [
+    "scso3g",
+    "scso3h",
+    "scso3i",
+    "scso3j",
+    "scso3k"
+   ]
+  },
+  "6aaa16818122": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coavaf.webp",
+   "genres": [
+    "Puzzles",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Puzzle",
+    "Adventure"
+   ],
+   "releaseYear": 2024,
+   "releaseDate": 1728345600,
+   "igdbId": 222341,
+   "igdbName": "Silent Hill 2",
+   "igdbUrl": "https://www.igdb.com/games/silent-hill-2--1",
+   "igdbSaga": "Silent Hill",
+   "summary": "Silent Hill 2 Remake es una reinvención desde cero del juego de terror psicológico de 2001. Sigue a James Sunderland mientras busca a su difunta esposa en la ciudad envuelta en niebla de Silent Hill. El remake presenta imágenes completamente reconstruidas en Unreal Engine 5, jugabilidad por encima del hombro, combate reelaborado y nueva actuación de voz.",
+   "summaryEn": "Silent Hill 2 Remake is a ground-up reimagining of the 2001 psychological horror game. It follows James Sunderland as he searches for his deceased wife in the fog-shrouded town of Silent Hill. The remake features entirely rebuilt visuals in Unreal Engine 5, over-the-shoulder gameplay, reworked combat, and new voice acting.",
+   "developer": "Bloober Team",
+   "developers": [
+    "Bloober Team"
+   ],
+   "publisher": "Konami",
+   "publishers": [
+    "Konami"
+   ],
+   "criticRating": 87,
+   "criticCount": 5,
+   "userRating": 91,
+   "userCount": 301,
+   "hltb": {
+    "id": 114905,
+    "name": "Silent Hill 2",
+    "imageUrl": "https://howlongtobeat.com/games/114905_Silent_Hill_2.jpg",
+    "mainStory": 16.1,
+    "mainExtra": 18.6,
+    "completionist": 32.3,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 114905,
+      "name": "Silent Hill 2",
+      "imageUrl": "https://howlongtobeat.com/games/114905_Silent_Hill_2.jpg",
+      "mainStory": 16.1,
+      "mainExtra": 18.6,
+      "completionist": 32.3
+     }
+    ]
+   },
+   "hltbId": 114905,
+   "screenshots": [
+    "scu46k",
+    "scu46l",
+    "scjfme",
+    "scjfmb",
+    "scjfmc",
+    "scjfma"
+   ],
+   "similar": [
+    {
+     "igdbId": 133308,
+     "name": "The Medium",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockn5.webp"
+    },
+    {
+     "igdbId": 103266,
+     "name": "Twin Mirror",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5w0s.webp"
+    },
+    {
+     "igdbId": 228258,
+     "name": "Amnesia: The Bunker",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5us3.webp"
+    },
+    {
+     "igdbId": 138569,
+     "name": "Tormented Souls",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5vhs.webp"
+    },
+    {
+     "igdbId": 19817,
+     "name": "Scorn",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4v5c.webp"
+    },
+    {
+     "igdbId": 120163,
+     "name": "Bendy and the Dark Revival",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co683q.webp"
+    },
+    {
+     "igdbId": 115304,
+     "name": "Five Nights at Freddy's: Help Wanted",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co62bd.webp"
+    },
+    {
+     "igdbId": 122120,
+     "name": "The Dark Pictures Anthology: Little Hope",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20xn.webp"
+    },
+    {
+     "igdbId": 104568,
+     "name": "Project Nightmares Case 36: Henrietta Kedward",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3qbh.webp"
+    },
+    {
+     "igdbId": 28548,
+     "name": "Remothered: Tormented Fathers",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26dl.webp"
+    }
+   ]
+  },
+  "5dcfd6c7e537": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9hwy.webp",
+   "genres": [
+    "RPG",
+    "Aventura",
+    "Indie"
+   ],
+   "genresEn": [
+    "Role-playing (RPG)",
+    "Adventure",
+    "Indie"
+   ],
+   "releaseYear": 2021,
+   "igdbId": 134588,
+   "igdbName": "Kena: Bridge of Spirits",
+   "igdbUrl": "https://www.igdb.com/games/kena-bridge-of-spirits",
+   "igdbSaga": "Kena",
+   "summary": "Kena: Bridge of Spirits: una aventura de acción basada en la historia que combina la exploración con un combate rápido. Desenreda el pasado como Kena, una joven Guía Espiritual en busca del sagrado Santuario de la Montaña. Ayuda a liberar a los espíritus atrapados en un pueblo olvidado con la ayuda de Rot, los adorables (pero poderosos) compañeros espirituales de Kena.",
+   "summaryEn": "Kena: Bridge of Spirits: a story-driven, action adventure combining exploration with fast-paced combat. Untangle the past as Kena, a young Spirit Guide in search of the sacred Mountain Shrine. Help free the spirits trapped in a forgotten village with the help of the Rot, Kena's adorable (yet powerful) spirit companions.",
+   "developer": "Ember Lab",
+   "developers": [
+    "Ember Lab"
+   ],
+   "publisher": "Ember Lab",
+   "publishers": [
+    "Ember Lab"
+   ],
+   "criticRating": 84,
+   "criticCount": 11,
+   "userRating": 79,
+   "userCount": 215,
+   "hltb": {
+    "id": 79793,
+    "name": "Kena: Bridge of Spirits",
+    "imageUrl": "https://howlongtobeat.com/games/79793_Kena_Bridge_of_Spirits.jpg",
+    "mainStory": 10.3,
+    "mainExtra": 14.4,
+    "completionist": 20.7,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 79793,
+      "name": "Kena: Bridge of Spirits",
+      "imageUrl": "https://howlongtobeat.com/games/79793_Kena_Bridge_of_Spirits.jpg",
+      "mainStory": 10.3,
+      "mainExtra": 14.4,
+      "completionist": 20.7
+     }
+    ]
+   },
+   "hltbId": 79793,
+   "screenshots": [
+    "sc8bjo",
+    "sc8bjp",
+    "sc8bjr",
+    "sc8bjq",
+    "sc8bjs",
+    "sc8bjn"
+   ]
+  },
+  "cc2ff77cefa3": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lat.webp",
+   "genres": [
+    "Aventura"
+   ],
+   "genresEn": [
+    "Adventure"
+   ],
+   "releaseYear": 2019,
+   "releaseDate": 1557792000,
+   "igdbId": 27316,
+   "igdbName": "A Plague Tale: Innocence",
+   "igdbUrl": "https://www.igdb.com/games/a-plague-tale-innocence",
+   "igdbSaga": "A Plague Tale",
+   "summary": "A Plague Tale: Innocence es un juego de acción y aventuras en tercera persona ambientado en la Francia del siglo XIV durante la Peste Negra. Los jugadores controlan a Amicia, una joven que protege a su hermano pequeño Hugo mientras huyen de la Inquisición y navegan por entornos invadidos por enjambres de ratas de la peste. El juego combina sigilo, resolución de rompecabezas y combate ligero, con énfasis en el uso del fuego y la luz para manejar las hordas de ratas.",
+   "summaryEn": "A Plague Tale: Innocence is a third-person action-adventure game set in 14th-century France during the Black Death. Players control Amicia, a young girl protecting her little brother Hugo as they flee the Inquisition and navigate environments overrun by swarms of plague rats. Gameplay combines stealth, puzzle-solving, and light combat, with an emphasis on using fire and light to manage the rat hordes.",
+   "developer": "Asobo Studio",
+   "developers": [
+    "Asobo Studio"
+   ],
+   "publisher": "Focus Entertainment",
+   "publishers": [
+    "Focus Entertainment"
+   ],
+   "criticRating": 81,
+   "criticCount": 15,
+   "userRating": 80,
+   "userCount": 820,
+   "hltb": {
+    "id": 65080,
+    "name": "A Plague Tale: Innocence",
+    "imageUrl": "https://howlongtobeat.com/games/65080_A_Plague_Tale_Innocence.jpeg",
+    "mainStory": 10.9,
+    "mainExtra": 12.6,
+    "completionist": 15.9,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 65080,
+      "name": "A Plague Tale: Innocence",
+      "imageUrl": "https://howlongtobeat.com/games/65080_A_Plague_Tale_Innocence.jpeg",
+      "mainStory": 10.9,
+      "mainExtra": 12.6,
+      "completionist": 15.9
+     }
+    ]
+   },
+   "hltbId": 65080,
+   "screenshots": [
+    "ua97c9hmezzpqh2yw7aq",
+    "sc68wl",
+    "sc5jte",
+    "sc5jtf",
+    "yl6vcx14pyvwfdf3epew",
+    "sfznzvx3uuwj9crqpmxd"
+   ],
+   "similar": [
+    {
+     "igdbId": 133302,
+     "name": "Scarlet Nexus",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3b6l.webp"
+    },
+    {
+     "igdbId": 194662,
+     "name": "The Witcher IV",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95i0.webp"
+    },
+    {
+     "igdbId": 169994,
+     "name": "Asterigos: Curse of the Stars",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6gs.webp"
+    },
+    {
+     "igdbId": 27092,
+     "name": "GreedFall",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsi1.webp"
+    },
+    {
+     "igdbId": 152072,
+     "name": "Echoes of the End",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xoc.webp"
+    },
+    {
+     "igdbId": 127343,
+     "name": "Godfall",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2cri.webp"
+    },
+    {
+     "igdbId": 103266,
+     "name": "Twin Mirror",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5w0s.webp"
+    },
+    {
+     "igdbId": 62151,
+     "name": "Life Is Strange 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7p.webp"
+    },
+    {
+     "igdbId": 507,
+     "name": "I Am Alive",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2sn0.webp"
+    },
+    {
+     "igdbId": 28380,
+     "name": "Darksiders III",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qqk.webp"
+    }
+   ]
+  },
+  "ba0ffeec7b2b": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xdl.webp",
+   "genres": [
+    "RPG",
+    "Hack and Slash",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Role-playing (RPG)",
+    "Hack and slash/Beat 'em up",
+    "Adventure"
+   ],
+   "releaseYear": 2020,
+   "igdbId": 117778,
+   "igdbName": "Kingdom Hearts III: Re Mind",
+   "igdbUrl": "https://www.igdb.com/games/kingdom-hearts-iii-re-mind",
+   "igdbSaga": "Kingdom Hearts",
+   "summary": "Kingdom Hearts III: Re Mind es una expansión descargable de Kingdom Hearts III, lanzada en 2020. Establecido durante y después del clímax del juego, añade nuevos escenarios de historia (\"Re Mind\", \"Limitcut Episode\" y \"Secret Episode\"), desafiantes batallas contra jefes y conexiones extendidas con la tradición. Se pusieron a disposición dos ediciones, con la versión de lujo que incluye una grabación del concierto Kingdom Hearts Orchestra -World of Tres-. Un parche gratuito lanzado junto con el DLC también añadió Oathkeeper y Oblivion Keyblad...",
+   "summaryEn": "Kingdom Hearts III: Re Mind is a downloadable expansion to Kingdom Hearts III, released in 2020. Set during and after the game’s climax, it adds new story scenarios (“Re Mind,” “Limitcut Episode,” and “Secret Episode”), challenging boss battles, and extended lore connections. Two editions were made available, with the deluxe version including a recording of the Kingdom Hearts Orchestra -World of Tres- concert. A free patch released alongside the DLC also added the Oathkeeper and Oblivion Keyblades.",
+   "developer": "Square Enix Creative Business Unit I",
+   "developers": [
+    "Square Enix Creative Business Unit I"
+   ],
+   "publisher": "Square Enix",
+   "publishers": [
+    "Square Enix"
+   ],
+   "criticRating": 73,
+   "criticCount": 7,
+   "userRating": 78,
+   "userCount": 24,
+   "hltbId": 13157,
+   "screenshots": [
+    "sc7fgo",
+    "sc7fgw",
+    "sc7fgp",
+    "sc7fgv",
+    "sc7fgq",
+    "sc7fgr"
+   ]
+  },
+  "94095f492ad0": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7566.webp",
+   "genres": [
+    "Disparos",
+    "RPG",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Shooter",
+    "Role-playing (RPG)",
+    "Adventure"
+   ],
+   "releaseYear": 2023,
+   "igdbId": 215769,
+   "igdbName": "Cyberpunk 2077: Phantom Liberty",
+   "igdbUrl": "https://www.igdb.com/games/cyberpunk-2077-phantom-liberty",
+   "igdbSaga": "Cyberpunk",
+   "summary": "Phantom Liberty es una expansión de espionaje y thriller para el juego de rol de acción de mundo abierto Cyberpunk 2077. La narración se centra en las consecuencias del derribo del transbordador orbital del presidente de los Nuevos Estados Unidos de América sobre Dogtown, uno de los distritos más peligrosos de Night City. Los jugadores controlan a V, un mercenario encargado de navegar por una compleja red de espionaje e intriga política.\n\nLa expansión introduce Dogtown, una zona fuertemente militarizada y autónoma gobernada por un líder estricto y autoritario....",
+   "summaryEn": "Phantom Liberty is a spy-thriller expansion for the open-world action RPG Cyberpunk 2077. The narrative centers on the aftermath of the President of the New United States of America's orbital shuttle being shot down over Dogtown, one of Night City’s most dangerous districts. Players control V, a mercenary tasked with navigating a complex web of espionage and political intrigue.\n\nThe expansion introduces Dogtown, a heavily militarized, autonomous zone ruled by a strict and authoritarian leader. With support from NUSA sleeper agent Solomon Reed (voiced by Idris Elba) and returning character Johnny Silverhand (voiced by Keanu Reeves), players engage in a story involving shifting alliances and covert operations. Designed for next-generation hardware, Phantom Liberty features new gameplay mechanics, side activities, and a main storyline centered on themes of power, trust, and survival.",
+   "developer": "CD Projekt RED",
+   "developers": [
+    "CD Projekt RED"
+   ],
+   "publisher": "CD Projekt RED",
+   "publishers": [
+    "CD Projekt RED"
+   ],
+   "criticRating": 93,
+   "criticCount": 6,
+   "userRating": 91,
+   "userCount": 238,
+   "hltb": {
+    "id": 141056,
+    "name": "Cyberpunk 2077: Ultimate Edition",
+    "imageUrl": "https://howlongtobeat.com/games/141056_Cyberpunk_2077_Ultimate_Edition.jpg",
+    "mainStory": 40.3,
+    "mainExtra": 83.3,
+    "completionist": 128.4,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 141056,
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "imageUrl": "https://howlongtobeat.com/games/141056_Cyberpunk_2077_Ultimate_Edition.jpg",
+      "mainStory": 40.3,
+      "mainExtra": 83.3,
+      "completionist": 128.4
+     }
+    ]
+   },
+   "hltbId": 141056,
+   "screenshots": [
+    "scoc9m",
+    "scoc9n",
+    "scoc9o",
+    "scoc9p",
+    "scoc9q",
+    "scoc9r"
+   ]
+  },
+  "92d22d541c50": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocv1v.webp",
+   "genres": [
+    "Disparos",
+    "Carreras",
+    "Aventura"
+   ],
+   "genresEn": [
+    "Shooter",
+    "Racing",
+    "Adventure"
+   ],
+   "releaseYear": 2026,
+   "releaseDate": 1795046400,
+   "igdbId": 52189,
+   "igdbName": "Grand Theft Auto VI",
+   "igdbUrl": "https://www.igdb.com/games/grand-theft-auto-vi",
+   "igdbSaga": "Grand Theft Auto",
+   "summary": "Grand Theft Auto VI es un juego de acción y aventura de mundo abierto desarrollado por Rockstar Games. Ambientado en el estado ficticio estadounidense de Leonida, que incluye Vice City y sus regiones colindantes, el juego narra la historia de Jason Duval y Lucía Caminos, dos delincuentes que se ven involucrados en una conspiración a escala estatal después de que un robo salga mal. Los jugadores pueden alternar entre los dos protagonistas mientras exploran el mundo abierto y completan misiones de la historia que implican actividades delictivas, enfrentamientos armados y encuentros con......",
+   "summaryEn": "Grand Theft Auto VI is an open-world action-adventure game developed by Rockstar Games. Set in the fictional U.S. state of Leonida, which includes Vice City and its surrounding regions, the game follows Jason Duval and Lucia Caminos, two criminals who become involved in a statewide conspiracy after a robbery goes wrong. Players can switch between the two protagonists while exploring the open world and completing story missions involving criminal activities, armed confrontations, and encounters with law enforcement. Gameplay combines driving, third-person combat, and exploration, plus optional activities like street racing, fishing, and other recreational pursuits.",
+   "developer": "Rockstar Games",
+   "developers": [
+    "Rockstar Games",
+    "Rockstar North"
+   ],
+   "publisher": "Rockstar Games",
+   "publishers": [
+    "Rockstar Games",
+    "Take-Two Interactive"
+   ],
+   "criticRating": 97,
+   "criticCount": 3,
+   "userRating": 89,
+   "userCount": 340,
+   "hltb": {
+    "id": 104609,
+    "name": "Grand Theft Auto VI",
+    "imageUrl": "https://howlongtobeat.com/games/104609_Grand_Theft_Auto_VI.jpg",
+    "mainStory": 48.3,
+    "mainExtra": 71.1,
+    "completionist": 104.8,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 104609,
+      "name": "Grand Theft Auto VI",
+      "imageUrl": "https://howlongtobeat.com/games/104609_Grand_Theft_Auto_VI.jpg",
+      "mainStory": 48.3,
+      "mainExtra": 71.1,
+      "completionist": 104.8
+     },
+     {
+      "id": 4075,
+      "name": "Grand Theft Auto: Vice City",
+      "imageUrl": "https://howlongtobeat.com/games/4075_Grand_Theft_Auto_Vice_City.jpg",
+      "mainStory": 16.5,
+      "mainExtra": 23.4,
+      "completionist": 37.2
+     },
+     {
+      "id": 4076,
+      "name": "Grand Theft Auto: Vice City Stories",
+      "imageUrl": "https://howlongtobeat.com/games/4076_Grand_Theft_Auto_Vice_City_Stories.png",
+      "mainStory": 15.6,
+      "mainExtra": 23.2,
+      "completionist": 39.9
+     }
+    ]
+   },
+   "hltbId": 104609,
+   "screenshots": [
+    "sc166fv",
+    "scwpqj",
+    "sc166fu",
+    "sc166fw",
+    "scpsp8",
+    "sc10vlr"
+   ],
+   "similar": [
+    {
+     "igdbId": 279633,
+     "name": "Crazy Taxi: World Tour",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77a.webp"
+    },
+    {
+     "igdbId": 19164,
+     "name": "Borderlands 3",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20r3.webp"
+    },
+    {
+     "igdbId": 113111,
+     "name": "Far Cry New Dawn",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpg.webp"
+    },
+    {
+     "igdbId": 65445,
+     "name": "Generation Zero",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co66ky.webp"
+    },
+    {
+     "igdbId": 116238,
+     "name": "Sniper Elite 5",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ehj.webp"
+    },
+    {
+     "igdbId": 509,
+     "name": "Rage",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ybv.webp"
+    },
+    {
+     "igdbId": 224619,
+     "name": "Drug Dealer Simulator 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7gul.webp"
+    },
+    {
+     "igdbId": 154814,
+     "name": "Arcadegeddon",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5l2.webp"
+    },
+    {
+     "igdbId": 125624,
+     "name": "Grounded",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5d1l.webp"
+    },
+    {
+     "igdbId": 103261,
+     "name": "Just Cause 4",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27or.webp"
+    }
+   ]
+  },
+  "c2e991d5c43f": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc5n.webp",
+   "genres": [
+    "Carreras",
+    "Simulación",
+    "Deportes",
+    "Arcade"
+   ],
+   "genresEn": [
+    "Racing",
+    "Simulator",
+    "Sport",
+    "Arcade"
+   ],
+   "releaseYear": 2026,
+   "releaseDate": 1779148800,
+   "igdbId": 348330,
+   "igdbName": "Forza Horizon 6",
+   "igdbUrl": "https://www.igdb.com/games/forza-horizon-6",
+   "igdbSaga": "Forza Horizon",
+   "summary": "Descubre los impresionantes paisajes de Japón en más de 550 coches reales y conviértete en una leyenda de las carreras en el Festival Horizon. Comienza tu viaje como turista y explora un mundo lleno de música de éxito y cultura japonesa. Construye una propiedad en el valle, adquiere casas impresionantes y muestra tu preciada colección de coches en garajes totalmente personalizables. Recorre las carreteras con tus amigos y únete a Car Meets en Japón, desata tu imaginación con EventLab y construye juntos en Horizon CoLab.",
+   "summaryEn": "Discover the breathtaking landscapes of Japan in over 550 real-world cars and become a racing Legend at the Horizon Festival. Start your journey as a tourist and explore a world full of hit music and Japanese culture. Build a Valley Estate, acquire awe-inspiring homes, and display your prized car collection in fully Customizable Garages. Cruise the roads with your friends and join Car Meets around Japan, unleash your imagination with EventLab and build together in Horizon CoLab.",
+   "developer": "Playground Games",
+   "developers": [
+    "Playground Games"
+   ],
+   "publisher": "Xbox Game Studios",
+   "publishers": [
+    "Xbox Game Studios"
+   ],
+   "criticRating": 90,
+   "criticCount": 5,
+   "userRating": 82,
+   "userCount": 111,
+   "hltb": {
+    "id": 174970,
+    "name": "Forza Horizon 6",
+    "imageUrl": "https://howlongtobeat.com/games/174970_Forza_Horizon_6.jpg",
+    "mainStory": 27.2,
+    "mainExtra": 41.2,
+    "completionist": 87.3,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 174970,
+      "name": "Forza Horizon 6",
+      "imageUrl": "https://howlongtobeat.com/games/174970_Forza_Horizon_6.jpg",
+      "mainStory": 27.2,
+      "mainExtra": 41.2,
+      "completionist": 87.3
+     }
+    ]
+   },
+   "hltbId": 174970,
+   "screenshots": [
+    "sc11fdi",
+    "sc11fdj",
+    "sc11fdk",
+    "sc11fdl",
+    "sc11fdp",
+    "sc11fdn"
+   ],
+   "similar": [
+    {
+     "igdbId": 135994,
+     "name": "Avowed",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7nbb.webp"
+    },
+    {
+     "igdbId": 123925,
+     "name": "Voidtrain",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaowg.webp"
+    },
+    {
+     "igdbId": 202590,
+     "name": "Dakar Desert Rally",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4s8w.webp"
+    },
+    {
+     "igdbId": 213241,
+     "name": "Wreckreation",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co52tg.webp"
+    },
+    {
+     "igdbId": 118871,
+     "name": "Grid",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsvq.webp"
+    },
+    {
+     "igdbId": 138766,
+     "name": "Riders Republic",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod5xy.webp"
+    },
+    {
+     "igdbId": 119161,
+     "name": "Need for Speed: Heat",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar0x.webp"
+    },
+    {
+     "igdbId": 52200,
+     "name": "Descenders",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wkw.webp"
+    },
+    {
+     "igdbId": 121998,
+     "name": "Medieval Dynasty",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobyff.webp"
+    },
+    {
+     "igdbId": 159116,
+     "name": "Grid Legends",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3gvq.webp"
+    }
+   ]
+  },
+  "b6dd30993146": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyri.webp",
+   "genres": [
+    "Carreras",
+    "Deportes",
+    "Indie"
+   ],
+   "genresEn": [
+    "Racing",
+    "Sport",
+    "Indie"
+   ],
+   "releaseYear": 2015,
+   "releaseDate": 1436140800,
+   "igdbId": 11198,
+   "igdbName": "Rocket League",
+   "igdbUrl": "https://www.igdb.com/games/rocket-league",
+   "igdbSaga": "Supersonic Acrobatic Rocket-Powered Battle-Cars",
+   "summary": "Rocket League es un híbrido de alta potencia de fútbol de estilo arcade y caos vehicular con controles fáciles de entender y competencia fluida impulsada por la física. Rocket League incluye partidas en línea informales y competitivas, un modo de temporada sin conexión con todas las funciones, \"Mutators\" especiales que te permiten cambiar las reglas por completo, modos extra inspirados en el hockey y el baloncesto, y más de 500 billones de posibles combinaciones de personalización cosmética.",
+   "summaryEn": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and basketball-inspired Extra Modes, and more than 500 trillion possible cosmetic customization combinations.",
+   "developer": "Psyonix",
+   "developers": [
+    "Psyonix"
+   ],
+   "publisher": "Psyonix",
+   "publishers": [
+    "Psyonix"
+   ],
+   "criticRating": 89,
+   "criticCount": 17,
+   "userRating": 81,
+   "userCount": 1236,
+   "hltb": {
+    "id": 27113,
+    "name": "Rocket League",
+    "imageUrl": "https://howlongtobeat.com/games/Rocket_League_header.jpg",
+    "mainStory": 4.7,
+    "mainExtra": 27.1,
+    "completionist": 107.5,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 27113,
+      "name": "Rocket League",
+      "imageUrl": "https://howlongtobeat.com/games/Rocket_League_header.jpg",
+      "mainStory": 4.7,
+      "mainExtra": 27.1,
+      "completionist": 107.5
+     }
+    ]
+   },
+   "hltbId": 27113,
+   "screenshots": [
+    "ipnuinh71ny8bcblibgq",
+    "obxqkxqtfhpvgd4wkb24",
+    "x2ebxdsn5kfjcnjbo7q2",
+    "zbk8r9mm9bb56duk5tjp",
+    "w23nbjchdt6ulfxws9nt",
+    "ygepetru87ka9nzqowr6"
+   ],
+   "similar": [
+    {
+     "igdbId": 36897,
+     "name": "A Way Out",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vca.webp"
+    },
+    {
+     "igdbId": 21606,
+     "name": "Riptide GP: Renegade",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wq8.webp"
+    },
+    {
+     "igdbId": 3772,
+     "name": "Wreckfest",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3vof.webp"
+    },
+    {
+     "igdbId": 88383,
+     "name": "Trailblazers",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27bz.webp"
+    },
+    {
+     "igdbId": 3585,
+     "name": "Re-Volt",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n29.webp"
+    },
+    {
+     "igdbId": 2668,
+     "name": "FlatOut 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co97i4.webp"
+    },
+    {
+     "igdbId": 5910,
+     "name": "MechAssault",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2ggh.webp"
+    },
+    {
+     "igdbId": 2667,
+     "name": "FlatOut",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co97i2.webp"
+    },
+    {
+     "igdbId": 154986,
+     "name": "FIFA 22",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3dsm.webp"
+    },
+    {
+     "igdbId": 19770,
+     "name": "Street Racer",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4261.webp"
+    }
+   ]
+  },
+  "110c58012b58": {
+   "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big/coda0c.webp",
+   "genres": [
+    "Disparos",
+    "Simulación"
+   ],
+   "genresEn": [
+    "Shooter",
+    "Simulator"
+   ],
+   "releaseYear": 2020,
+   "releaseDate": 1593388800,
+   "igdbId": 1905,
+   "igdbName": "Fortnite",
+   "igdbUrl": "https://www.igdb.com/games/fortnite",
+   "igdbSaga": "Fortnite",
+   "summary": "Fortnite es un juego en línea gratuito en el que tú y tus amigos podéis crear, jugar y luchar. Sé el último jugador en pie en Battle Royale y Zero Build, disfruta de un concierto o un evento en directo, o descubre más de un millón de juegos creados por usuarios, incluidos juegos de carreras, parkour, supervivencia zombi y mucho más.",
+   "summaryEn": "Fortnite is a free-to-play online game where you and your friends can create, play and battle. Be the last player standing in Battle Royale and Zero Build, experience a concert or live event, or discover over a million creator-made games, including racing, parkour, zombie survival and more.",
+   "developer": "Epic Games",
+   "developers": [
+    "Epic Games"
+   ],
+   "publisher": "Epic Games",
+   "publishers": [
+    "Epic Games"
+   ],
+   "criticRating": 83,
+   "criticCount": 5,
+   "userRating": 71,
+   "userCount": 1024,
+   "hltb": {
+    "id": 3657,
+    "name": "Fortnite",
+    "imageUrl": "https://howlongtobeat.com/games/3657_Fortnite.jpg",
+    "mainStory": 65.2,
+    "mainExtra": 180.3,
+    "completionist": 550.1,
+    "ok": true,
+    "allResults": [
+     {
+      "id": 3657,
+      "name": "Fortnite",
+      "imageUrl": "https://howlongtobeat.com/games/3657_Fortnite.jpg",
+      "mainStory": 65.2,
+      "mainExtra": 180.3,
+      "completionist": 550.1
+     }
+    ]
+   },
+   "hltbId": 3657,
+   "screenshots": [
+    "sc105bo",
+    "scvtmq",
+    "scvtms",
+    "sc105bt",
+    "sc105br",
+    "scvtmw"
+   ],
+   "similar": [
+    {
+     "igdbId": 10239,
+     "name": "Ark: Survival Evolved",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co493k.webp"
+    },
+    {
+     "igdbId": 27789,
+     "name": "PUBG: Battlegrounds",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaam4.webp"
+    },
+    {
+     "igdbId": 204538,
+     "name": "Once Human",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpck.webp"
+    },
+    {
+     "igdbId": 5574,
+     "name": "7 Days to Die",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaqz.webp"
+    },
+    {
+     "igdbId": 19164,
+     "name": "Borderlands 3",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20r3.webp"
+    },
+    {
+     "igdbId": 54789,
+     "name": "MudRunner",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1m95.webp"
+    },
+    {
+     "igdbId": 250616,
+     "name": "Helldivers 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabbf.webp"
+    },
+    {
+     "igdbId": 28512,
+     "name": "Risk of Rain 2",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaavb.webp"
+    },
+    {
+     "igdbId": 151665,
+     "name": "Palworld",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7n02.webp"
+    },
+    {
+     "igdbId": 104967,
+     "name": "Valheim",
+     "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocygu.webp"
+    }
+   ]
+  }
+ },
+ "savedAt": 0
+}
