@@ -194,6 +194,8 @@ Para añadir algo solo a tu copia, sin tocar el proyecto, usa una
 
 ## Créditos y licencia
 
+Resumen; el detalle está en [`NOTICE.md`](NOTICE.md).
+
 - Código, logo e iconos: [MIT](LICENSE). El logo es obra del autor, creada con
   ayuda de IA.
 - Fuentes **Bebas Neue** y **DM Sans**: SIL Open Font License

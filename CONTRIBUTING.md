@@ -1,7 +1,8 @@
 # Cómo contribuir
 
 ¡Gracias por querer ayudar! Dracoteca es un proyecto pequeño. Estas pautas
-sirven para que cada cambio sea fácil de revisar.
+sirven para que cada cambio sea fácil de revisar. Al participar aceptas el
+[código de conducta](CODE_OF_CONDUCT.md).
 
 ## Antes de empezar
 

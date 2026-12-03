@@ -19,17 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----------------------------------------------------------------------------
-Excepciones
-
-- Las fuentes de assets/fonts/ (Bebas Neue y DM Sans) tienen su propia
-  licencia, la SIL Open Font License 1.1: ver assets/fonts/OFL.txt.
-- SheetJS Community Edition (assets/vendor/sheetjs/) se distribuye bajo la
-  Apache License 2.0: ver assets/vendor/sheetjs/LICENSE.txt.
-- El logo y los iconos de la app (logo.png, favicon.ico, assets/icon-*.png)
-  son obra de Javid Games, creados con ayuda de IA, y se
-  distribuyen bajo esta misma licencia MIT.
-- Los nombres y marcas de juegos, plataformas y servicios (IGDB, Steam,
-  PlayStation, Xbox, HowLongToBeat…) pertenecen a sus dueños. Este proyecto no
-  está afiliado a ninguno de ellos.
