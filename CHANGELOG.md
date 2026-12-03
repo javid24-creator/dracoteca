@@ -3,6 +3,20 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/);
 las versiones siguen [SemVer](https://semver.org/lang/es/).
 
+## [Sin publicar]
+
+### Añadido
+
+- Código de conducta (`CODE_OF_CONDUCT.md`), enlazado desde la guía de
+  contribución.
+- `NOTICE.md` con las licencias y avisos de terceros: fuentes, SheetJS, logo y
+  marcas de juegos y servicios.
+
+### Cambiado
+
+- `LICENSE` vuelve al texto MIT estándar, para que GitHub reconozca la licencia.
+  Los avisos de terceros que estaban al final pasan a `NOTICE.md`.
+
 ## [1.0.0] - 2026-12-03
 
 Primera versión pública.
@@ -19,4 +33,5 @@ Primera versión pública.
 - Extensiones locales en `extensions/` (no se publican con el proyecto).
 - Tema claro y oscuro, tamaño de texto ajustable y contraste AA.
 
+[Sin publicar]: https://github.com/javid24-creator/dracoteca/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/javid24-creator/dracoteca/releases/tag/v1.0.0
