@@ -33,12 +33,17 @@ discusiones) y cuando alguien actúa en nombre del proyecto fuera de ellos.
 
 ## Cómo avisar
 
-Si ves algo que incumple estas normas, usa el menú **⋯ → Report content** del
-comentario en GitHub y elige avisar a los mantenedores del repositorio. El aviso
-es privado. Si prefieres, puedes avisar también a GitHub desde el mismo menú.
+Si ves algo que incumple estas normas:
 
-Revisaremos cada aviso con discreción y respetando la privacidad de quien lo
-envía.
+- **Si es grave o delicado** (acoso, odio, datos personales): usa el menú
+  **⋯ → Report content** del comentario. El aviso llega a GitHub de forma
+  privada y GitHub puede actuar sobre la cuenta.
+- **Si no es delicado**: abre un *issue* mencionando a
+  [@javid24-creator](https://github.com/javid24-creator) y explicando qué pasó.
+
+El mantenedor puede ocultar o borrar comentarios y bloquear cuentas en el
+repositorio. Revisaremos cada aviso con discreción y respetando la privacidad
+de quien lo envía.
 
 ## Qué puede pasar
 
